@@ -66,7 +66,8 @@ export const TabExamReview: React.FC = () => {
       <p className="text-sm">Escolha uma questão. Antes de ver o gabarito, explique em voz alta por que escolheu a resposta. No fim, refaça sem ajuda as que errou.</p>
       {[[11,14,16],[17,19,18],[12,13,15]].map((row,j)=><div key={j} className="flex flex-wrap gap-2 items-center"><b className="text-sm">{['1 · Condições e dedução','2 · Grupos e ciclos','3 · Contagem, chance e produção'][j]}</b>{row.map(n=><button className="rounded-lg px-3 py-2 bg-teal-50 text-teal-900 font-bold" key={n} onClick={()=>{setOnlyPending(false);setQuery('');setSubject('Raciocínio Lógico');choose(n);requestAnimationFrame(()=>document.getElementById('review-current')?.scrollIntoView())}}>Q{n}</button>)}</div>)}
     </div>
-    <Sprint/><Banco/>
+    <a href="./logica.html" className="block text-center rounded-xl bg-teal-800 text-white p-3 font-bold my-2">Lógica do zero · Apostila e simulados</a>
+<Sprint/><Banco/>
     <details className="bg-amber-50 border border-amber-200 rounded-xl p-3 text-sm">
       <summary className="font-bold cursor-pointer">Sobre esta prova e o resultado</summary>
       <p className="mt-2">{REVIEW_NOTICE}</p>

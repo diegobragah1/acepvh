@@ -515,6 +515,23 @@ try {
     });
     if (cardsCheck.exceptionDetails) throw Error(JSON.stringify(cardsCheck.exceptionDetails));
     console.log('[CARDS OK]', cardsCheck.result.value);
+    await sendCommand('Page.navigate',{url:'http://127.0.0.1:'+port+'/logica.html'});
+    await new Promise(r=>setTimeout(r,800));
+    const check=await sendCommand('Runtime.evaluate',{expression:`(()=>{
+      if(document.querySelectorAll('#logic tr').length!==9 || document.querySelectorAll('[id^=q]').length<9)throw Error('Livro incompleto');
+      for(let i=0;i<3;i++){
+        start(i);
+        document.querySelectorAll('#paper input[type=radio][value="0"]').forEach(x=>x.click());
+        document.querySelector('#paper button').click();
+        if(!el('exam').innerText.includes('8/8')) throw Error('Gabarito');
+      }
+      start(0);document.querySelectorAll('#paper input[type=radio][value="1"]').forEach(x=>x.click());document.querySelector('#paper button').click();
+      if(!el('exam').innerText.includes('0/8')) throw Error('Revisão');
+      if(document.documentElement.scrollWidth>innerWidth+1) throw Error('Livro overflow '+document.documentElement.scrollWidth);
+      return document.querySelectorAll('details').length;
+    })()`,returnByValue:true});
+    if(check.exceptionDetails)throw Error(JSON.stringify(check.exceptionDetails));
+    console.log('Livro OK',check.result.value)
   }
 
   // 9. Check errors and exceptions
@@ -580,6 +597,7 @@ try {
   process.exitCode = exitCode;
   process.exit(exitCode);
 }
+
 
 
 

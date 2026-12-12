@@ -469,7 +469,8 @@ export const Header: React.FC = () => {
             </div>
           )}
         </div>
-      </header>
+      <a href="./logica.html" className="block text-center rounded-xl bg-teal-800 text-white p-3 font-bold my-2">Lógica do zero · Apostila e simulados</a>
+</header>
 
       {/* Sticky Compact Navigation Menu (all buttons visible without horizontal scrolling) */}
       <nav
