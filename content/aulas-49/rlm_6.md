@@ -371,13 +371,13 @@ Sempre que a questão da IBGP trouxer 3 doenças ou 3 grupos (ex.: Dengue, Zika 
 
 ### Resumo Estratégico
 
-- **Conjunto das Partes:** $n(\mathcal{P}(A)) = 2^n$ subconjuntos; $\emptyset \subset A$ para todo $A$.
+- **Conjunto das Partes:** $n(\mathcal{P}(A)) = 2^n$ subconjuntos; $\emptyset \subseteq A$ para todo $A$.
 
   - **Princípio da Inclusão-Exclusão:** $n(A \cup B) = n(A) + n(B) - n(A \cap B)$.
 
   - **Sequências Cíclicas:** Divida $N$ pelo tamanho $T$ do ciclo; o resto indica a posição (resto $0$ = último item do ciclo).
 
-  - **Associação Lógica:** Grade com "S" e "N"; cada "S" elimina o resto da sua linha e coluna.
+  - **Associação Lógica:** Grade com "S" e "N"; em associações um a um, cada "S" elimina o resto da sua linha e coluna.
 
   - **Verdades e Mentiras:** Duas afirmações contraditórias têm obrigatoriamente valores lógicos opostos (uma V e uma F).
 

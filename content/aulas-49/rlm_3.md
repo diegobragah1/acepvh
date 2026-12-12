@@ -352,7 +352,7 @@ Ao resolver problemas de geometria, confira a **conversão de unidades** no fina
 
 - **Card 1:** Qual é o truque mais rápido para calcular o volume de uma caixa d'água ou cilindro diretamente em LITROS sem errar zeros? -> Converta as medidas para DECÍMETROS (dm) antes de multiplicar (basta dividir os centímetros por 10 ou multiplicar os metros por 10), pois 1 dm³ = 1 Litro exato!
 - **Card 2:** Quantos metros quadrados (m²) equivalem a 1 Hectare (ha)? -> 1 hectare (ha) = 10.000 m² (equivale a um quadrado de 100 m x 100 m).
-- **Card 3:** Qual é a fórmula do 'Pior Cenário' para garantir K elementos na mesma gaveta quando há N gavetas (Princípio da Casa dos Pombos)? -> Mínimo = N . (K - 1) + 1.
+- **Card 3:** Qual é a fórmula do 'Pior Cenário' para garantir K elementos na mesma gaveta quando há N gavetas (Princípio da Casa dos Pombos)? -> N × (K − 1) + 1 garante K. O número é mínimo se for possível pôr K − 1 elementos em cada gaveta.
 - **Card 4:** Como converter corretamente unidades de ÁREA (ex.: de m² para cm²)? -> Em unidades de área (elevadas ao quadrado), cada salto na escala decimal vale 100 (10²) — logo, 1 m² = 10.000 cm² (2,5 m² = 25.000 cm², e nunca 250 cm²).
 - **Card 5:** Como converter metros cúbicos (m³) para litros (L) em cálculos de cubagem de reservatórios? -> 1 m³ equivale exatamente a 1.000 litros (e 1 dm³ = 1 litro; 1 cm³ = 1 mL). Multiplica-se o volume em m³ por 1.000 para obter litros.
 - **Card 6:** Como converter corretamente km/h para m/s e m/s para km/h em problemas de velocidade e vazão? -> De km/h para m/s, divide-se por 3,6; de m/s para km/h, multiplica-se por 3,6 (pois 1 km = 1.000 m e 1 h = 3.600 s).

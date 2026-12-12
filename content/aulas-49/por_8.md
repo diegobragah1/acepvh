@@ -45,7 +45,7 @@ Objetivos Específicos de Aprendizagem desta Aula:
   - **Prefixal:** acréscimo de prefixo antes do radical (***in**feliz, **des**leal, **re**fazer*);
   - **Sufixal:** acréscimo de sufixo após o radical (*feliz**mente**, leal**dade***);
   - **Prefixal e Sufixal:** acréscimo não simultâneo de prefixo e sufixo — se retirar um dos dois, a palavra restante continua existindo! (ex: ***in**feliz**mente*** -> existe *infeliz* e existe *felizmente*; ***des**leal**dade***);
-  - **Parassintética (Parassíntese — Favorita da IBGP!):** acréscimo **simultâneo e inseparável** de prefixo e sufixo — se retirar apenas o prefixo ou apenas o sufixo, a palavra restante **NÃO existe** na língua! (ex: ***en**tard**ecer*** -> não existe "entarde" nem "tardecer"; ***em**pobr**ecer**, **a**noit**ecer**, **es**fri**ar***);
+  - **Parassintética (Parassíntese — Favorita da IBGP!):** acréscimo **simultâneo e inseparável** de prefixo e sufixo — se retirar apenas o prefixo ou apenas o sufixo, a palavra restante **NÃO existe** na língua! (ex: ***en**tard**ecer*** -> a análise tradicional identifica en- + tarde + -ecer; a existência de formas raras deve ser conferida em dicionário; ***em**pobr**ecer**, **a**noit**ecer**, **es**fri**ar***);
   - **Regressiva (Deverbal):** redução da palavra primitiva, formando substantivos abstratos indicadores de ação a partir de verbos (ex: *combater -> o **combate**; atacar -> o **ataque**; buscar -> a **busca***);
   - **Imprópria (Conversão):** mudança de classe gramatical sem alterar a forma da palavra (ex: *"O **jantar** estava ótimo"* — verbo transformado em substantivo pelo artigo!).
 - **Composição (2 ou mais radicais):** **Justaposição** (sem perda fonética: *passatempo, guarda-chuva, segunda-feira*) x **Aglutinação** (com fusão e perda de fonemas: *planalto = plano + alto; aguardente = água + ardente; embora = em + boa + hora*).
@@ -56,7 +56,7 @@ Objetivos Específicos de Aprendizagem desta Aula:
 - **Classes Invariáveis (4):** Advérbio (modifica verbo, adjetivo ou outro advérbio), Preposição (liga termos), Conjunção (liga orações) e Interjeição.
 - **Modos e Formas Nominais do Verbo (Questão da Apostila sobre o livro de Lisa Guernsey!):**
 
-  - **Modo Indicativo:** exprime certeza, fato real (Presente, Pretérito Perfeito, Pretérito Imperfeito [-va/-ia], Pretérito Mais-que-perfeito [-ra], Futuro do Presente e Futuro do Pretérito [-ria]);
+  - **Modo Indicativo:** apresenta o conteúdo como fato ou constatação no discurso, sem garantir sua verdade empírica (Presente, Pretérito Perfeito, Pretérito Imperfeito [-va/-ia], Pretérito Mais-que-perfeito [-ra], Futuro do Presente e Futuro do Pretérito [-ria]);
   - **Modo Subjuntivo:** exprime dúvida, hipótese, possibilidade (Presente [que eu faça], Pretérito Imperfeito [se eu fizesse], Futuro [quando eu fizer]);
   - **Modo Imperativo:** ordem, conselho, pedido (Afirmativo e Negativo);
   - **3 Formas Nominais:** **Infinitivo** (terminado em *-R*: *amar, vender, partir* — pode ser flexionado/pessoal quando tem sujeito próprio!), **Gerúndio** (terminado em *-NDO*: *estudando, fazendo* — ação em curso) e **Particípio** (terminado em *-ADO / -IDO* ou irregular: *estudado, feito, aberto*).
@@ -74,7 +74,7 @@ O quadro esquemático a seguir sintetiza a regra ("Vejam abaixo algumas diferenc
 
 Conforme a apostila `Estrutura e Formação das Palavras.pdf` da sua pasta `2 - PORTUGUES`, a pergunta mais frequente sobre formação de palavras na banca IBGP é diferenciar quando uma palavra com prefixo e sufixo foi formada por **Derivação Prefixal e Sufixal** ou por **Derivação Parassintética (Parassíntese)**:
 
-- **Teste Prático Infalível (Tampar o Prefixo e Tampar o Sufixo):** • **Derivação Prefixal e Sufixal (Não simultânea):** Se você retirar o prefixo OU retirar o sufixo e a palavra restante **CONTINUAR EXISTINDO na língua portuguesa**! *Exemplo:* `infelizmente` (radical: *feliz*). Se tirarmos o prefixo *in-*, sobra *felizmente* (existe!). Se tirarmos o sufixo *-mente*, sobra *infeliz* (existe!). Outros exemplos clássicos: **deslealdade** (existe *desleal* e *lealdade*), **desigualdade** (existe *desigual* e *igualdade*). • **Derivação Parassintética / Parassíntese (Simultânea e Obrigatória!):** O prefixo e o sufixo entram **juntos e ao mesmo tempo**; se você retirar apenas o prefixo ou apenas o sufixo, a palavra restante **NÃO EXISTE** na língua! (Quase sempre forma verbos a partir de substantivos ou adjetivos!). *Exemplo:* `anoitecer` (radical: *noite*). Se tirarmos o prefixo *a-*, sobra *"noitecer"* (não existe!). Se tirarmos o sufixo *-ecer*, sobra *"anoit"* (não existe!). Outros exemplos clássicos: **entardecer, amanhecer, empobrecer, enriquecer, engordar, emagrecer, subterrâneo, desalmado**.
+- **Teste didático, com limites (não é prova histórica):** • **Derivação Prefixal e Sufixal (Não simultânea):** Se você retirar o prefixo OU retirar o sufixo e a palavra restante **CONTINUAR EXISTINDO na língua portuguesa**! *Exemplo:* `infelizmente` (radical: *feliz*). Se tirarmos o prefixo *in-*, sobra *felizmente* (existe!). Se tirarmos o sufixo *-mente*, sobra *infeliz* (existe!). Outros exemplos clássicos: **deslealdade** (existe *desleal* e *lealdade*), **desigualdade** (existe *desigual* e *igualdade*). • **Derivação Parassintética / Parassíntese (Simultânea e Obrigatória!):** O prefixo e o sufixo entram **juntos e ao mesmo tempo**; se você retirar apenas o prefixo ou apenas o sufixo, a palavra restante **NÃO EXISTE** na língua! (Quase sempre forma verbos a partir de substantivos ou adjetivos!). *Exemplo:* `anoitecer` (radical: *noite*). Se tirarmos o prefixo *a-*, sobra *noitecer*, forma registrada no Priberam: a análise não pode se basear em negar sua existência. Se tirarmos o sufixo *-ecer*, sobra *"anoit"* (não existe!). Outros exemplos clássicos: **entardecer, amanhecer, empobrecer, enriquecer, engordar, emagrecer, subterrâneo, desalmado**.
 - **Derivação Regressiva (ou Deverbal) vs. Derivação Imprópria (ou Conversão):** • **Derivação Regressiva:** Forma um **substantivo abstrato que indica uma AÇÃO** a partir da redução de um verbo (troca a terminação verbal *-ar/-er/-ir* pela vogal temática *-a, -e* ou *-o*). Exemplos: *combater → o **combate***; *atacar → o **ataque***; *pescar → a **pesca***; *chorar → o **choro***; *buscar → a **busca***. (Dica: se o substantivo nomeia um objeto concreto, como *o perfume → perfumar* ou *a âncora → ancorar*, o substantivo é primitivo; se nomeia uma ação, o substantivo veio do verbo por derivação regressiva!). • **Derivação Imprópria (Conversão):** A palavra **NÃO muda sua forma gráfica**, mas **muda de classe gramatical** no contexto da frase! Exemplos: *"O **não*** [advérbio transformado em substantivo pelo artigo!] *já temos"*; *"O **jantar*** [verbo no infinitivo transformado em substantivo!] *estava ótimo"*; *"Os agentes falaram **claro*** [adjetivo funcionando como advérbio = claramente!]*"*.
 
 #### 6. Verbos Irregulares Temidos em Prova (VER vs. VIR, PÔR e Grupo "MARIO") e Correlação Verbal
@@ -86,15 +86,15 @@ Conforme a apostila `Estrutura e Formação das Palavras.pdf` da sua pasta `2 - 
 
 ##### Desdobramento Analítico de Todos os Subtópicos das Apostilas (6 Subtópicos Integrados)
 
-2.1.1Estrutura e Processos de Formação de Palavras (Derivação Prefixal, Sufixal, Parassintética, Regressiva, Imprópria e Composição) 8. Formação de palavras.pdf (63.413 tokens)
+2.1.1Estrutura e Processos de Formação de Palavras (Derivação Prefixal, Sufixal, Parassintética, Regressiva, Imprópria e Composição) 8. Formação de palavras.pdf (contagem não comprovada removida)
 
 Na apostila '8. Formação de palavras.pdf': • Derivação Prefixal (infeliz), Sufixal (felizmente), Prefixal e Sufixal (infelizmente — o radical existe apenas com o prefixo ou apenas com o sufixo) vs. Derivação Parassintética (acréscimo simultâneo de prefixo e sufixo, em que a retirada de um deles gera palavra inexistente: amanhecer, entardecer, empobrecer, ajoelhar, esfriar); • Derivação Regressiva (formação de substantivos abstratos indicadores de ação a partir de verbos: combater → o combate; chorar → o choro; atacar → o ataque); • Derivação Imprópria (mudança de classe gramatical sem alterar a forma: 'O não foi definitivo'); • Composição por Justaposição (sem perda de fonema: passatempo, guarda-endemia) vs. Aglutinação (com perda de fonema: planalto, aguardente, fidalgo).
 
-2.1.2Identificação, Flexão e Emprego das Classes de Palavras (Substantivos, Adjetivos, Pronomes, Advérbios, Preposições e Conjunções) 3. Emprego das classes de palavras.pdf + 4. Emprego das classes de palavras-.pdf + 5. Emprego das classes de palavras-.pdf (379.633 tokens)
+2.1.2Identificação, Flexão e Emprego das Classes de Palavras (Substantivos, Adjetivos, Pronomes, Advérbios, Preposições e Conjunções) 3. Emprego das classes de palavras.pdf + 4. Emprego das classes de palavras-.pdf + 5. Emprego das classes de palavras-.pdf (contagem não comprovada removida)
 
-Nas apostilas 3, 4 e 5 de Classes de Palavras (quase 380 mil tokens!): • Substantivo (núcleo nominal) vs. Adjetivo (caracterizador que concorda em gênero e número com o substantivo) vs. Advérbio (palavra invariável que modifica verbo, adjetivo ou outro advérbio — cuidado com adjetivos adverbializados invariáveis como 'Fale claro', 'A cerveja desce redondo'); • Plural dos substantivos compostos: variam ambos quando formados por Substantivo + Substantivo (couves-flores), Substantivo + Adjetivo (amores-perfeitos) ou Numeral + Substantivo (segundas-feiras); fica invariável o segundo elemento quando ligados por preposição (pés-de-moleque) ou quando o segundo limita o primeiro (navios-escola); fica invariável o primeiro quando é Verbo ou Advérbio (guarda-chuvas, abaixo-assinados).
+Nas apostilas 3, 4 e 5 de Classes de Palavras (sem contagem de extensão autenticada): • Substantivo (núcleo nominal) vs. Adjetivo (caracterizador que concorda em gênero e número com o substantivo) vs. Advérbio (palavra invariável que modifica verbo, adjetivo ou outro advérbio — cuidado com adjetivos adverbializados invariáveis como 'Fale claro', 'A cerveja desce redondo'); • Plural dos substantivos compostos: variam ambos quando formados por Substantivo + Substantivo (couves-flores), Substantivo + Adjetivo (amores-perfeitos) ou Numeral + Substantivo (segundas-feiras); fica invariável o segundo elemento quando ligados por preposição (pés-de-moleque) ou quando o segundo limita o primeiro (navios-escola); fica invariável o primeiro quando é Verbo ou Advérbio (guarda-chuvas, abaixo-assinados).
 
-2.1.3Verbos: Flexão, Correlação entre Tempos e Modos Verbais, Vozes Verbais e Diferenciações do 'SE' 7. Verbos- flexão, conjugação, vozes.pdf (252.987 tokens)
+2.1.3Verbos: Flexão, Correlação entre Tempos e Modos Verbais, Vozes Verbais e Diferenciações do 'SE' 7. Verbos- flexão, conjugação, vozes.pdf (contagem não comprovada removida)
 
 Na apostila '7. Verbos- flexão, conjugação, vozes.pdf': • Tempos do Indicativo: Pretérito Perfeito (fato concluído: estudei), Pretérito Imperfeito (fato habitual ou contínuo no passado: estudava), Pretérito Mais-que-perfeito (fato passado anterior a outro também passado: estudara = tinha estudado), Futuro do Presente (estudarei) e Futuro do Pretérito (fato futuro dependente de condição passada: 'Se eu estudasse [Imperfeito do Subjuntivo], passaria [Futuro do Pretérito do Indicativo]'). • Vozes Verbais e o 'SE': 1) Voz Ativa (sujeito agente); 2) Voz Passiva Analítica (SER/ESTAR + Particípio: 'Os focos foram eliminados'); 3) Voz Passiva Sintética (VTD/VTDI + Partícula Apassivadora 'SE': 'Eliminaram-se os focos' — verbo concorda com o sujeito paciente!); e 4) Índice de Indeterminação do Sujeito - PIS (VTI/VI/VL + 'SE': 'Precisa-se de agentes', 'Trata-se de endemias' — verbo fica na 3ª pessoa do singular!).
 
@@ -139,7 +139,7 @@ Palavras negativas, advérbios (sem vírgula), conjunções subordinativas e pro
 | Voz Passiva Analítica | Verbo SER/ESTAR + Particípio | Sujeito Paciente (verbo e particípio concordam com ele) | 'Casas são vendidas' |
 | Voz Passiva Sintética | VTD / VTDI + SE (Partícula Apassivadora) | Sujeito Paciente (verbo concorda no singular ou plural!) | 'Vendem-se casas' (= Casas são vendidas) |
 | Sujeito Indeterminado | VTI / VI / VL + SE (PIS) | Sujeito Indeterminado (verbo SEMPRE na 3ª pessoa do singular!) | 'Precisa-se de funcionários' / 'Trata-se de normas' |
-| Locução de Tempo Composto | TER / HAVER + Particípio | Voz Ativa! O particípio fica invariável no masculino singular | 'Tenho andado distraído' / 'Tem sido difícil estudar' |
+| Locução de Tempo Composto | TER / HAVER + Particípio | Não determina a voz sozinho: *tem enviado* é ativo; *tem sido enviado* contém passiva. O particípio de tempo composto não flexiona | 'Tenho andado distraído' / 'Tem sido difícil estudar' |
 
 #### 3. Contextualização, Exemplos Práticos e Estudos de Caso Aplicados Passo a Passo
 
@@ -369,7 +369,7 @@ A banca IBGP adora pedir para classificar palavras formadas por **Derivação Su
 | Processo de Formação | Como Testar na Hora da Prova (Passo a Passo) | Exemplos Clássicos de Prova |
 | :--- | :--- | :--- |
 | **Derivação Prefixal e Sufixal** | Retire o prefixo OU o sufixo: a palavra que sobra **EXISTE** sozinha na língua! | ***Infelizmente*** -> retire *in-*: existe *felizmente*; retire *-mente*: existe *infeliz*. ***Deslealdade*** -> existe *lealdade* e existe *desleal*. |
-| **Derivação Parassintética (Parassíntese)** | Prefixo e sufixo entram **SIMULTANEAMENTE**. Se você retirar apenas o prefixo, a palavra que sobra **NÃO EXISTE**! | ***Anoitecer*** -> retire *a-*: não existe *"noitecer"*. ***Enrijecer*** -> não existe *"rijecer"*. ***Ajoelhar*** -> não existe *"joelhar"*. |
+| **Derivação Parassintética (Parassíntese)** | Prefixo e sufixo entram **SIMULTANEAMENTE**. Se você retirar apenas o prefixo, a palavra que sobra **NÃO EXISTE**! | A análise tradicional de *empobrecer* identifica **em- + pobre + -ecer**. Não use como prova a suposta inexistência de *noitecer*, que é dicionarizado; consulte a base, o sentido e a análise adotada. |
 | **Derivação Regressiva (Deverbal)** | Substantivo abstrato que **indica ação**, formado pelo encurtamento de um verbo (termina em *-a, -e, -o*). | *Combater -> **o combate**; atacar -> **o ataque**; pescar -> **a pesca**; chorar -> **o choro**; buscar -> **a busca***. |
 | **Derivação Imprópria (Conversão)** | A palavra **NÃO muda de forma**, mas muda de **classe gramatical** no contexto da frase! | *"O **jantar** estava ótimo"* (verbo virou substantivo); *"Tomou um café **monstro**"* (substantivo virou adjetivo); *"Disse um **não** rotundo"*. |
 
@@ -377,7 +377,7 @@ A banca IBGP adora pedir para classificar palavras formadas por **Derivação Su
 Esta é uma das questões mais recorrentes em provas de nível médio da IBGP:
 1. **Partícula Apassivadora (PA) — Voz Passiva Sintética:**
    - Acompanha **Verbo Transitivo Direto (VTD)** ou **VTDI** (verbo que **NÃO** tem preposição obrigatória logo após ele).
-   - O termo seguinte é o **Sujeito Paciente**, logo o verbo **CONCORDA no plural** com ele!
+   - Na leitura passiva, identifique o **sujeito paciente**, que pode vir antes ou depois do verbo; o verbo concorda com ele no **singular ou plural**. Exclua usos reflexivos e pronominais de **se** antes de classificar.
    - **Teste Infalível:** Dá para transformar em Voz Passiva Analítica (*"é/são + particípio"*):
      - *"Vistoriaram-**se** **os terrenos baldios**."* -> *"Os terrenos baldios **foram vistoriados**."* (**SE = Partícula Apassivadora**; *"os terrenos baldios"* = Sujeito Paciente!).
 2. **Índice de Indeterminação do Sujeito (IIS) — Sujeito Indeterminado:**
@@ -443,24 +443,7 @@ Esta é uma das questões mais recorrentes em provas de nível médio da IBGP:
 2. **Numeral (Cardinal, Ordinal, Multiplicativo e Fracionário)**:
    - **Cardinais**: quantidade básica (*um, dois, cem, mil*). *Ambos/ambas* funciona como numeral dual (= os dois).
    - **Ordinais**: posição em série (*primeiro, décimo, quinquagésimo, centésimo*).
-   - **Multiplicativos**: proporção múltipla (*dobro, दुप्लो/duplo, triplo*).
-   - **Fracionários**: divisão proporcional (*meio/metade, terço, dois quintos*).
-3. **Interjeição e Locução Interjetiva**: palavras ou expressões invariáveis que exprimem estados emotivos, apelos ou reações imediatas situadas no contexto comunicativo (*Atenção!, Cuidado!, Oxalá!, Ufa!, Quem dera!*).
-4. **Plural dos Substantivos Compostos (Regras Estruturais)**:
-   - **Variam os dois elementos**: `substantivo + substantivo` (*couve-flor → couves-flores*), `substantivo + adjetivo` (*amor-perfeito → amores-perfeitos*), `adjetivo + substantivo` (*boa-fé → boas-fés*), `numeral + substantivo` (*segunda-feira → segundas-feiras*).
-   - **Varia apenas o primeiro elemento**: quando ligados por preposição expressa (*pôr do sol → pores do sol*; *água-de-colônia → águas-de-colônia*) ou quando o segundo substantivo limita o primeiro indicando finalidade/semelhança (*peixe-boi → peixes-boi* ou *peixes-bois*; *navio-escola → navios-escola*).
-   - **Varia apenas o segundo elemento**: `verbo + substantivo` (*guarda-chuva → guarda-chuvas*; *caça-níquel → caça-níqueis*), `palavra invariável + palavra variável` (*abaixo-assinado → abaixo-assinados*; *alto-falante → alto-falantes*; *recém-nascido → recém-nascidos*) e palavras repetidas/onomatopaicas (*reco-reco → reco-recos*).
-   - **Ficam invariáveis**: `verbo + advérbio` (*o bota-fora → os bota-fora*) e `verbo + verbo oposto` (*o leva-e-traz → os leva-e-traz*).<!-- AUDITORIA:POR8 -->
-
-### Estudo Sistemático: Artigo, Numeral, Interjeição e Plural dos Substantivos Compostos
-1. **Artigo (Definido *o, a, os, as* e Indefinido *um, uma, uns, umas*)**:
-   - Determina o substantivo, indicando se o referente já é conhecido/determinado no discurso (*"**O** relatório foi entregue"*) ou se é introduzido pela primeira vez/indeterminado (*"Encontrou **um** foco no terreno"*).
-   - **Substantivação (Derivação Imprópria)**: o artigo converte palavras de qualquer classe em substantivo (*"O **não** foi documentado"*; *"Um **olhar** atento"*).
-   - Distinção entre **um** artigo indefinido (*"Visitou **um** galpão abandonado"*, oposição definido/indefinido) e **um** numeral cardinal (*"Visitou apenas **um** galpão, e não dois"*, quantidade exata).
-2. **Numeral (Cardinal, Ordinal, Multiplicativo e Fracionário)**:
-   - **Cardinais**: quantidade básica (*um, dois, cem, mil*). *Ambos/ambas* funciona como numeral dual (= os dois).
-   - **Ordinais**: posição em série (*primeiro, décimo, quinquagésimo, centésimo*).
-   - **Multiplicativos**: proporção múltipla (*dobro, दुप्लो/duplo, triplo*).
+   - **Multiplicativos**: proporção múltipla (*dobro, duplo, triplo*).
    - **Fracionários**: divisão proporcional (*meio/metade, terço, dois quintos*).
 3. **Interjeição e Locução Interjetiva**: palavras ou expressões invariáveis que exprimem estados emotivos, apelos ou reações imediatas situadas no contexto comunicativo (*Atenção!, Cuidado!, Oxalá!, Ufa!, Quem dera!*).
 4. **Plural dos Substantivos Compostos (Regras Estruturais)**:

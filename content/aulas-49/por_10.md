@@ -184,21 +184,6 @@ Menos é invariável: menos pessoas. Alerta, como advérbio, fica invariável: o
 4. **Adjetivo com Dois ou Mais Substantivos de Gêneros Diferentes**:
    - **Adjetivo anteposto (adjunto adnominal)**: concorda, em regra, com o substantivo **mais próximo** (*"Escolheu **ótimo** local e época"* / *"Escolheu **ótima** época e local"*).
    - **Adjetivo posposto (adjunto adnominal)**: admite concordar com o **mais próximo** (*"Visitou galpão e sala **arejada**"* ) ou ir para o **masculino plural** (*"Visitou galpão e sala **arejados**"*). Se funcionar como **predicativo**, vai obrigatoriamente para o plural (*"O galpão e a sala estavam **arejados**"*).
-5. **Paradigma de *Quite / Quites***: *quite* é adjetivo uniforme quanto ao gênero, mas **varia em número** (*"A servidora está **quite** com a obrigação"* / *"As servidoras estão **quites** com as obrigações"*).<!-- AUDITORIA:POR10 -->
-
-### Casos Especiais: Sujeito Composto Posposto, Porcentagens, Partitivos, Horas e Adjetivo com Vários Substantivos
-1. **Sujeito Composto Anteposto vs. Posposto**:
-   - **Anteposto ao verbo**: leva o verbo ao plural (*"O supervisor e o agente conferiram o mapa"*), salvo se os núcleos forem sinônimos em gradação ou resumidos por *tudo, nada, ninguém* (*"Croqui, mapa, planilha, tudo foi conferido"*).
-   - **Posposto ao verbo**: admite tanto a **concordância lógica no plural** (*"Compareceram o supervisor e os agentes"*) quanto a **concordância atrativa com o núcleo mais próximo** (*"Compareceu o supervisor e os agentes"*).
-2. **Expressões Partitivas e Porcentagens**:
-   - **Partitivos** (*a maioria de, grande parte de, metade de + nome plural*): o verbo pode ficar no **singular** (concordando com o núcleo partitivo) ou ir ao **plural** (concordando com o especificador plural): *"A maioria dos moradores colaborou / colaboraram"*.
-   - **Porcentagens**: sem especificador, concorda com o número (*"1% faltou"*, *"25% compareceram"*). Com especificador (*"1% dos imóveis..."*, *"25% da área..."*), admite concordância com o número ou com o especificador; porém, se o percentual vier determinado por artigo/pronome anteposto (*"**Os** 25% da equipe **compareceram**"*), o determinante fixa a concordância com o numeral plural.
-3. **Verbos *Ser, Dar, Bater e Soar* nas Horas, Datas e Distâncias**:
-   - **Ser** (impessoal em horas, datas e distâncias): concorda com o numeral do predicativo (*"É uma hora"*, *"São duas horas"*, *"Da base ao distrito são doze quilômetros"*, *"Hoje são 15 de março"* ou *"Hoje é dia 15 de março"*).
-   - **Dar, Bater e Soar**: se não houver a palavra *relógio/sino* como sujeito, concordam com o número de horas (*"Deram dez horas no relógio da praça"*); se *o relógio* for o sujeito, ficam no singular (*"O relógio deu dez horas"*).
-4. **Adjetivo com Dois ou Mais Substantivos de Gêneros Diferentes**:
-   - **Adjetivo anteposto (adjunto adnominal)**: concorda, em regra, com o substantivo **mais próximo** (*"Escolheu **ótimo** local e época"* / *"Escolheu **ótima** época e local"*).
-   - **Adjetivo posposto (adjunto adnominal)**: admite concordar com o **mais próximo** (*"Visitou galpão e sala **arejada**"* ) ou ir para o **masculino plural** (*"Visitou galpão e sala **arejados**"*). Se funcionar como **predicativo**, vai obrigatoriamente para o plural (*"O galpão e a sala estavam **arejados**"*).
 5. **Paradigma de *Quite / Quites***: *quite* é adjetivo uniforme quanto ao gênero, mas **varia em número** (*"A servidora está **quite** com a obrigação"* / *"As servidoras estão **quites** com as obrigações"*).
 
 ### Resumo Estratégico

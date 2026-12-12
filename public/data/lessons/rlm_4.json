@@ -210,7 +210,7 @@
         },
         {
           "f": "Quando um sistema linear 2×2 é chamado de SPD (Sistema Possível e Determinado)?",
-          "b": "Quando admite uma única solução (um único par ordenado (x, y) onde as duas retas se interceptam).",
+          "b": "Quando admite uma única solução (um único par ordenado (x, y)). Se as duas equações representam retas, é o ponto de interseção delas.",
           "lessonTitle": "4. Equações do 1º grau, sistemas de equações do 1º grau e função do 1º grau: resolução de problemas. Média aritmética simples e ponderada"
         },
         {

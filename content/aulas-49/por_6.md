@@ -365,13 +365,6 @@ Quadro Resumo: Principais Conectivos e Seus Valores Semânticos na Banca IBGP
 2. **Direção Referencial de *Este, Esse, Aquele***:
    - Na sequência do texto (**espaço discursivo**): **esse/isso** costuma retomar o que já foi enunciado (**anáfora**); **este/isto** costuma anunciar o que será dito a seguir (**catáfora**).
    - Na retomada de **dois termos já citados** (ambos anafóricos): **aquele** retoma o termo mencionado em primeiro lugar (mais distante) e **este** retoma o último termo mencionado (mais próximo).
-3. **Ajuste Sintático entre Conjunções e Locuções Prepositivas**: *Embora* e *conquanto* são conjunções concessivas que exigem verbo no **subjuntivo** (*Embora a chuva tenha atrasado a rota...*). Já *apesar de* e *a despeito de* são locuções prepositivas que pedem **substantivo** ou **verbo no infinitivo** (*Apesar de a chuva ter atrasado a rota...*).<!-- AUDITORIA:POR6 -->
-
-### Escopo dos Operadores Argumentativos, Pressupostos e Pronomes Relativos
-1. **Pressuposto Linguístico vs. Fato Empírico**: Verbos aspectuais (*parar de, continuar, voltar a, passar a*), adjetivos avaliativos e advérbios (*já, ainda*) projetam **pressupostos no interior do enunciado**. Quando um texto diz *"O setor voltou a registrar casos"*, o pressuposto linguístico é que havia registrado casos antes; isso descreve o compromisso semântico da frase, sem dispensar comprovação documental caso se avalie a veracidade externa do dado.
-2. **Direção Referencial de *Este, Esse, Aquele***:
-   - Na sequência do texto (**espaço discursivo**): **esse/isso** costuma retomar o que já foi enunciado (**anáfora**); **este/isto** costuma anunciar o que será dito a seguir (**catáfora**).
-   - Na retomada de **dois termos já citados** (ambos anafóricos): **aquele** retoma o termo mencionado em primeiro lugar (mais distante) e **este** retoma o último termo mencionado (mais próximo).
 3. **Ajuste Sintático entre Conjunções e Locuções Prepositivas**: *Embora* e *conquanto* são conjunções concessivas que exigem verbo no **subjuntivo** (*Embora a chuva tenha atrasado a rota...*). Já *apesar de* e *a despeito de* são locuções prepositivas que pedem **substantivo** ou **verbo no infinitivo** (*Apesar de a chuva ter atrasado a rota...*).
 
 ### Resumo Estratégico

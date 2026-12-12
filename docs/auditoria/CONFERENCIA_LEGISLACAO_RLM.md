@@ -18,9 +18,24 @@
 
 As memórias por questão estão em [Conferência matemática das questões principais](../REVISAO_QUESTOES_RLM.md). A correção canônica no item rlm_5/6/4 agrupou a disjunção na negação da condicional. O aprofundamento corrigiu hipóteses, unidade de volume, linguagem sobre concentração e a distribuição das alternativas corretas, com revisão dos itens alterados. A auditoria de gabaritos não equivale a autenticação de banca ou a conferência de cada parágrafo, resumo e cartão.
 
+Na segunda passagem, foram lidos os 35 resumos dos blocos primários em Markdown ou HTML e os 125 cartões (16, 14, 17, 13, 18, 16, 14 e 17 por aula). Foram localizados pontos para correção nos seguintes recortes:
+
+| Recorte | Achado |
+| --- | --- |
+| rlm_1/1 e /2 | A igualdade `|-a|=a` precisa de `a≥0`. Em `ax+b`, `a` é a taxa constante e `x` é a variável. A fórmula para a raiz exige `a≠0`. |
+| rlm_2/1 a /4 | A razão entre horas de trabalho totais e produção exige produtividade constante e homogênea. O atalho para duas equipes ou torneiras exige trabalho simultâneo com taxas constantes que se somam. |
+| rlm_3/4 | O valor geral das gavetas só é mínimo se o pior cenário puder ser realizado. |
+| rlm_4/1 | A descrição geométrica de um sistema com duas retas exige equações não degeneradas. |
+| rlm_5/2 e /6 | Pontuação e presença de verbo não são critérios de proposicionalidade. O critério é a atribuição de valor de verdade. No exemplo de escopo, cabe explicitar que `q` é proposição sem variável livre `x`. |
+| rlm_6/5 | `∅ ⊆ A` vale mesmo para `A=∅`. O resto zero indica a última posição quando a contagem começa em 1. “Foi X” e “X mente” não são contraditórias por si. Uma confirmação elimina a linha e a coluna apenas em associação um a um. |
+| rlm_7/1, /2 e /4 | Para senha com repetição, a ordem por si só não determina arranjo simples. O cálculo de favoráveis sobre possíveis exige equiprobabilidade. A permutação circular pressupõe pessoas distintas e equivalência por rotação. |
+| rlm_8/1 e /4 | O produto condicional escrito na forma `P(A)P(B|A)` exige `P(A)>0`. A fórmula de subida deve explicitar que o percurso começa no zero e que a meta é positiva. |
+
 ## Legislação
 
 As 94 questões abaixo foram inventariadas e os gabaritos examinados. A conferência documental foi feita por dispositivo, nos recortes listados. As reproduções longas e os distratores sem divergência aparente ainda exigem cotejo individual antes de qualquer declaração de revisão integral.
+
+O cotejo das seções anunciadas como texto integral identificou duas lacunas adicionais. Em leg_5/5, os incisos XLVI-A, LXXX e LXXXI acrescentados em dezembro ainda estavam ausentes do texto de estudo. Em leg_6/5 e leg_6/7, faltavam as alterações do Sicx nos arts. 79, 87, 174 e 175. [EC nº 142/2026](https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc142.htm), [Lei nº 15.266/2025](https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/l15266.htm)
 
 | Aula | Questões primárias | Recorte documental e resultado |
 | --- | ---: | --- |

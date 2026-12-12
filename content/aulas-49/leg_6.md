@@ -96,7 +96,7 @@ A **Lei Federal nº 14.133, de 1º de abril de 2021**, estabelece normas gerais 
 
 ### Flashcards (2)
 
-- **Card 1:** Quais são as 5 modalidades de licitação da Lei 14.133/2021 e quais foram extintas? -> Vigentes (5): Pregão, Concorrência, Concurso, Leilão e Diálogo Competitivo. Extintas: Convite, Tomada de Preços e RDC.
+- **Card 1:** Quais são as cinco modalidades de licitação do art. 28 da Lei nº 14.133/2021? -> Pregão, concorrência, concurso, leilão e diálogo competitivo. O RDC era um regime especial, e tomada de preços e convite eram modalidades da Lei nº 8.666/1993.
 - **Card 2:** Qual a ordem padrão das fases de Julgamento e Habilitação no Art. 17 da Lei 14.133/2021? -> Regra geral: primeiro ocorre o JULGAMENTO das propostas (fase IV) e depois a HABILITAÇÃO (fase V) apenas do licitante mais bem classificado.
 
 ## Bloco 2: Bloco 6.2 — O Pregão dentro da Lei 14.133/2021 (Art. 29) e Contratação Direta: Inexigibilidade (Art. 74 — Rol Exemplificativo) vs. Dispensa (Art. 75 — Rol Taxativo)
@@ -440,7 +440,7 @@ Quadro Resumo: As 5 Modalidades de Licitação da Lei nº 14.133/2021
 
 - **Card 1:** Quais são as 5 modalidades de licitação da Lei 14.133/2021 (Art. 28) e quais foram extintas? -> • 5 Existentes: Pregão, Concorrência, Concurso, Leilão e Diálogo Competitivo. • Extintas: Convite, Tomada de Preços e RDC.
 - **Card 2:** Qual a diferença entre Projeto Básico e Projeto Executivo na Lei 14.133/2021? -> • Projeto Básico (Art. 6º, XXV): define e dimensiona a obra ou o serviço (com base no ETP). • Projeto Executivo (Art. 6º, XXVI): detalha o projeto básico para a completa execução da obra.
-- **Card 3:** Quais são as 3 hipóteses de uso do Credenciamento (Art. 79) e qual a validade máxima da Pré-qualificação (Art. 80)? -> • Credenciamento: 1) contratação paralela e não excludente; 2) seleção a critério de terceiros; 3) mercados fluidos. • Pré-qualificação: validade máxima de 1 ano.
+- **Card 3:** Quais são as hipóteses atuais de uso do credenciamento (Art. 79) e qual a validade máxima da Pré-qualificação (Art. 80)? -> • Credenciamento: 1) contratação paralela e não excludente; 2) seleção a critério de terceiros; 3) mercados fluidos e 4) comércio eletrônico de bens e serviços comuns padronizados via Sicx, incluído pela Lei nº 15.266/2025. • Pré-qualificação: validade máxima de 1 ano.
 - **Card 4:** Quais são os 5 Procedimentos Auxiliares previstos no Art. 78 da Lei nº 14.133/2021? -> I - Credenciamento; II - Pré-qualificação; III - Procedimento de Manifestação de Interesse (PMI); IV - Sistema de Registro de Preços (SRP); V - Registro Cadastral.
 
 ## Bloco 4: Bloco 6.4 — Texto Integral da Lei nº 14.133/2021 (Parte 1): Título I (Disposições Preliminares, Princípios, Definições e Agentes Públicos — Arts. 1º a 10) e Título II, Capítulos I a IV (Fases, Modalidades, Pregão e Critérios de Julgamento — Arts. 11 a 52)
@@ -1133,9 +1133,11 @@ Das Licitações Internacionais
 - **Card 3:** Quais são os 2 únicos critérios de julgamento admitidos na modalidade Pregão (Art. 6º, XLI e Art. 29)? -> Menor preço ou Maior desconto.
 - **Card 4:** Quais são as 7 fases do rito procedimental comum da licitação no Art. 17 da Lei nº 14.133/2021? -> 1. Preparatória; 2. Divulgação do edital; 3. Apresentação de propostas e lances; 4. Julgamento; 5. Habilitação; 6. Recursal; 7. Homologação.
 
-## Bloco 5: Bloco 6.5 — Texto Integral da Lei nº 14.133/2021 (Parte 2): Título II, Capítulos V a X (Prazos de Divulgação do Edital, Julgamento, Habilitação, Contratação Direta [Inexigibilidade Art. 74 e Dispensa Art. 75], Alienações e Instrumentos Auxiliares — Arts. 53 a 88)
+## Bloco 5: Bloco 6.5 — Texto de referência da Lei nº 14.133/2021 (Parte 2): Título II, Capítulos V a X (Prazos de Divulgação do Edital, Julgamento, Habilitação, Contratação Direta [Inexigibilidade Art. 74 e Dispensa Art. 75], Alienações e Instrumentos Auxiliares — Arts. 53 a 88)
 
 ### Teoria Base
+
+**Atualização legal.** A Lei nº 15.266/2025 ampliou as hipóteses de credenciamento no art. 79 para o comércio eletrônico de bens e serviços comuns padronizados via Sicx. O inciso VII do § 1º remete à regulamentação federal os requisitos da plataforma e o § 2º define os possíveis destinatários. O caput do art. 87 prevê cadastro unificado de licitantes e de contratados no PNCP. [Fonte oficial](https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/l15266.htm).
 
 ### 🎯 Guia Didático Destrinchado — Lei nº 14.133/2021 (Arts. 53 a 88 — Prazos de Edital, Habilitação, Inexigibilidade, Dispensa e Procedimentos Auxiliares)
 > **Os Prazos e Valores Mais Cobrados da Nova Lei de Licitações:** Este bloco concentra os **Prazos Mínimos de Divulgação do Edital (Art. 55)**, as **4 Categorias de Habilitação (Art. 62)**, a diferença entre **Inexigibilidade (Art. 74) e Dispensa (Art. 75)** e os **5 Procedimentos Auxiliares (Art. 78)**. Domine tudo:
@@ -1944,9 +1946,11 @@ Do Registro Cadastral
 - **Card 3:** A partir de quanto tempo de atraso nos pagamentos devidos pela Administração o contratado tem direito à extinção do contrato ou suspensão das obrigações (Art. 137, § 2º, IV)? -> Atraso superior a 2 (dois) meses, contado da emissão da nota fiscal.
 - **Card 4:** Quais são os limites percentuais da garantia contratual na Lei nº 14.133/2021 (Arts. 98 e 99)? -> Regra geral: até 5% do valor inicial (podendo chegar a 10% mediante justificativa); e até 30% em obras e serviços de engenharia de grande vulto (seguro-garantia com cláusula de retomada).
 
-## Bloco 7: Bloco 6.7 — Texto Integral da Lei nº 14.133/2021 (Parte 4): Título IV Completo (Infrações e Sanções Administrativas, Impugnações, Recursos e Controle — Arts. 155 a 173) e Título V Completo (PNCP e Disposições Finais — Arts. 174 a 194)
+## Bloco 7: Bloco 6.7 — Texto de referência da Lei nº 14.133/2021 (Parte 4): Título IV Completo (Infrações e Sanções Administrativas, Impugnações, Recursos e Controle — Arts. 155 a 173) e Título V Completo (PNCP e Disposições Finais — Arts. 174 a 194)
 
 ### Teoria Base
+
+**Atualização legal.** A Lei nº 15.266/2025 inclui o Sicx entre as funcionalidades do PNCP (art. 174, § 3º, VII). O § 3º-A trata dos sistemas oferecidos pelo Executivo federal. O art. 175, § 1º, admite sistema eletrônico de pessoa jurídica de direito público ou privado, mantida a integração ao PNCP e observada a regulamentação federal. [Fonte oficial](https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/l15266.htm).
 
 ### 🎯 Guia Didático Destrinchado — Lei nº 14.133/2021 (Títulos IV e V: Arts. 155 a 194 — Infrações, Sanções, Recursos, Controle, PNCP e Crimes)
 > **Fechamento Integral dos 194 Artigos da Lei nº 14.133/2021:** Este bloco traz as **4 Sanções Administrativas (Art. 156)**, os **Prazos de Recurso e Pedido de Reconsideração (Arts. 165 a 168)**, as **3 Linhas de Defesa do Controle (Art. 169)**, o **Portal Nacional de Contratações Públicas — PNCP (Art. 174)** e os **Crimes em Licitações (Art. 178)**:

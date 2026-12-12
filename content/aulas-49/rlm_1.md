@@ -84,7 +84,7 @@ Item 1 de Raciocínio Lógico — Base Numérica e Operacional
 
   - **Fração Geratriz:** $0,aaaa\dots = \frac{a}{9}$ | $0,abab\dots = \frac{ab}{99}$.
 
-  - **Valor Absoluto (Módulo):** $|-a| = a$ (sempre não-negativo).
+  - **Valor Absoluto (Módulo):** $|-a| = |a| (igual a a quando a ≥ 0)$ (sempre não-negativo).
 
   - **Potências:** $(-2)^4 = +16$, enquanto $-2^4 = -16$; $8^{2/3} = \sqrt[3]{8^2} = 2^2 = 4$.
 
@@ -182,7 +182,7 @@ Com base nas apostilas `Números Inteiros e Racionais.pdf`, `Múltiplos e Diviso
 
   - **Coeficiente angular (**a** — taxa de variação):** multiplica o **x**. Se **a > 0**, a função é **crescente**; se **a < 0**, é **decrescente**.
   - **Coeficiente linear (**b** — valor fixo/inicial):** é o valor onde a reta corta o eixo **y** (quando **x = 0**).
-  - **Raiz ou Zero da Função:** é o valor de **x** que anula a função (**ax + b = 0 ⇒ x = -b/a**).
+  - **Raiz ou Zero da Função:** é o valor de **x** que anula a função (**ax + b = 0 ⇒ x = -b/a, para a ≠ 0**).
 
 #### 2. Média Aritmética Simples x Média Aritmética Ponderada
 
@@ -225,7 +225,7 @@ Na apostila '17. Equação do 1º Grau.pdf': Toda equação do 1º grau tem a fo
 
 1.3.2Introdução ao Estudo das Funções e Função Polinomial do 1º Grau (Função Afim: f(x) = ax + b) 18. Introdução ao Estudo das Funções.pdf (279.567 tokens) + 19. Função do 1º Grau.pdf (266.647 tokens)
 
-Nas apostilas '18. Introdução ao Estudo das Funções.pdf' e '19. Função do 1º Grau.pdf': A função do 1º grau (ou função afim) tem lei de formação f(x) = ax + b (com a ≠ 0), cujo gráfico no plano cartesiano é sempre uma RETA: • Coeficiente angular (a = taxa de variação): se a > 0, a função é ESTRITAMENTE CRESCENTE; se a < 0, a função é ESTRITAMENTE DECRESCENTE; • Coeficiente linear (b = termo independente / valor fixo inicial): é o ponto onde a reta corta o eixo vertical Y, isto é, f(0) = b; • Raiz ou Zero da Função: é o valor de x para o qual f(x) = 0 ⇒ ax + b = 0 ⇒ x = -b/a (ponto onde a reta corta o eixo horizontal X).
+Nas apostilas '18. Introdução ao Estudo das Funções.pdf' e '19. Função do 1º Grau.pdf': A função do 1º grau (ou função afim) tem lei de formação f(x) = ax + b (com a ≠ 0), cujo gráfico no plano cartesiano é sempre uma RETA: • Coeficiente angular (a = taxa de variação): se a > 0, a função é ESTRITAMENTE CRESCENTE; se a < 0, a função é ESTRITAMENTE DECRESCENTE; • Coeficiente linear (b = termo independente / valor fixo inicial): é o ponto onde a reta corta o eixo vertical Y, isto é, f(0) = b; • Raiz ou Zero da Função: é o valor de x para o qual f(x) = 0 ⇒ ax + b = 0 ⇒ x = -b/a, para a ≠ 0 (ponto onde a reta corta o eixo horizontal X).
 
 1.3.3Média Aritmética Simples e Média Aritmética Ponderada EDITAL Nº 25_2026.pdf + Operações e Estatística
 
@@ -445,7 +445,7 @@ Checklist de Domínio Obrigatório antes de avançar para a próxima Aula:
 - **(-3)² vs. -3²:** → (-3)² = +9 (com parênteses) | -3² = -9 (sem parênteses).
 - **Divisão Inteira (Euclides):** → Dividendo = Divisor × Quociente + Resto (Resto máximo = Divisor − 1).
 - **Total de itens + Total de pontos/rodas/litros:** → Sistema de Equações do 1º Grau (x + y = Total).
-- **Valor fixo + Valor por unidade/km/dia:** → Função do 1º Grau: f(x) = a·x + b (b = fixo, a = variável).
+- **Valor fixo + Valor por unidade/km/dia:** → Função do 1º Grau: f(x) = a·x + b (b = valor inicial, a = taxa constante).
 - **Soma na Média Simples:** → Soma = Média × Quantidade.
 - **Média Ponderada:** → Divide pela SOMA DOS PESOS (p₁ + p₂ + ...).
 
@@ -537,7 +537,7 @@ Quadro Resumo: Conjuntos Numéricos, Potenciação, MMC e MDC
 - **Card 4:** Em uma questão de MDC, qual a diferença entre perguntar 'quantos itens haverá em cada grupo' e 'quantos grupos serão formados ao todo'? -> 'Itens em cada grupo' é o próprio valor do MDC; já 'quantos grupos serão formados ao todo' exige dividir cada quantidade inicial pelo MDC e SOMAR os quocientes obtidos!
 - **Card 5:** Como descobrir rapidamente o valor de um novo elemento quando a questão informa a média antes e depois da sua entrada? -> Calcule: (Nova Média × Nova Quantidade) - (Média Antiga × Quantidade Antiga).
 - **Card 6:** Na função do 1º grau f(x) = ax + b, o que indicam os coeficientes 'a' e 'b'? -> • 'a' (coeficiente angular): taxa de variação (se a > 0 é crescente; se a < 0 é decrescente). • 'b' (coeficiente linear): valor fixo inicial (quando x = 0).
-- **Card 7:** Como calcular a Raiz (ou Zero) da Função do 1º Grau f(x) = ax + b e o que ela representa no gráfico? -> Iguala-se a função a zero (ax + b = 0 ⇒ x = -b/a). Geometricamente, a raiz é o ponto exato onde a reta corta o eixo horizontal X (eixo das abscissas)!
+- **Card 7:** Como calcular a Raiz (ou Zero) da Função do 1º Grau f(x) = ax + b e o que ela representa no gráfico? -> Iguala-se a função a zero (ax + b = 0 ⇒ x = -b/a, para a ≠ 0). Geometricamente, a raiz é o ponto exato onde a reta corta o eixo horizontal X (eixo das abscissas)!
 - **Card 8:** Qual o atalho da Soma na Média Aritmética Simples? -> Soma de todos os elementos = Média × Quantidade de elementos.
 
 ## Bloco 3: Bloco 1.3 — Laboratório IBGP: Decomposição em Fatores Primos, Número de Divisores, Múltiplos, MDC e MMC em Problemas de Campo do ACE

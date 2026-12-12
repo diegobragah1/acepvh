@@ -232,15 +232,6 @@ Distinção de Dois Termos AnterioresRetoma 2 termos já citados**ESTE** (o últ
    - **Repetição (continuidade temática)**: retomada de referentes por pronomes, hiperônimos, sinônimos ou elipse.
    - **Progressão**: acréscimo de informações novas (rema) ao tema, evitando circularidade ou tautologia.
    - **Não-contradição**: compatibilidade lógica e semântica entre as afirmações explícitas e implícitas do texto.
-   - **Relação**: articulação pertinente entre os fatos e conceitos no mundo textual representado.<!-- AUDITORIA:POR7 -->
-
-### Dêixis (Enunciação) vs. Anáfora e Catáfora (Endófora)
-1. **Referência Endofórica (dentro do texto)**: ocorre quando o termo aponta para outro elemento expresso no próprio texto — seja retomando um antecedente (**anáfora**: *"O relatório ficou pronto; **ele** será enviado hoje"*) ou antecipando um consequente (**catáfora**: *"O objetivo é **este**: zerar as pendências"*).
-2. **Referência Exofórica / Dêixis (situação comunicativa)**: ocorre quando pronomes e advérbios (*eu, tu, aqui, agora, hoje, ontem, amanhã*) dependem diretamente das coordenadas de quem fala (**locutor**), com quem fala (**interlocutor**), onde fala (**espaço**) e quando fala (**tempo da enunciação**). Exemplo: num bilhete sem data dizendo *"Volto amanhã"*, o advérbio *amanhã* é um **dêitico temporal** cuja interpretação exige saber o dia em que o bilhete foi escrito.
-3. **Coerência e as 4 Metarregras de Charolles**:
-   - **Repetição (continuidade temática)**: retomada de referentes por pronomes, hiperônimos, sinônimos ou elipse.
-   - **Progressão**: acréscimo de informações novas (rema) ao tema, evitando circularidade ou tautologia.
-   - **Não-contradição**: compatibilidade lógica e semântica entre as afirmações explícitas e implícitas do texto.
    - **Relação**: articulação pertinente entre os fatos e conceitos no mundo textual representado.
 
 ### Resumo Estratégico

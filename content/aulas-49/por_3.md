@@ -180,9 +180,9 @@ Estudo de Caso Resolvido #3: Análise de Pontuação e Sentido: Oração Adjetiv
 **Situação-Problema / Enunciado:** Analise os dois períodos abaixo e responda se a pontuação está correta e qual o efeito da retirada das vírgulas no segundo período: (Período 1) 'Todos os Agentes de Combate às Endemias aprovados no concurso de Porto Velho, iniciarão o curso introdutório no próximo mês.'; (Período 2) 'Os moradores do bairro, que limparam seus quintais, elogiaram a campanha.'
 
 1. **Passo 1:** Passo 1 (Analisar o Período 1): O sujeito do verbo 'iniciarão' é todo o bloco 'Todos os Agentes de Combate às Endemias aprovados no concurso de Porto Velho'. A vírgula colocada logo antes de 'iniciarão' separa diretamente o Sujeito do Verbo, o que é um ERRO GRAVÍSSIMO de pontuação (por mais longo que seja o sujeito, jamais se põe vírgula entre o sujeito e o verbo!).
-2. **Passo 2:** Passo 2 (Analisar o Período 2): A oração 'que limparam seus quintais' está entre vírgulas, sendo uma Oração Subordinada Adjetiva EXPLICATIVA (significa que TODOS os moradores do bairro limparam seus quintais). Se retirarmos as duas vírgulas, a frase continua gramaticalmente correta, mas vira Adjetiva RESTRITIVA, mudando o sentido (passa a significar que APENAS os moradores que limparam os quintais elogiaram a campanha!).
+2. **Passo 2:** Passo 2 (Analisar o Período 2): A oração 'que limparam seus quintais' está entre vírgulas, sendo uma Oração Subordinada Adjetiva EXPLICATIVA (significa que TODOS os moradores do bairro limparam seus quintais). Se retirarmos as duas vírgulas, a frase continua gramaticalmente correta, mas vira Adjetiva RESTRITIVA, mudando o sentido (a oração passa a delimitar os moradores de que se fala: os que limparam os quintais. Isso não prova, isoladamente, que existam moradores que não limparam nem que nenhum outro morador tenha elogiado a campanha).
 
-**Conclusão e Aplicação Direta na Prova IBGP:** Período 1 = Incorreto (vírgula proibida entre sujeito e verbo); Período 2 = Correto, e a retirada das vírgulas mantém a correção gramatical, mas altera o sentido (de explicativo/total para restritivo/parcial).
+**Conclusão e Aplicação Direta na Prova IBGP:** Período 1 = Incorreto (vírgula proibida entre sujeito e verbo); Período 2 = Correto, e a retirada das vírgulas mantém a correção gramatical, mas altera o sentido (a informação acessória passa a delimitar o referente; não se deve deduzir automaticamente a existência de um grupo excluído).
 
 Estudo de Caso Resolvido #4: Justificativa de Acentuação Gráfica (Saúde vs. História vs. Café vs. Médico)
 
@@ -376,17 +376,6 @@ Quadro Resumo: Principais Figuras de Linguagem e de Sintaxe Cobradas pela Banca 
 ## Bloco 2: Bloco 3.2 — Quadro Analítico de Parônimos, Homônimos, Hiperonímia e Polissemia em Contexto
 
 ### Teoria Base
-
-### Critérios Lexicográficos: Polissemia, Homonímia, Hiperonímia e Substituição Contextual
-1. **Denotação e Conotação além do atalho do dicionário**: Verbetes lexicográficos registram tanto acepções literais quanto extensões figuradas cristalizadas. Por isso, a distinção entre **denotação** (uso em sentido base, referencial e direto) e **conotação** (transposição figurada construída pelas pistas do texto) deve ser decidida pelo **funcionamento da palavra no enunciado**, e não pela simples presença ou ausência no dicionário.
-2. **Polissemia vs. Homonímia**:
-   - **Polissemia**: uma única palavra apresenta múltiplos sentidos ligados por uma relação semântica/histórica reconhecível (ex.: *cabeça* do corpo humano, *cabeça* do prego, *cabeça* da equipe; *rede* de dormir, *rede* elétrica, *rede* municipal de saúde). Nos dicionários, aparece em uma única entrada com várias acepções numeradas.
-   - **Homonímia**: vocábulos de origens distintas convergem na grafia e/ou na pronúncia sem vínculo semântico sincrônico (ex.: *são* [sadio], *são* [forma de Santo] e *são* [verbo ser]; *manga* [fruta] e *manga* [parte da camisa]).
-3. **Mandado vs. Mandato e Iminente vs. Eminente**:
-   - **Mandado**: ordem escrita expedida por autoridade judicial ou administrativa (*mandado de segurança*, *mandado de intimação*).
-   - **Mandato**: período de representação política/institucional (*mandato eletivo de quatro anos*) ou contrato de procuração em que alguém recebe poderes para agir em nome de outrem.
-   - **Iminente**: aquilo que está prestes a acontecer (*chuva iminente*). **Eminente**: elevado, notável, ilustre (*pesquisador eminente*), sem confundir iminência com ocorrência já imediata.
-4. **Substituição Sinonímica e Eixos de Antonímia**: Não existem sinônimos absolutos válidos em qualquer frase. Ao substituir *eficaz* por *eficiente*, *severo* por *rigoroso* ou *ratificar* por *homologar*, avalie: (a) manutenção do sentido referencial; (b) grau de intensidade; (c) adequação ao registro formal/informal; e (d) regência exigida pela nova palavra.<!-- AUDITORIA:POR3 -->
 
 ### Critérios Lexicográficos: Polissemia, Homonímia, Hiperonímia e Substituição Contextual
 1. **Denotação e Conotação além do atalho do dicionário**: Verbetes lexicográficos registram tanto acepções literais quanto extensões figuradas cristalizadas. Por isso, a distinção entre **denotação** (uso em sentido base, referencial e direto) e **conotação** (transposição figurada construída pelas pistas do texto) deve ser decidida pelo **funcionamento da palavra no enunciado**, e não pela simples presença ou ausência no dicionário.

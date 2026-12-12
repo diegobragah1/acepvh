@@ -77,7 +77,7 @@ Referências de apoio: OpenStax, Introductory Statistics, seções 3.1, 3.2 e 3.
 
 ### Resumo Estratégico
 
-Contar favoráveis/possíveis exige equiprobabilidade. União desconta a interseção; exatamente um exclui a interseção duas vezes. P(A|B)=P(A∩B)/P(B), para P(B)>0. Regra geral: P(A∩B)=P(A)P(B|A); o produto das probabilidades simples exige independência. Sem reposição, atualize a composição conforme a cor retirada. Complemento: P(pelo menos um)=1−P(nenhum).
+Contar favoráveis/possíveis exige equiprobabilidade. União desconta a interseção; exatamente um exclui a interseção duas vezes. P(A|B)=P(A∩B)/P(B), para P(B)>0. Se P(A)>0, P(A∩B)=P(A)P(B|A); o produto das probabilidades simples exige independência. Sem reposição, atualize a composição conforme a cor retirada. Complemento: P(pelo menos um)=1−P(nenhum).
 
 ### Questões (8)
 
@@ -144,7 +144,7 @@ Contar favoráveis/possíveis exige equiprobabilidade. União desconta a interse
 - **Card 3:**  -> 
 - **Card 4:**  -> 
 - **Card 5:** Qual é a fórmula de P(A|B) e quando podemos usar contagens? -> P(A|B)=P(A∩B)/P(B), para P(B)>0. Em espaço finito equiprovável, equivale a n(A∩B)/n(B).
-- **Card 6:** O conectivo E garante independência? -> Não. Use P(A∩B)=P(A)P(B|A). O produto P(A)P(B) exige independência.
+- **Card 6:** O conectivo E garante independência? -> Não. Se P(A)>0, use P(A∩B)=P(A)P(B|A). O produto P(A)P(B) exige independência.
 
 ## Bloco 2: Bloco 8.2 — Laboratório de tabelas, caminhos e contagem
 
@@ -352,7 +352,7 @@ Referência para a regra do calendário: US Naval Observatory, Leap Years. Exemp
 
 ### Resumo Estratégico
 
-Datas: use dias transcorridos e resto por 7; no calendário gregoriano, séculos só são bissextos quando divisíveis por 400. Fila: N=a+b−1 para a mesma pessoa. Linha aberta: L/d+1 somente com divisão exata e ambas as pontas; circuito fechado: L/d. Subida: se H>S>D≥0, dias=teto((H−S)/(S−D))+1; H≤S exige um dia.
+Datas: use dias transcorridos e resto por 7; no calendário gregoriano, séculos só são bissextos quando divisíveis por 400. Fila: N=a+b−1 para a mesma pessoa. Linha aberta: L/d+1 somente com divisão exata e ambas as pontas; circuito fechado: L/d. Subida partindo do zero com meta H>0: se H>S>D≥0, dias=teto((H−S)/(S−D))+1; H≤S exige um dia.
 
 ### Questões (8)
 
@@ -418,5 +418,5 @@ Datas: use dias transcorridos e resto por 7; no calendário gregoriano, séculos
 - **Card 2:**  -> 
 - **Card 3:** Quando uma linha com comprimento L e espaçamento d tem L/d+1 pontos? -> Quando L é múltiplo de d, a linha é aberta e inclui as duas pontas. Em circuito fechado com divisão exata, há L/d pontos.
 - **Card 4:**  -> 
-- **Card 5:** Como calcular os dias de subida com recuo? -> Se H≤S, um dia. Se H>S e S>D≥0, teto((H−S)/(S−D))+1; não há recuo depois de alcançar H.
+- **Card 5:** Como calcular os dias de subida com recuo? -> Partindo do zero, com meta H positiva, se H≤S, um dia. Se H>S e S>D≥0, teto((H−S)/(S−D))+1; não há recuo depois de alcançar H.
 - **Card 6:** Qual é a exceção secular dos anos bissextos gregorianos? -> Um ano divisível por 100 só é bissexto se também for divisível por 400.

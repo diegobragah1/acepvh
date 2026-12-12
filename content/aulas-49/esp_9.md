@@ -1302,7 +1302,7 @@ Completando todo o conteúdo programático de Conhecimentos Específicos do Edit
 
 ### Flashcards (2)
 
-- **Card 1:** Qual é o agente etiológico, o vetor e os principais hospedeiros amplificadores da Febre Maculosa Brasileira? -> Agente: Bactéria Rickettsia rickettsii (e R. parkeri). Vetor: Carrapato-estrela (Amblyomma sculptum / cajennense). Hospedeiros amplificadores: Capivaras e equídeos (cavalos).
+- **Card 1:** Qual é o agente etiológico, o vetor e os principais hospedeiros amplificadores da Febre Maculosa Brasileira? -> Agente: Bactéria Rickettsia rickettsii (e R. parkeri). Vetor: Carrapato-estrela (Amblyomma sculptum / cajennense). Capivaras: hospedeiros amplificadores; equídeos: hospedeiros de carrapatos e sentinelas.
 - **Card 2:** Por quanto tempo o carrapato infectado precisa ficar fixado na pele para transmitir a Febre Maculosa e qual o prazo de notificação? -> Pelo menos 4 a 6 horas de fixação. É doença de Notificação Compulsória IMEDIATA (em até 24 horas) no SINAN.
 
 ## Bloco 11: Bloco 9.11 — Desenvolvimento Integral Passo a Passo, Subassuntos Destrinchados, Estudos de Caso Resolvidos e Atividade Prática de Fixação (Zoonoses, Helmintíases e Vírus Respiratórios: Raiva, Esquistossomose, Febre Maculosa, Leptospirose, Influenza e COVID-19)
@@ -1611,7 +1611,7 @@ Ressalva sobre raiva: a indicação de soro/imunoglobulina e o esquema vacinal d
 
 - **Card 1:** Qual é o hospedeiro intermediário da Esquistossomose mansônica e qual forma larval penetra ativamente na pele humana? -> O hospedeiro intermediário é o caramujo planorbídeo do gênero Biomphalaria (B. glabrata, B. straminea, B. tenagophila). A forma infectante que sai do caramujo sob calor/luz solar e penetra ativamente na pele humana é a CERCÁRIA (cauda bifurcada)!
 - **Card 2:** Quais são as 3 espécies de roedores urbanos sinantrópicos e seus hábitos? -> 1. Rattus norvegicus (Ratazana): solo/esgoto, escavador (tocas). 2. Rattus rattus (Rato de telhado): alto, forros e telhados. 3. Mus musculus (Camundongo): intradomiciliar (armários/fogões).
-- **Card 3:** Qual é o agente etiológico, o vetor e o hospedeiro amplificador da Febre Maculosa? -> • Agente: Bactéria Rickettsia rickettsii • Vetor: Carrapato-estrela (Amblyomma sculptum) • Hospedeiros amplificadores: Capivaras e equinos (cavalos).
+- **Card 3:** Qual é o agente etiológico, o vetor e o hospedeiro amplificador da Febre Maculosa? -> • Agente: Bactéria Rickettsia rickettsii • Vetor: Carrapato-estrela (Amblyomma sculptum) • Capivaras: hospedeiros amplificadores; equinos: hospedeiros de carrapatos e sentinelas.
 - **Card 4:** Qual o tempo mínimo de fixação do carrapato-estrela (Amblyomma sculptum) na pele humana necessário para transmitir a bactéria da Febre Maculosa? -> Pelo menos 4 a 6 horas de fixação (tempo necessário para a reativação da virulência da bactéria Rickettsia rickettsii).
 
 ## Bloco 12: Bloco 9.12 — Profilaxia da Raiva (Acidentes Leves vs. Graves), Manejo de Escorpiões/Hantavirose e Sinais de Alerta na Leptospirose (Síndrome de Weil)

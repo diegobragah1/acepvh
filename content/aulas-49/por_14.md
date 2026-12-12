@@ -215,23 +215,6 @@ Adjetiva Explicativa (COM vírgula)Iniciada por pronome relativo **isolada por v
    - **Aposto**: termo nominal que explica, especifica, resume ou enumera outro nome (*"Porto Velho, **capital de Rondônia**, possui área territorial extensa"*; *"A meta da semana — **visitar cem imóveis** — foi cumprida"*: aposto oracional).
    - **Vocativo**: termo independente que interpela/chama o interlocutor, sempre isolado por pontuação (*"**Moradores**, mantenham os reservatórios vedados"*).
 4. **Orações Subordinadas Reduzidas (Infinitivo, Gerúndio e Particípio)**:
-   - Não são introduzidas por conjunção/pronome relativo e apresentam o verbo numa das formas nominais. Para classificá-las, desenvolva-as com conectivo: *"É fundamental **conferir os dados**"* (= *que se confiram os dados* → Subordinada Substantiva Subjetiva Reduzida de Infinitivo); *"Terminada a reunião, saíram"* (= *Quando terminou a reunião* → Subordinada Adverbial Temporal Reduzida de Particípio).<!-- AUDITORIA:POR14 -->
-
-### Termos da Oração (Sujeito, Predicado, Complementos e Acessórios) e Orações Reduzidas
-1. **Classificação Completa do Sujeito**:
-   - **Simples**: um único núcleo (*"A **equipe** chegou"*).
-   - **Composto**: dois ou mais núcleos (*"O **supervisor** e a **agente** chegaram"*).
-   - **Desinencial (Oculto / Elíptico)**: não expresso na oração, mas determinado pela desinência verbal ou pelo contexto imediato (*"**Inspecionamos** os quarteirões"* → sujeito *nós*).
-   - **Indeterminado**: (a) verbo na 3ª pessoa do plural sem referente anterior (*"**Bateram** à porta"*); ou (b) verbo na 3ª pessoa do singular (VI, VTI ou VL) + índice de indeterminação do sujeito **se** (*"**Precisa-se** de voluntários"*).
-   - **Oração sem Sujeito (Verbo Impessoal)**: *haver* no sentido de existir/ocorrer, *fazer/haver* indicando tempo decorrido e verbos de fenômenos meteorológicos em sentido literal (*"**Havia** muitos processos"*, *"**Choveu** ontem"*).
-2. **Os 3 Tipos de Predicado**:
-   - **Predicado Verbal**: núcleo é um verbo significativo (VTD, VTI, VTDI ou VI), sem predicativo (*"O agente **vistoriou** o imóvel"*).
-   - **Predicado Nominal**: verbo de ligação (*ser, estar, permanecer, ficar, continuar, parecer, tornar-se*) + **predicativo do sujeito** como núcleo (*"O imóvel **permaneceu limpo**"*).
-   - **Predicado Verbo-Nominal**: possui dois núcleos — um verbo significativo (ação/processo) + um predicativo (do sujeito ou do objeto): *"Os agentes **retornaram cansados**"* (verbo intransitivo *retornaram* + predicativo do sujeito *cansados*); *"A comissão **julgou procedente** o recurso"* (VTD *julgou* + predicativo do objeto *procedente*).
-3. **Aposto vs. Vocativo**:
-   - **Aposto**: termo nominal que explica, especifica, resume ou enumera outro nome (*"Porto Velho, **capital de Rondônia**, possui área territorial extensa"*; *"A meta da semana — **visitar cem imóveis** — foi cumprida"*: aposto oracional).
-   - **Vocativo**: termo independente que interpela/chama o interlocutor, sempre isolado por pontuação (*"**Moradores**, mantenham os reservatórios vedados"*).
-4. **Orações Subordinadas Reduzidas (Infinitivo, Gerúndio e Particípio)**:
    - Não são introduzidas por conjunção/pronome relativo e apresentam o verbo numa das formas nominais. Para classificá-las, desenvolva-as com conectivo: *"É fundamental **conferir os dados**"* (= *que se confiram os dados* → Subordinada Substantiva Subjetiva Reduzida de Infinitivo); *"Terminada a reunião, saíram"* (= *Quando terminou a reunião* → Subordinada Adverbial Temporal Reduzida de Particípio).
 
 ### Resumo Estratégico

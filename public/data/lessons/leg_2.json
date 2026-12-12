@@ -199,8 +199,8 @@
         {
           "f": "Quais são os prazos de prescrição da ação disciplinar e de cancelamento de registro na LC 385/2010?",
           "front": "Quais são os prazos de prescrição da ação disciplinar e de cancelamento de registro na LC 385/2010?",
-          "b": "Prescrição: 5 anos (demissão/cassação), 2 anos (suspensão) e 180 dias (advertência). Cancelamento de registro: 3 anos (advertência) e 5 anos (suspensão).",
-          "back": "Prescrição: 5 anos (demissão/cassação), 2 anos (suspensão) e 180 dias (advertência). Cancelamento de registro: 3 anos (advertência) e 5 anos (suspensão).",
+          "b": "Prescrição (art. 160): 5 anos para demissão ou cassação, 3 anos para suspensão superior a 30 dias, 1 ano para suspensão de até 30 dias e 180 dias para repreensão. Cancelamento (art. 164): 3 anos para repreensão e 5 para suspensão, sem nova infração no período.",
+          "back": "Prescrição (art. 160): 5 anos para demissão ou cassação, 3 anos para suspensão superior a 30 dias, 1 ano para suspensão de até 30 dias e 180 dias para repreensão. Cancelamento (art. 164): 3 anos para repreensão e 5 para suspensão, sem nova infração no período.",
           "lessonTitle": "2. Regime Jurídico dos Servidores Públicos Municipais de Porto Velho/RO (Lei Municipal nº 385/2010 e atualizações)"
         },
         {
@@ -296,10 +296,10 @@
           "lessonTitle": "2. Regime Jurídico dos Servidores Públicos Municipais de Porto Velho/RO (Lei Municipal nº 385/2010 e atualizações)"
         },
         {
-          "f": "Após quantos anos de efetivo exercício sem nova infração são cancelados os registros de Advertência e de Suspensão na ficha do servidor (LC 385/2010)?",
-          "front": "Após quantos anos de efetivo exercício sem nova infração são cancelados os registros de Advertência e de Suspensão na ficha do servidor (LC 385/2010)?",
-          "b": "Após 3 (três) anos para Advertência e 5 (cinco) anos para Suspensão.",
-          "back": "Após 3 (três) anos para Advertência e 5 (cinco) anos para Suspensão.",
+          "f": "Após quantos anos de efetivo exercício sem nova infração são cancelados os registros de repreensão e suspensão na ficha do servidor (LC 385/2010)?",
+          "front": "Após quantos anos de efetivo exercício sem nova infração são cancelados os registros de repreensão e suspensão na ficha do servidor (LC 385/2010)?",
+          "b": "Após 3 anos para repreensão e 5 anos para suspensão (art. 164).",
+          "back": "Após 3 anos para repreensão e 5 anos para suspensão (art. 164).",
           "lessonTitle": "2. Regime Jurídico dos Servidores Públicos Municipais de Porto Velho/RO (Lei Municipal nº 385/2010 e atualizações)"
         }
       ]
@@ -356,17 +356,17 @@
       ],
       "flashcards": [
         {
-          "f": "Qual é o percentual mínimo de vagas reservadas para Pessoas com Deficiência (PcD) nos concursos de Porto Velho segundo o Art. 10, § 2º da LC 385/2010?",
-          "front": "Qual é o percentual mínimo de vagas reservadas para Pessoas com Deficiência (PcD) nos concursos de Porto Velho segundo o Art. 10, § 2º da LC 385/2010?",
-          "b": "No mínimo 10% (dez por cento) das vagas oferecidas no concurso.",
-          "back": "No mínimo 10% (dez por cento) das vagas oferecidas no concurso.",
+          "f": "Qual é a reserva geral de vagas para pessoas com deficiência no art. 5º da LC nº 385/2010?",
+          "front": "Qual é a reserva geral de vagas para pessoas com deficiência no art. 5º da LC nº 385/2010?",
+          "b": "Reserva de 10% das vagas do cargo, com regra de arredondamento e disposição própria para menos de dez vagas.",
+          "back": "Reserva de 10% das vagas do cargo, com regra de arredondamento e disposição própria para menos de dez vagas.",
           "lessonTitle": "2. Regime Jurídico dos Servidores Públicos Municipais de Porto Velho/RO (Lei Municipal nº 385/2010 e atualizações)"
         },
         {
           "f": "Quais são os prazos de Posse e de Exercício na LC nº 385/2010 de Porto Velho?",
           "front": "Quais são os prazos de Posse e de Exercício na LC nº 385/2010 de Porto Velho?",
-          "b": "Posse: 30 dias (prorrogável por +30 dias). Exercício: 15 dias contados da posse (prorrogável por +15 dias).",
-          "back": "Posse: 30 dias (prorrogável por +30 dias). Exercício: 15 dias contados da posse (prorrogável por +15 dias).",
+          "b": "Posse: 30 dias (prorrogável por +30 dias). Exercício: 15 dias contados da posse (art. 16, § 1º).",
+          "back": "Posse: 30 dias (prorrogável por +30 dias). Exercício: 15 dias contados da posse (art. 16, § 1º).",
           "lessonTitle": "2. Regime Jurídico dos Servidores Públicos Municipais de Porto Velho/RO (Lei Municipal nº 385/2010 e atualizações)"
         },
         {
@@ -377,8 +377,8 @@
           "lessonTitle": "2. Regime Jurídico dos Servidores Públicos Municipais de Porto Velho/RO (Lei Municipal nº 385/2010 e atualizações)"
         },
         {
-          "f": "Quais são os 5 fatores avaliados no Estágio Probatório de 36 meses em Porto Velho (Art. 24 da LC 385/2010)?",
-          "front": "Quais são os 5 fatores avaliados no Estágio Probatório de 36 meses em Porto Velho (Art. 24 da LC 385/2010)?",
+          "f": "Quais são os 5 fatores avaliados no Estágio Probatório de 36 meses em Porto Velho (Art. 23 da LC 385/2010)?",
+          "front": "Quais são os 5 fatores avaliados no Estágio Probatório de 36 meses em Porto Velho (Art. 23 da LC 385/2010)?",
           "b": "Assiduidade, Disciplina, Capacidade de Iniciativa, Produtividade e Responsabilidade (ADIPR).",
           "back": "Assiduidade, Disciplina, Capacidade de Iniciativa, Produtividade e Responsabilidade (ADIPR).",
           "lessonTitle": "2. Regime Jurídico dos Servidores Públicos Municipais de Porto Velho/RO (Lei Municipal nº 385/2010 e atualizações)"
@@ -434,22 +434,22 @@
       ],
       "flashcards": [
         {
-          "f": "Qual é o percentual do Adicional Noturno (22h às 5h) no Estatuto dos Servidores de Porto Velho (Art. 88 da LC 385/2010)?",
-          "front": "Qual é o percentual do Adicional Noturno (22h às 5h) no Estatuto dos Servidores de Porto Velho (Art. 88 da LC 385/2010)?",
+          "f": "Qual é o percentual do Adicional Noturno (22h às 5h) no Estatuto dos Servidores de Porto Velho (Art. 89 da LC 385/2010)?",
+          "front": "Qual é o percentual do Adicional Noturno (22h às 5h) no Estatuto dos Servidores de Porto Velho (Art. 89 da LC 385/2010)?",
           "b": "25% (vinte e cinco por cento) sobre o valor-hora, computando-se cada hora como 52 minutos e 30 segundos.",
           "back": "25% (vinte e cinco por cento) sobre o valor-hora, computando-se cada hora como 52 minutos e 30 segundos.",
           "lessonTitle": "2. Regime Jurídico dos Servidores Públicos Municipais de Porto Velho/RO (Lei Municipal nº 385/2010 e atualizações)"
         },
         {
-          "f": "Quantos dias de ausência remunerada (concessões do Art. 129 da LC 385/2010) o servidor de Porto Velho tem para doação de sangue, alistamento eleitoral e casamento/luto?",
-          "front": "Quantos dias de ausência remunerada (concessões do Art. 129 da LC 385/2010) o servidor de Porto Velho tem para doação de sangue, alistamento eleitoral e casamento/luto?",
+          "f": "Quantos dias de ausência remunerada (concessões do Art. 119 da LC 385/2010) o servidor de Porto Velho tem para doação de sangue, alistamento eleitoral e casamento/luto?",
+          "front": "Quantos dias de ausência remunerada (concessões do Art. 119 da LC 385/2010) o servidor de Porto Velho tem para doação de sangue, alistamento eleitoral e casamento/luto?",
           "b": "1 dia para doação de sangue; até 2 dias para alistamento eleitoral; e 8 dias consecutivos para casamento ou falecimento (cônjuge, pais, filhos, irmãos, etc.).",
           "back": "1 dia para doação de sangue; até 2 dias para alistamento eleitoral; e 8 dias consecutivos para casamento ou falecimento (cônjuge, pais, filhos, irmãos, etc.).",
           "lessonTitle": "2. Regime Jurídico dos Servidores Públicos Municipais de Porto Velho/RO (Lei Municipal nº 385/2010 e atualizações)"
         },
         {
-          "f": "Como funciona a Licença-Prêmio por Assiduidade na LC nº 385/2010 de Porto Velho (Art. 116)?",
-          "front": "Como funciona a Licença-Prêmio por Assiduidade na LC nº 385/2010 de Porto Velho (Art. 116)?",
+          "f": "Como funciona a Licença-Prêmio por Assiduidade na LC nº 385/2010 de Porto Velho (Art. 100)?",
+          "front": "Como funciona a Licença-Prêmio por Assiduidade na LC nº 385/2010 de Porto Velho (Art. 100)?",
           "b": "Após cada quinquênio (5 anos) ininterrupto de exercício, o servidor faz jus a 3 (três) meses de licença remunerada.",
           "back": "Após cada quinquênio (5 anos) ininterrupto de exercício, o servidor faz jus a 3 (três) meses de licença remunerada.",
           "lessonTitle": "2. Regime Jurídico dos Servidores Públicos Municipais de Porto Velho/RO (Lei Municipal nº 385/2010 e atualizações)"
@@ -515,31 +515,31 @@
       ],
       "flashcards": [
         {
-          "f": "Qual é a diferença entre Abandono de Cargo (Art. 176) e Inassiduidade Habitual (Art. 177) na LC 385/2010 de Porto Velho?",
-          "front": "Qual é a diferença entre Abandono de Cargo (Art. 176) e Inassiduidade Habitual (Art. 177) na LC 385/2010 de Porto Velho?",
+          "f": "Qual é a diferença entre abandono de cargo e inassiduidade habitual (art. 156, §§ 1º e 2º) na LC 385/2010 de Porto Velho?",
+          "front": "Qual é a diferença entre abandono de cargo e inassiduidade habitual (art. 156, §§ 1º e 2º) na LC 385/2010 de Porto Velho?",
           "b": "Abandono de cargo: ausência intencional por MAIS de 30 dias consecutivos. Inassiduidade habitual: 60 dias de faltas injustificadas, interpoladamente, em 12 meses. Ambos geram DEMISSÃO.",
           "back": "Abandono de cargo: ausência intencional por MAIS de 30 dias consecutivos. Inassiduidade habitual: 60 dias de faltas injustificadas, interpoladamente, em 12 meses. Ambos geram DEMISSÃO.",
           "lessonTitle": "2. Regime Jurídico dos Servidores Públicos Municipais de Porto Velho/RO (Lei Municipal nº 385/2010 e atualizações)"
         },
         {
-          "f": "Quais são os prazos de prescrição da ação disciplinar no Art. 180 da LC 385/2010?",
-          "front": "Quais são os prazos de prescrição da ação disciplinar no Art. 180 da LC 385/2010?",
-          "b": "5 anos (Demissão, Cassação e Destituição); 2 anos (Suspensão); e 180 dias (Advertência), contados da data em que o fato se tornou conhecido.",
-          "back": "5 anos (Demissão, Cassação e Destituição); 2 anos (Suspensão); e 180 dias (Advertência), contados da data em que o fato se tornou conhecido.",
+          "f": "Quais são os prazos de prescrição da ação disciplinar no art. 160 da LC 385/2010?",
+          "front": "Quais são os prazos de prescrição da ação disciplinar no art. 160 da LC 385/2010?",
+          "b": "5 anos para demissão ou cassação, 3 anos para suspensão superior a 30 dias, 1 ano para suspensão de até 30 dias e 180 dias para repreensão, contados da data em que o fato se tornou conhecido.",
+          "back": "5 anos para demissão ou cassação, 3 anos para suspensão superior a 30 dias, 1 ano para suspensão de até 30 dias e 180 dias para repreensão, contados da data em que o fato se tornou conhecido.",
           "lessonTitle": "2. Regime Jurídico dos Servidores Públicos Municipais de Porto Velho/RO (Lei Municipal nº 385/2010 e atualizações)"
         },
         {
           "f": "Qual é a penalidade máxima que uma Sindicância pode aplicar diretamente sem instaurar PAD (Art. 183 da LC 385/2010)?",
           "front": "Qual é a penalidade máxima que uma Sindicância pode aplicar diretamente sem instaurar PAD (Art. 183 da LC 385/2010)?",
-          "b": "Advertência ou Suspensão de até 30 (trinta) dias. (Penalidades acima de 30 dias de suspensão ou demissão exigem PAD).",
-          "back": "Advertência ou Suspensão de até 30 (trinta) dias. (Penalidades acima de 30 dias de suspensão ou demissão exigem PAD).",
+          "b": "Repreensão ou suspensão de até 30 dias. (Penalidades acima de 30 dias de suspensão ou demissão exigem PAD).",
+          "back": "Repreensão ou suspensão de até 30 dias. (Penalidades acima de 30 dias de suspensão ou demissão exigem PAD).",
           "lessonTitle": "2. Regime Jurídico dos Servidores Públicos Municipais de Porto Velho/RO (Lei Municipal nº 385/2010 e atualizações)"
         },
         {
-          "f": "Em quantos anos ocorre o cancelamento do registro das penalidades de Advertência e de Suspensão na LC 385/2010 (Art. 169)?",
-          "front": "Em quantos anos ocorre o cancelamento do registro das penalidades de Advertência e de Suspensão na LC 385/2010 (Art. 169)?",
-          "b": "Advertência: após 3 anos de efetivo exercício. Suspensão: após 5 anos de efetivo exercício (desde que não pratique nova infração).",
-          "back": "Advertência: após 3 anos de efetivo exercício. Suspensão: após 5 anos de efetivo exercício (desde que não pratique nova infração).",
+          "f": "Em quantos anos ocorre o cancelamento do registro das penalidades de repreensão e de suspensão na LC nº 385/2010 (art. 164)?",
+          "front": "Em quantos anos ocorre o cancelamento do registro das penalidades de repreensão e de suspensão na LC nº 385/2010 (art. 164)?",
+          "b": "Repreensão: após 3 anos de efetivo exercício. Suspensão: após 5 anos de efetivo exercício (desde que não pratique nova infração).",
+          "back": "Repreensão: após 3 anos de efetivo exercício. Suspensão: após 5 anos de efetivo exercício (desde que não pratique nova infração).",
           "lessonTitle": "2. Regime Jurídico dos Servidores Públicos Municipais de Porto Velho/RO (Lei Municipal nº 385/2010 e atualizações)"
         }
       ]

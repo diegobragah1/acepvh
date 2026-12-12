@@ -31,7 +31,7 @@ flashcardsCount: 7
  **Fontes e PDFs Base Integrados:** PDF #33 (*12. Regência verbal e nominal. Crase.pdf*), PDF #34 (*13. Pontuação.pdf*), PDF #86 (*EDITAL Nº 25/2026 Consolidado até Retificação nº 01 (IBGP).pdf*), PDF #91 (*Anexo IV Retificado — Conteúdos Programáticos Oficiais.pdf*).
 
 Objetivos Claros de Aprendizagem da Estudo dirigido de Regência, Crase e Pontuação
-- Diferenciar com segurança absoluta Complemento Nominal (CN — paciente, sempre preposicionado, liga-se a substantivo abstrato, adjetivo ou advérbio) e Adjunto Adnominal (AA — agente/possuidor, liga-se apenas a substantivo concreto ou abstrato).
+- Diferenciar com segurança absoluta Complemento Nominal (CN — termo preposicionado que completa a significação de substantivo, adjetivo ou advérbio) e Adjunto Adnominal (AA — caracteriza ou determina substantivo). A oposição paciente/agente pode ajudar com certos substantivos deverbais, mas não substitui a análise de regência e sentido.
 - Classificar as orações do Período Composto por Coordenação (Assindéticas e Sindéticas: Aditiva, Adversativa, Alternativa, Conclusiva e Explicativa) e por Subordinação (Substantivas, Adjetivas Restritivas vs. Explicativas, e Adverbiais).
 - Dominar as regras de Pontuação (uso da vírgula, proibição de separar Sujeito-Verbo-Complemento, vírgula em adjuntos adverbiais deslocados e orações adjetivas), Acentuação Gráfica (oxítonas, paroxítonas, proparoxítonas, hiatos, Novo Acordo Ortográfico) e uso dos 4 'Porquês'.
 
@@ -47,7 +47,7 @@ Tríade final da gramática normativa desenvolvida nesta revisão:
   - **Obedecer e Desobedecer:** Sempre **VTI (exigem preposição A: "obedeça ÀS normas do edital")**.
   - **Preferir:** É VTDI — **Prefere-se X A Y** (NUNCA use "prefiro mais X do que Y"! Correto: *"Prefiro prevenir **a** remediar"*).
   - **Esquecer e Lembrar:** Sem pronome oblíquo = **VTD** (*"Esqueci o crachá"*); com pronome oblíquo (*me, te, se, nos*) = **VTI com preposição DE** (*"Esqueci-me **do** crachá"*).
-  - **Chegar e Ir:** Exigem preposição **A** indicando destino (e não "em": *"Chegou **à** unidade de saúde"*).
+  - **Chegar e Ir:** Na construção formal exemplificada, usa-se **a**: *"Chegou **à** unidade de saúde"*. Com **ir**, também é possível **para** indicando destino: *"Foi para a unidade"*. A preposição depende da construção; não se conclui que todo destino exija **a**.
 - **Emprego do Sinal Indicativo de Crase (`à` = preposição `a` + artigo feminino `a` ou pronome `aquela/aquele/aquilo`):**
 
   - **Casos PROIBIDOS de Crase (Nunca ocorre crase antes de):** (1) Palavras **masculinas** (*andar a pé, vendas a prazo*); (2) **Verbos no infinitivo** (*a partir de, começou a trabalhar*); (3) Artigo indefinido **uma**; (4) Pronomes pessoais (*ela, você, mim*), indefinidos (*toda, cada, qualquer, ninguém*) e demonstrativos (*esta, essa*); (5) Palavras repetidas (*gota a gota, cara a cara, dia a dia*); (6) **"A" no singular antes de palavra no plural** (ex.: *"Refiro-me **a** medidas preventivas"* — sem S = sem crase!).
@@ -56,7 +56,7 @@ Tríade final da gramática normativa desenvolvida nesta revisão:
 - **Regras de Pontuação (Vírgula):**
 
   - **PROIBIÇÃO ABSOLUTA (Crime Sintático):** **JAMAIS se separa com uma única vírgula o Sujeito do Verbo, nem o Verbo de seus Complementos (OD/OI)!**
-  - **Casos Obrigatórios da Vírgula:** Isolar o **Vocativo**, o **Aposto explicativo**, o **Adjunto Adverbial deslocado de longa extensão** (3 ou mais palavras), as **Orações Subordinadas Adjetivas Explicativas** e as **Orações Subordinadas Adverbiais antepostas/intercaladas**.
+  - **Casos Obrigatórios da Vírgula:** Isolar o **Vocativo**, o **Aposto explicativo**, o **Adjunto Adverbial deslocado de longa extensão** (a extensão e a clareza da construção orientam a análise; não há limite universal de três palavras), as **Orações Subordinadas Adjetivas Explicativas** e as **Orações Subordinadas Adverbiais antepostas/intercaladas**.
 
 #### 3. Contextualização, Exemplos Práticos e Estudo de Caso Aplicado
 
@@ -65,9 +65,9 @@ Estudo de Caso Aplicado: Análise de Pontuação e Sentido: Oração Adjetiva Ex
 **Situação Prática:** Analise os dois períodos abaixo e responda se a pontuação está correta e qual o efeito da retirada das vírgulas no segundo período: (Período 1) 'Todos os Agentes de Combate às Endemias aprovados no concurso de Porto Velho, iniciarão o curso introdutório no próximo mês.'; (Período 2) 'Os moradores do bairro, que limparam seus quintais, elogiaram a campanha.'
 
 1. **Passo 1:** Passo 1 (Analisar o Período 1): O sujeito do verbo 'iniciarão' é todo o bloco 'Todos os Agentes de Combate às Endemias aprovados no concurso de Porto Velho'. A vírgula colocada logo antes de 'iniciarão' separa diretamente o Sujeito do Verbo, o que é um ERRO GRAVÍSSIMO de pontuação (por mais longo que seja o sujeito, jamais se põe vírgula entre o sujeito e o verbo!).
-2. **Passo 2:** Passo 2 (Analisar o Período 2): A oração 'que limparam seus quintais' está entre vírgulas, sendo uma Oração Subordinada Adjetiva EXPLICATIVA (significa que TODOS os moradores do bairro limparam seus quintais). Se retirarmos as duas vírgulas, a frase continua gramaticalmente correta, mas vira Adjetiva RESTRITIVA, mudando o sentido (passa a significar que APENAS os moradores que limparam os quintais elogiaram a campanha!).
+2. **Passo 2:** Passo 2 (Analisar o Período 2): A oração 'que limparam seus quintais' está entre vírgulas, sendo uma Oração Subordinada Adjetiva EXPLICATIVA (significa que TODOS os moradores do bairro limparam seus quintais). Se retirarmos as duas vírgulas, a frase continua gramaticalmente correta, mas vira Adjetiva RESTRITIVA, mudando o sentido (a oração passa a delimitar os moradores de que se fala: os que limparam os quintais. Isso não prova, isoladamente, que existam moradores que não limparam nem que nenhum outro morador tenha elogiado a campanha).
 
-**Conclusão Aplicada:** Período 1 = Incorreto (vírgula proibida entre sujeito e verbo); Período 2 = Correto, e a retirada das vírgulas mantém a correção gramatical, mas altera o sentido (de explicativo/total para restritivo/parcial).
+**Conclusão Aplicada:** Período 1 = Incorreto (vírgula proibida entre sujeito e verbo); Período 2 = Correto, e a retirada das vírgulas mantém a correção gramatical, mas altera o sentido (a informação acessória passa a delimitar o referente; não se deve deduzir automaticamente a existência de um grupo excluído).
 
 #### 4. Material Complementar e Aprofundamento Técnico (Foco IBGP)
 
@@ -174,17 +174,6 @@ A mudança de transitividade (com ou sem preposição) muda completamente o sent
 ## Bloco 3: Bloco 11.3 — Regência Verbal dos 12 Verbos Campeões da IBGP e Regência com Pronomes Relativos (Onde, Aonde, Cujo, Em que, A que)
 
 ### Teoria Base
-
-### Quadro Sistemático de Regência Nominal e Distinções de Regência Verbal
-1. **Regência Nominal (Substantivos, Adjetivos e Advérbios + Preposição)**:
-   - **Acessível** *a*; **Acostumado** *a / com*; **Afável** *com / para com*; **Alheio** *a*; **Ansioso** *por / para / de*; **Apto** *a / para*; **Aversão** *a / por*; **Benéfico** *a*; **Capacidade** *de / para*; **Compatível** *com*; **Contemporâneo** *a / de*; **Contíguo** *a*; **Desfavorável** *a*; **Escasso** *de*; **Fiel** *a*; **Grato** *a*; **Hábil** *em*; **Imune** *a / de*; **Incompatível** *com*; **Indeciso** *em*; **Inerente** *a*; **Leal** *a*; **Necessário** *a*; **Nocivo** *a*; **Obediência** *a*; **Paralelo** *a*; **Passível** *de*; **Preferência** *a / por*; **Propenso** *a*; **Próximo** *a / de*; **Respeito** *a / com / por / para com*; **Sensível** *a*; **Sito** *em*; **Suspeito** *de*.
-   - **Proibição de Complemento Único para Regências Diferentes**: Se dois nomes ou verbos exigem preposições distintas, não devem compartilhar o mesmo complemento sem ajuste (*"O agente declarou obediência **às** normas e zelo **por elas**"* — e não *"obediência e zelo às normas"*, pois tem-se *zelo por*).
-2. **Pronomes Relativos + Preposição (*Onde, Aonde, De onde, Por onde*)**:
-   - A escolha não depende apenas da ideia vaga de "movimento", mas da **preposição exigida pelo verbo ou nome da oração subordinada**:
-     - *Morar / residir / estar **em*** → **onde / em que** (*"O bairro **onde** trabalhamos"*).
-     - *Ir / chegar / retornar **a*** → **aonde / a que** (*"O distrito **aonde** a equipe retornou"*).
-     - *Sair / provir / voltar **de*** → **de onde** (*"A localidade **de onde** provieram as amostras"*, mesmo havendo deslocamento!).
-     - *Passar / transitar **por*** → **por onde** (*"A trilha **por onde** passaram"*).<!-- AUDITORIA:POR11 -->
 
 ### Quadro Sistemático de Regência Nominal e Distinções de Regência Verbal
 1. **Regência Nominal (Substantivos, Adjetivos e Advérbios + Preposição)**:

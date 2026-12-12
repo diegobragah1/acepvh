@@ -1066,9 +1066,9 @@ IV — é vedada a interrupção de continuidade territorial do Município ou Di
 ### Flashcards (4)
 
 - **Card 1:** Quais são os 3 símbolos oficiais do Município de Porto Velho segundo o Art. 3º da LOM-PVH? -> A Bandeira, o Hino e o Brasão.
-- **Card 2:** Quantas moradias e quais equipamentos públicos são exigidos na povoação-sede para criar um Distrito em Porto Velho (Art. 5º, II da LOM-PVH)? -> Pelo menos 50 (cinquenta) moradias, escola pública, posto de saúde e posto policial.
+- **Card 2:** Quantas moradias e quais equipamentos públicos são exigidos na povoação-sede para criar um Distrito em Porto Velho (Art. 43, II da LOM-PVH)? -> Pelo menos 50 (cinquenta) moradias, escola pública, posto de saúde e posto policial.
 - **Card 3:** Qual é a natureza do serviço de transporte coletivo urbano na Lei Orgânica de Porto Velho (Art. 7º)? -> Serviço público de interesse local de caráter ESSENCIAL.
-- **Card 4:** Por meio de qual instrumento legal se faz a criação, a organização ou a supressão de Distritos em Porto Velho (Art. 4º da LOM)? -> Por Lei Municipal, observada a legislação estadual e os requisitos do Art. 5º da LOM.
+- **Card 4:** Por meio de qual instrumento legal se faz a criação, a organização ou a supressão de Distritos em Porto Velho (Art. 7º, XVII da LOM)? -> Por Lei Municipal, observada a legislação estadual e os requisitos do art. 43 da LOM.
 
 ## Bloco 5: Texto Integral Comentado da LOM-PVH (Parte 2 — Arts. 45 a 109): Poder Legislativo (Câmara Municipal), Processo Legislativo, Fiscalização Contábil (TCE-RO) e Poder Executivo (Prefeito, Secretários, Conselhos, Guarda e PGM)
 
@@ -2173,10 +2173,10 @@ V — a realização de até duas consultas por ano, vedadas nos quatro meses qu
 
 ### Flashcards (4)
 
-- **Card 1:** Qual é o prazo que o Prefeito de Porto Velho tem para sancionar ou vetar um projeto de lei aprovado pela Câmara (Art. 69 da LOM)? -> 15 (quinze) dias úteis, comunicando os motivos do veto ao Presidente da Câmara em 48 horas.
+- **Card 1:** Qual é o prazo que o Prefeito de Porto Velho tem para sancionar ou vetar um projeto de lei aprovado pela Câmara (Art. 72 da LOM)? -> 15 (quinze) dias úteis, comunicando os motivos do veto ao Presidente da Câmara em 48 horas.
 - **Card 2:** Qual é o quórum exigido na Câmara Municipal de Porto Velho para derrubar o parecer prévio do TCE-RO sobre as contas anuais do Prefeito? -> 2/3 (dois terços) dos membros da Câmara Municipal.
 - **Card 3:** Por quantos dias consecutivos o Prefeito de Porto Velho pode ausentar-se do Município sem licença da Câmara Municipal? -> Por até 15 (quinze) dias consecutivos (acima de 15 dias exige licença da Câmara, sob pena de perda do cargo).
-- **Card 4:** Qual é o quórum para rejeitar (derrubar) o veto do Prefeito na Câmara Municipal de Porto Velho? -> Maioria absoluta dos Vereadores, no prazo de 30 dias contados do recebimento.
+- **Card 4:** Qual é o quórum para rejeitar (derrubar) o veto do Prefeito na Câmara Municipal de Porto Velho? -> Maioria absoluta dos vereadores. A Câmara aprecia o veto em 30 dias contados da leitura em Plenário (art. 72, § 4º).
 
 ## Bloco 6: Texto Integral Comentado da LOM-PVH (Parte 3 — Arts. 110 a 239 + DT-1 a DT-8): Tributação, Orçamento, Ordem Econômica (Saneamento Básico), Ordem Social (Saúde, Educação, Meio Ambiente) e Disposições Gerais/Transitórias
 

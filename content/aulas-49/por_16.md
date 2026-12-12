@@ -55,7 +55,7 @@ Fonte primária: [Acordo Ortográfico — Câmara](https://www.camara.leg.br/int
 
 ### 3. Pares de palavras para distinguir pelo contexto
 - **Mal** (oposto de *bem* — advérbio/conjunção temporal) vs. **Mau** (oposto de *bom* — adjetivo: *mau cheiro, mau hábito*).
-- **Onde** (lugar fixo, verbos estáticos: *morar, estar, ficar*) vs. **Aonde** (movimento *a + onde*, verbos que pedem a preposição *a*: *ir aonde, chegar aonde*).
+- **Onde** (construção que pede **em**: *onde mora*) vs. **Aonde** (**a + onde**, com regência de **a**: *aonde vai*). Movimento, sozinho, não decide: *de onde veio*, *por onde passou*, *para onde foi*.
 - **Há** (tempo decorrido = *faz* ou sentido de *existir*: *"Há dois anos atuo na SEMUSA"*) vs. **A** (tempo futuro ou distância: *"Daqui a duas semanas sairá o edital"*).
 - **Afim** (adjetivo = *semelhante, correlato*: *"ideias afins"*) vs. **A fim de** (locução prepositiva de **finalidade** = *para*: *"Estudou a fim de passar"*).
 
@@ -112,17 +112,8 @@ Fonte primária: [Acordo Ortográfico — Câmara](https://www.camara.leg.br/int
 
 ### Relações Som-Grafema (S/Z, X/CH, G/J, Ç/SS) e Convenções de Maiúsculas/Minúsculas
 1. **Emprego de S e Z**:
-   - Grafam-se com **S**: sufixos formadores de adjetivos pátrios/origem (**-ês, -esa**: *português, rondoniense*), sufixos **-oso/-osa** (*perigoso, chuvoso*), formas dos verbos **pôr e querer** (*pus, pusera, quis, quisesse*) e verbos derivados de nomes que já possuem **S** no radical (*análise → analisar*; *pesquisa → pesquisar*; *paralisia → paralisar*).
-   - Grafam-se com **Z**: sufixos **-ez / -eza** formadores de substantivos abstratos derivados de adjetivos (*limpo → limpeza*; *rígido → rigidez*; *sensato → sensatez*) e verbos terminados em **-izar** cuja palavra primitiva **não possui S** no radical (*atual → atualizar*; *higiênico → higienizar*; *concreto → concretizar*).
-2. **Emprego de X e CH**:
-   - Grafam-se com **X**: normalmente após ditongo (*caixa, peixe, frouxo* — exceção: *recauchutar*), após a sílaba inicial **en-** (*enxada, enchente* é com **ch** porque deriva de *cheio*: *en + cheio → encher/enchente*; *enxergar, enxame, enxaqueca*) e após a sílaba inicial **me-** (*mexer, mexilhão* — exceção: *mecha*).
-3. **Emprego de G e J**:
-   - Grafam-se com **G**: substantivos terminados em **-agem, -igem, -ugem** (*viagem [substantivo], vertigem, ferrugem* — exceção: *pajem, lambujem*). Atenção: *viajem* com **J** é forma do Presente do Subjuntivo do verbo *viajar* (*"Espero que eles viajem em segurança"*).<!-- AUDITORIA:POR16 -->
-
-### Relações Som-Grafema (S/Z, X/CH, G/J, Ç/SS) e Convenções de Maiúsculas/Minúsculas
-1. **Emprego de S e Z**:
-   - Grafam-se com **S**: sufixos formadores de adjetivos pátrios/origem (**-ês, -esa**: *português, rondoniense*), sufixos **-oso/-osa** (*perigoso, chuvoso*), formas dos verbos **pôr e querer** (*pus, pusera, quis, quisesse*) e verbos derivados de nomes que já possuem **S** no radical (*análise → analisar*; *pesquisa → pesquisar*; *paralisia → paralisar*).
-   - Grafam-se com **Z**: sufixos **-ez / -eza** formadores de substantivos abstratos derivados de adjetivos (*limpo → limpeza*; *rígido → rigidez*; *sensato → sensatez*) e verbos terminados em **-izar** cuja palavra primitiva **não possui S** no radical (*atual → atualizar*; *higiênico → higienizar*; *concreto → concretizar*).
+   - Grafam-se com **S**: sufixos formadores de adjetivos pátrios/origem (**-ês, -esa**: *português, portuguesa*; em *rondoniense*, o sufixo é **-ense**), sufixos **-oso/-osa** (*perigoso, chuvoso*), formas dos verbos **pôr e querer** (*pus, pusera, quis, quisesse*) e verbos derivados de nomes que já possuem **S** no radical (*análise → analisar*; *pesquisa → pesquisar*; *paralisia → paralisar*).
+   - Grafam-se com **Z**: sufixos **-ez / -eza** formadores de substantivos abstratos derivados de adjetivos (*limpo → limpeza*; *rígido → rigidez*; *sensato → sensatez*) e verbos terminados em **-izar** com o sufixo **-izar** (*-iz-* + *-ar*) acrescentado à base (*atual → atualizar*; *higiênico → higienizar*; *concreto → concretizar*).
 2. **Emprego de X e CH**:
    - Grafam-se com **X**: normalmente após ditongo (*caixa, peixe, frouxo* — exceção: *recauchutar*), após a sílaba inicial **en-** (*enxada, enchente* é com **ch** porque deriva de *cheio*: *en + cheio → encher/enchente*; *enxergar, enxame, enxaqueca*) e após a sílaba inicial **me-** (*mexer, mexilhão* — exceção: *mecha*).
 3. **Emprego de G e J**:
@@ -134,7 +125,7 @@ Fonte primária: [Acordo Ortográfico — Câmara](https://www.camara.leg.br/int
 | Par / Expressão | Regra de Substituição Rápida | Exemplo em Contexto Sanitário |
 | :--- | :--- | :--- |
 | **Mal** × **Mau** | *Mal* (advérbio/subst./conj.) opõe-se a **Bem**; *Mau* (adjetivo) opõe-se a **Bom** | *"Agente mal equipado"* (bem) vs. *"Mau procedimento"* (bom) |
-| **Onde** × **Aonde** | *Onde* indica permanência (**em** algum lugar); *Aonde* indica movimento (**para** algum lugar) | *"Bairro onde atua"* vs. *"Setor aonde o agente chegou"* |
+| **Onde** × **Aonde** | *Onde* corresponde a **em que lugar**; *aonde*, a **a que lugar**, quando a regência exige **a**. Para destino com **para**, use **para onde** | *"Bairro onde atua"* vs. *"Setor aonde o agente chegou"* |
 | **Há** × **A** | *Há* = tempo passado (**faz**) ou existir; *A* = tempo futuro ou distância | *"Há dois anos houve surto"* vs. *"Daqui a duas semanas haverá LIRAa"* |
 | **Senão** × **Se não** | *Senão* = do contrário / caso contrário / exceto; *Se não* = caso não (condicional) | *"Vistorie hoje, senão perde o prazo"* vs. *"Se não chover, aplicaremos UBV"* |
 | **Afim** × **A fim de** | *Afim* = afinidade/semelhança (adjetivo); *A fim de* = finalidade (**para**) | *"Áreas afins"* vs. *"Saiu a fim de eliminar focos"* |

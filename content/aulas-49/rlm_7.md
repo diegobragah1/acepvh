@@ -84,7 +84,7 @@ Fórmulas essenciais e critérios de decisão rápida para PA, PG, Contagem e Pr
 
 ### Flashcards (2)
 
-- **Card 1:** Quando usar Arranjo e quando usar Combinação na Análise Combinatória? -> Arranjo: a ordem dos elementos escolhidos IMPORTA (senhas, pódio, cargos distintos). Combinação: a ordem NÃO importa (formar comissões, equipes, grupos de trabalho).
+- **Card 1:** Quando usar Arranjo e quando usar Combinação na Análise Combinatória? -> Arranjo: a ordem dos elementos escolhidos IMPORTA (senhas sem repetição, pódio, cargos distintos). Combinação: a ordem NÃO importa (formar comissões, equipes, grupos de trabalho).
 - **Card 2:** Qual a fórmula do termo geral da PA e da PG? -> PA: an = a1 + (n - 1).r | PG: an = a1 . q^(n - 1).
 
 ## Bloco 2: Bloco 7.2 — Desenvolvimento Integral Passo a Passo: Análise Combinatória (PFC, Arranjos, Permutações e Combinações)
@@ -149,7 +149,7 @@ Na apostila '20. Análise Combinatória.pdf' (559 mil tokens!): • Princípio M
 
 2.3.2Diferença Decisiva entre Arranjo Simples (Ordem Importa!) e Combinação Simples (Ordem Não Importa!) 20. Análise Combinatória.pdf
 
-Para escolher p elementos dentre n disponíveis (p < n), faça a pergunta: 'Se eu inverter a ordem dos escolhidos, muda o resultado?': • SIM, A ORDEM IMPORTA (senhas, pódio 1º/2º/3º lugar, cargos distintos de presidente e tesoureiro) → ARRANJO: Aₙ,ₚ = n! / (n - p)!; • NÃO, A ORDEM NÃO IMPORTA (formar comissões, equipes de plantão, grupos de trabalho, duplas, apertos de mão) → COMBINAÇÃO: Cₙ,ₚ = n! / [p! · (n - p)!].
+Para escolher p elementos dentre n disponíveis (p < n), faça a pergunta: 'Se eu inverter a ordem dos escolhidos, muda o resultado?': • SIM, A ORDEM IMPORTA (senhas sem repetição, pódio 1º/2º/3º lugar, cargos distintos de presidente e tesoureiro) → ARRANJO: Aₙ,ₚ = n! / (n - p)!; • NÃO, A ORDEM NÃO IMPORTA (formar comissões, equipes de plantão, grupos de trabalho, duplas, apertos de mão) → COMBINAÇÃO: Cₙ,ₚ = n! / [p! · (n - p)!].
 
 2.3.3Probabilidade em Espaços Amostrais Finitos: Definição de Laplace, União, Eventos Independentes e Complementar 21. Probabilidade.pdf (200.807 tokens)
 
@@ -171,7 +171,7 @@ Conjunto de todos os resultados possíveis de um experimento aleatório (Gabarit
 
 Arranjo vs. Combinação
 
-No Arranjo a ordem importa (senhas, pódio, cargos diferentes); na Combinação a ordem NÃO importa (comissões, equipes de trabalho, duplas de plantão).
+No Arranjo a ordem importa (senhas sem repetição, pódio, cargos diferentes); na Combinação a ordem NÃO importa (comissões, equipes de trabalho, duplas de plantão).
 
 Probabilidade Complementar
 
@@ -282,7 +282,7 @@ Estudo de Caso Resolvido #6: Exemplo Resolvido 3 (Sequência Cíclica de Letras)
 
 Arranjo Simples vs. Combinação Simples
 
-No Arranjo a ordem dos escolhidos altera o resultado (senhas, pódio, cargos distintos); na Combinação a ordem não altera o grupo (comissões, equipes), exigindo dividir por p!.
+No Arranjo a ordem dos escolhidos altera o resultado (senhas sem repetição, pódio, cargos distintos); na Combinação a ordem não altera o grupo (comissões, equipes), exigindo dividir por p!.
 
 Sorteio COM Reposição vs. Sorteio SEM Reposição
 
@@ -360,7 +360,7 @@ Checklist de Domínio Obrigatório antes de avançar para a próxima Aula:
 
 1. Definições Essenciais de Bolso:
 
-- **Arranjo Simples (Aₙ,ₚ):** Agrupamento ordenado de p elementos escolhidos dentre n disponíveis, no qual a ORDEM dos elementos IMPORTA (ex: senhas, pódio, cargos de Presidente e Vice).
+- **Arranjo Simples (Aₙ,ₚ):** Agrupamento ordenado de p elementos escolhidos dentre n disponíveis, no qual a ORDEM dos elementos IMPORTA (ex: senhas sem repetição, pódio, cargos de Presidente e Vice).
 - **Combinação Simples (Cₙ,ₚ):** Subconjunto não ordenado de p elementos escolhidos dentre n disponíveis, no qual a ORDEM dos elementos NÃO importa (ex: comissões, equipes, duplas de plantão).
 - **Probabilidade Clássica de Laplace:** Razão entre o número de elementos do evento favorável n(E) e o número total de elementos do espaço amostral equiprovável n(Ω): P(E) = n(E) / n(Ω).
 
@@ -387,7 +387,7 @@ Quadro Resumo: Fórmulas de Análise Combinatória e Probabilidade
 1. Fatoriais: 0! = 1; 3! = 6; 4! = 24; 5! = 120; 6! = 720.
 2. Ordem importa = Arranjo; Ordem não importa (comissão/equipe) = Combinação (divide por p!).
 3. Anagramas com repetição = n! ÷ (repetidas!).
-4. Probabilidade = Favoráveis ÷ Possíveis; 'E' multiplica; 'OU' soma (menos a interseção).
+4. Com resultados equiprováveis, Probabilidade = Favoráveis ÷ Possíveis; 'E' multiplica; 'OU' soma (menos a interseção).
 5. Argumentos: Premissas = V; comece pela simples ou pelo 'E'.
 6. Conjuntos: comece pela interseção; n(A ∪ B) = n(A) + n(B) − n(A ∩ B); Total de subconjuntos = 2ⁿ.
 7. Ciclos: divida a posição pedida pelo tamanho do bloco e olhe o resto (resto 0 = último!).
@@ -487,7 +487,7 @@ Na prova da banca IBGP, antes de fazer qualquer conta de Análise Combinatória,
 
 ### Flashcards (3)
 
-- **Card 1:** Qual é a diferença prática entre Arranjo e Combinação na hora de montar a conta? -> Arranjo (a ordem importa: senhas, cargos diferentes): apenas multiplica os tracinhos. Combinação (a ordem NÃO importa: comissões, equipes): multiplica os tracinhos e DIVIDE pelo fatorial do número de vagas (p!).
+- **Card 1:** Qual é a diferença prática entre Arranjo e Combinação na hora de montar a conta? -> Arranjo (a ordem importa: senhas sem repetição, cargos diferentes): apenas multiplica os tracinhos. Combinação (a ordem NÃO importa: comissões, equipes): multiplica os tracinhos e DIVIDE pelo fatorial do número de vagas (p!).
 - **Card 2:** Como calcular o número de anagramas de uma palavra com letras repetidas (ex: ARARA, 5 letras com 3 A e 2 R)? -> Divide o fatorial do total de letras pelo fatorial de cada repetição: 5! / (3! . 2!) = 120 / (6 . 2) = 10.
 - **Card 3:** Qual é a fórmula da Probabilidade da União de dois eventos P(A U B)? -> P(A U B) = P(A) + P(B) - P(A interseção B).
 

@@ -548,12 +548,14 @@ Quadro Resumo: Remédios Constitucionais (Art. 5º) e Regras da Administração 
 - **Card 3:** Qual a diferença entre Função de Confiança e Cargo em Comissão no Art. 37, V da CF/88? -> • Função de Confiança: exercida EXCLUSIVAMENTE por servidores ocupantes de cargo efetivo. • Cargo em Comissão: livre nomeação e exoneração (com percentual mínimo preenchido por servidores de carreira).
 - **Card 4:** Quais são os 7 cargos privativos de brasileiro NATO segundo o Art. 12, § 3º da CF/88 (Mnemônico MP3.COM)? -> Ministro do STF; Presidente e Vice-Presidente da República; Presidente da Câmara dos Deputados; Presidente do Senado Federal; Carreira Diplomática; Oficial das Forças Armadas; e Ministro de Estado da Defesa.
 
-## Bloco 5: Bloco 5.5 — Texto Constitucional Integral Consolidado (100% dos Artigos): Título I (Arts. 1º a 4º) e Título II Completo (Art. 5º com os 79 Incisos, Direitos Sociais Arts. 6º a 11, Nacionalidade Arts. 12 e 13, Direitos Políticos Arts. 14 a 16 e Partidos Políticos Art. 17)
+## Bloco 5: Bloco 5.5 — Texto constitucional de referência: Título I (Arts. 1º a 4º) e Título II Completo (Art. 5º com os incisos, Direitos Sociais Arts. 6º a 11, Nacionalidade Arts. 12 e 13, Direitos Políticos Arts. 14 a 16 e Partidos Políticos Art. 17)
 
 ### Teoria Base
 
+**Atualização legal.** Em 3 de dezembro de 2026, a EC nº 142 acrescentou ao art. 5º os incisos XLVI-A (regime legal de organizações criminosas de alta lesividade), LXXX (tutela judicial efetiva às vítimas) e LXXXI (finalidades da imposição e da execução da pena). Também incluiu a prisão provisória no art. 15, III-A, durante o recolhimento. Para questões do concurso, observe o marco normativo aplicável ao edital ou à prova. [Fonte oficial](https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc142.htm).
+
 ### 🎯 Guia Didático Destrinchado — Constituição Federal de 1988 (Títulos I e II: Arts. 1º a 17 na Íntegra)
-> **Como Dominar os 79 Incisos do Art. 5º e os Arts. 1º a 17 da CF/88:** A banca IBGP adora cobrar a diferença entre os **Fundamentos (Art. 1º)**, **Objetivos (Art. 3º)** e **Princípios Internacionais (Art. 4º)**, além dos **Remédios Constitucionais**, **Domicílio (inciso XI)**, **Cargos Privativos de Nato (Art. 12, § 3º)** e **Direitos Sociais (Arts. 6º a 11)**. Veja o mapa de bolso:
+> **Como estudar o art. 5º e os Arts. 1º a 17 da CF/88:** A banca IBGP adora cobrar a diferença entre os **Fundamentos (Art. 1º)**, **Objetivos (Art. 3º)** e **Princípios Internacionais (Art. 4º)**, além dos **Remédios Constitucionais**, **Domicílio (inciso XI)**, **Cargos Privativos de Nato (Art. 12, § 3º)** e **Direitos Sociais (Arts. 6º a 11)**. Veja o mapa de bolso:
 
 | Tópico Constitucional (Arts. 1º a 17) | Regra de Ouro / Mnemônico | Pegadinha Clássica IBGP (FALSO!) |
 | :--- | :--- | :--- |
@@ -565,7 +567,7 @@ Quadro Resumo: Remédios Constitucionais (Art. 5º) e Regras da Administração 
 
 #### Texto Constitucional Oficial Consolidado — Títulos I e II da Constituição Federal de 1988 (Arts. 1º a 17 Completos)
 
-> **Cobertura 100% Integral:** Transcrição integral e atualizada do **Título I (Dos Princípios Fundamentais — Arts. 1º a 4º)** e do **Título II (Dos Direitos e Garantias Fundamentais: Capítulo I — Dos Direitos e Deveres Individuais e Coletivos [Art. 5º com todos os 79 incisos e §§ 1º a 4º]; Capítulo II — Dos Direitos Sociais [Arts. 6º a 11]; Capítulo III — Da Nacionalidade [Arts. 12 e 13]; Capítulo IV — Dos Direitos Políticos [Arts. 14 a 16]; Capítulo V — Dos Partidos Políticos [Art. 17])**.
+> **Cobertura 100% Integral:** Transcrição integral e atualizada do **Título I (Dos Princípios Fundamentais — Arts. 1º a 4º)** e do **Título II (Dos Direitos e Garantias Fundamentais: Capítulo I — Dos Direitos e Deveres Individuais e Coletivos [Art. 5º com os incisos e §§ 1º a 4º]; Capítulo II — Dos Direitos Sociais [Arts. 6º a 11]; Capítulo III — Da Nacionalidade [Arts. 12 e 13]; Capítulo IV — Dos Direitos Políticos [Arts. 14 a 16]; Capítulo V — Dos Partidos Políticos [Art. 17])**.
 
 ### TÍTULO I — DOS PRINCÍPIOS FUNDAMENTAIS
 - **Art. 1º** A República Federativa do Brasil, formada pela união indissolúvel dos Estados e Municípios e do Distrito Federal, constitui-se em Estado democrático de direito e tem como fundamentos:
@@ -858,7 +860,7 @@ Quadro Resumo: Remédios Constitucionais (Art. 5º) e Regras da Administração 
 ### Resumo Estratégico
 
 - **Arts. 1º a 4º (Princípios Fundamentais):** Fundamentos (**SO-CI-DI-VA-PLU**), Tripartição de Poderes, Objetivos Fundamentais (**CON-GA-ERRA-PRO**) e 10 Princípios das Relações Internacionais + Integração Latino-Americana (**Art. 4º, parágrafo único**).
-- **Art. 5º (79 Incisos + §§ 1º a 4º):** Inviolabilidade do domicílio (**inc. XI** — dia c/ ordem judicial, ou a qualquer hora em flagrante, desastre ou socorro; atuação do ACE observa consentimento ou autorização legal/judicial), direito de petição e certidões (**inc. XXXIV**), remédios constitucionais (**HC, MS, MI, HD, Ação Popular**), tratados de direitos humanos (**§ 3º**: quórum de 3/5 em 2 turnos nas 2 Casas = equivalência a Emenda Constitucional) e razoável duração do processo (**inc. LXXVIII** e **inc. LXXIX** proteção de dados pessoais — EC 115/2022).
+- **Art. 5º (com os incisos + §§ 1º a 4º):** Inviolabilidade do domicílio (**inc. XI** — dia c/ ordem judicial, ou a qualquer hora em flagrante, desastre ou socorro; atuação do ACE observa consentimento ou autorização legal/judicial), direito de petição e certidões (**inc. XXXIV**), remédios constitucionais (**HC, MS, MI, HD, Ação Popular**), tratados de direitos humanos (**§ 3º**: quórum de 3/5 em 2 turnos nas 2 Casas = equivalência a Emenda Constitucional) e razoável duração do processo (**inc. LXXVIII** e **inc. LXXIX** proteção de dados pessoais — EC 115/2022).
 - **Arts. 6º a 11 (Direitos Sociais):** 11 direitos sociais no caput do **Art. 6º** + renda básica familiar (EC 114/2021); direitos dos trabalhadores urbanos e rurais (**Art. 7º**); associação profissional ou sindical (**Art. 8º** — vedada dispensa do dirigente sindical desde o registro da candidatura até **1 ano** após o mandato) e direito de greve (**Art. 9º**).
 - **Arts. 12 a 17 (Nacionalidade, Direitos Políticos e Partidos Políticos):** Brasileiros natos e naturalizados, cargos privativos de brasileiro nato (**MP3.COM** no **Art. 12, § 3º**), alistamento e voto, idades mínimas de elegibilidade (**35/30/21/18**), inelegibilidades reflexas (**Art. 14, § 7º**), vedação de cassação de direitos políticos (**Art. 15** — apenas perda ou suspensão) e anterioridade anual eleitoral (**Art. 16**).
 

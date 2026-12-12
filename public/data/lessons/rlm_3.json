@@ -402,8 +402,8 @@
         {
           "f": "Qual é a fórmula do 'Pior Cenário' para garantir K elementos na mesma gaveta quando há N gavetas (Princípio da Casa dos Pombos)?",
           "front": "Qual é a fórmula do 'Pior Cenário' para garantir K elementos na mesma gaveta quando há N gavetas (Princípio da Casa dos Pombos)?",
-          "b": "Mínimo = N . (K - 1) + 1.",
-          "back": "Mínimo = N . (K - 1) + 1.",
+          "b": "N × (K − 1) + 1 garante K. O número é mínimo se for possível pôr K − 1 elementos em cada gaveta.",
+          "back": "N × (K − 1) + 1 garante K. O número é mínimo se for possível pôr K − 1 elementos em cada gaveta.",
           "lessonTitle": "3. Grandezas e medidas: quantidade, tempo, comprimento, capacidade e massa"
         },
         {

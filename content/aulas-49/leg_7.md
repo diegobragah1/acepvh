@@ -101,7 +101,7 @@ A **Lei Federal nº 12.527, de 18 de novembro de 2011 (Lei de Acesso à Informa�
 ### Flashcards (2)
 
 - **Card 1:** Quais são os 3 graus de sigilo e seus prazos máximos na Lei 12.527/2011 (Art. 24), e qual o prazo da informação pessoal (Art. 31)? -> Ultrassecreta: 25 anos; Secreta: 15 anos; Reservada: 5 anos. Informação Pessoal (intimidade/vida privada): até 100 anos (independe de classificação de sigilo).
-- **Card 2:** Qual a diferença entre Autenticidade, Integridade e Primariedade no Art. 4º da LAI? -> Autenticidade: certeza da autoria/origem. Integridade: informação não modificada. Primariedade: coletada na fonte com o máximo de detalhamento possível, sem modificações.
+- **Card 2:** Qual a diferença entre Autenticidade, Integridade e Primariedade no art. 6º da LAI? -> Autenticidade: certeza da autoria/origem. Integridade: informação não modificada. Primariedade: coletada na fonte com o máximo de detalhamento possível, sem modificações.
 
 ## Bloco 2: Bloco 7.2 — LAI estadual e municipal: normas, prazos, recursos e sigilo
 
@@ -164,8 +164,8 @@ Distinguir LAI federal, Lei RO 3.166/2013 (alterada pela Lei 6.385/2026) e Decre
 
 ### Flashcards (2)
 
-- **Card 1:** Qual a lei estadual de Rondônia que regulamenta o Acesso à Informação e qual órgão gere o e-SIC na Prefeitura de Porto Velho? -> Rondônia: Lei Estadual nº 3.166/2013 (e Decreto nº 17.145/2012), sob controle da CGE/RO. Porto Velho: e-SIC e Portal da Transparência geridos pela Controladoria Geral do Município (CGM).
-- **Card 2:** Como a LAI e o Decreto Municipal nº 18.310/2022 tratam os prontuários médicos nominais de pacientes da SEMUSA vs. dados epidemiológicos estatísticos? -> Prontuários e dados individuais de saúde são informações pessoais sensíveis de acesso restrito (Art. 31 da LAI); já os dados epidemiológicos agregados/estatísticos são de amplo acesso público.
+- **Card 1:** Qual a lei estadual de Rondônia que regulamenta o Acesso à Informação e qual órgão gere o e-SIC na Prefeitura de Porto Velho? -> Rondônia: Lei Estadual nº 3.166/2013 (e Decreto nº 17.145/2012), sob controle da CGE/RO. Porto Velho: a Ouvidoria-Geral é responsável pelo SIC municipal (art. 9º do Decreto nº 14.565/2017). A CGM atua na terceira instância recursal.
+- **Card 2:** Como a LAI e o Decreto Municipal nº 14.565/2017 tratam os prontuários médicos nominais de pacientes da SEMUSA vs. dados epidemiológicos estatísticos? -> Prontuários e dados individuais de saúde são informações pessoais sensíveis de acesso restrito (Art. 31 da LAI); já os dados epidemiológicos agregados/estatísticos são de amplo acesso público.
 
 ## Bloco 3: Bloco 7.3 — Desenvolvimento Integral Passo a Passo, Subassuntos Destrinchados, Estudos de Caso Resolvidos e Atividade Prática de Fixação (Lei de Acesso à Informação - LAI (Lei Federal nº 12.527/2011))
 
@@ -461,10 +461,10 @@ Quadro Resumo: Prazos de Restrição de Acesso e Procedimento na Lei nº 12.527/
 
 ### Flashcards (4)
 
-- **Card 1:** Qual a definição de Primariedade, Autenticidade e Integridade na Lei de Acesso à Informação (Art. 4º)? -> • Primariedade: coletada na FONTE, com máximo detalhamento, sem modificações. • Autenticidade: certeza de QUEM produziu, expediu ou recebeu. • Integridade: informação NÃO MODIFICADA (origem, trânsito e destino).
+- **Card 1:** Qual a definição de Primariedade, Autenticidade e Integridade na Lei de Acesso à Informação (art. 6º)? -> • Primariedade: coletada na FONTE, com máximo detalhamento, sem modificações. • Autenticidade: certeza de QUEM produziu, expediu ou recebeu. • Integridade: informação NÃO MODIFICADA (origem, trânsito e destino).
 - **Card 2:** Qual o prazo que o órgão público tem para responder a um pedido de acesso à informação quando não puder dar acesso imediato (Art. 11)? -> Até 20 (vinte) dias, prorrogáveis por mais 10 (dez) dias mediante justificativa expressa (20 + 10 dias).
 - **Card 3:** Quais são os 3 graus de sigilo da informação pública e seus prazos máximos na LAI (Art. 24)? -> 1. Ultrassecreta: até 25 anos 2. Secreta: até 15 anos 3. Reservada: até 5 anos (Lembrete: Informação Pessoal = até 100 anos).
-- **Card 4:** Qual a diferença entre Autenticidade, Integridade e Primariedade na Lei de Acesso à Informação (Art. 4º)? -> Autenticidade = certeza de QUEM produziu/modificou; Integridade = informação NÃO modificada (origem, trânsito e destino); Primariedade = coletada direto na FONTE com o máximo de detalhamento.
+- **Card 4:** Qual a diferença entre Autenticidade, Integridade e Primariedade na Lei de Acesso à Informação (art. 6º)? -> Autenticidade = certeza de QUEM produziu/modificou; Integridade = informação NÃO modificada (origem, trânsito e destino); Primariedade = coletada direto na FONTE com o máximo de detalhamento.
 
 ## Bloco 4: Bloco 7.4 — Texto Integral da Lei Federal nº 12.527/2011 (Arts. 1º a 47) e Textos de Referência da Lei Estadual RO nº 3.166/2013 (com a Lei 6.385/2026) e do Decreto Municipal PVH nº 14.565/2017 (LAI)
 

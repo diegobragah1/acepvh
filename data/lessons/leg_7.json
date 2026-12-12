@@ -159,8 +159,8 @@
           "lessonTitle": "7. Legislações Federal (Lei Federal nº 12.527/2011), Estadual e Municipal (se houver) de Acesso à Informação"
         },
         {
-          "f": "Qual a diferença entre Autenticidade, Integridade e Primariedade no Art. 4º da LAI?",
-          "front": "Qual a diferença entre Autenticidade, Integridade e Primariedade no Art. 4º da LAI?",
+          "f": "Qual a diferença entre Autenticidade, Integridade e Primariedade no art. 6º da LAI?",
+          "front": "Qual a diferença entre Autenticidade, Integridade e Primariedade no art. 6º da LAI?",
           "b": "Autenticidade: certeza da autoria/origem. Integridade: informação não modificada. Primariedade: coletada na fonte com o máximo de detalhamento possível, sem modificações.",
           "back": "Autenticidade: certeza da autoria/origem. Integridade: informação não modificada. Primariedade: coletada na fonte com o máximo de detalhamento possível, sem modificações.",
           "lessonTitle": "7. Legislações Federal (Lei Federal nº 12.527/2011), Estadual e Municipal (se houver) de Acesso à Informação"
@@ -192,13 +192,13 @@
         {
           "f": "Qual a lei estadual de Rondônia que regulamenta o Acesso à Informação e qual órgão gere o e-SIC na Prefeitura de Porto Velho?",
           "front": "Qual a lei estadual de Rondônia que regulamenta o Acesso à Informação e qual órgão gere o e-SIC na Prefeitura de Porto Velho?",
-          "b": "Rondônia: Lei Estadual nº 3.166/2013 (e Decreto nº 17.145/2012), sob controle da CGE/RO. Porto Velho: e-SIC e Portal da Transparência geridos pela Controladoria Geral do Município (CGM).",
-          "back": "Rondônia: Lei Estadual nº 3.166/2013 (e Decreto nº 17.145/2012), sob controle da CGE/RO. Porto Velho: e-SIC e Portal da Transparência geridos pela Controladoria Geral do Município (CGM).",
+          "b": "Rondônia: Lei Estadual nº 3.166/2013 (e Decreto nº 17.145/2012), sob controle da CGE/RO. Porto Velho: a Ouvidoria-Geral é responsável pelo SIC municipal (art. 9º do Decreto nº 14.565/2017). A CGM atua na terceira instância recursal.",
+          "back": "Rondônia: Lei Estadual nº 3.166/2013 (e Decreto nº 17.145/2012), sob controle da CGE/RO. Porto Velho: a Ouvidoria-Geral é responsável pelo SIC municipal (art. 9º do Decreto nº 14.565/2017). A CGM atua na terceira instância recursal.",
           "lessonTitle": "7. Legislações Federal (Lei Federal nº 12.527/2011), Estadual e Municipal (se houver) de Acesso à Informação"
         },
         {
-          "f": "Como a LAI e o Decreto Municipal nº 18.310/2022 tratam os prontuários médicos nominais de pacientes da SEMUSA vs. dados epidemiológicos estatísticos?",
-          "front": "Como a LAI e o Decreto Municipal nº 18.310/2022 tratam os prontuários médicos nominais de pacientes da SEMUSA vs. dados epidemiológicos estatísticos?",
+          "f": "Como a LAI e o Decreto Municipal nº 14.565/2017 tratam os prontuários médicos nominais de pacientes da SEMUSA vs. dados epidemiológicos estatísticos?",
+          "front": "Como a LAI e o Decreto Municipal nº 14.565/2017 tratam os prontuários médicos nominais de pacientes da SEMUSA vs. dados epidemiológicos estatísticos?",
           "b": "Prontuários e dados individuais de saúde são informações pessoais sensíveis de acesso restrito (Art. 31 da LAI); já os dados epidemiológicos agregados/estatísticos são de amplo acesso público.",
           "back": "Prontuários e dados individuais de saúde são informações pessoais sensíveis de acesso restrito (Art. 31 da LAI); já os dados epidemiológicos agregados/estatísticos são de amplo acesso público.",
           "lessonTitle": "7. Legislações Federal (Lei Federal nº 12.527/2011), Estadual e Municipal (se houver) de Acesso à Informação"
@@ -269,8 +269,8 @@
       ],
       "flashcards": [
         {
-          "f": "Qual a definição de Primariedade, Autenticidade e Integridade na Lei de Acesso à Informação (Art. 4º)?",
-          "front": "Qual a definição de Primariedade, Autenticidade e Integridade na Lei de Acesso à Informação (Art. 4º)?",
+          "f": "Qual a definição de Primariedade, Autenticidade e Integridade na Lei de Acesso à Informação (art. 6º)?",
+          "front": "Qual a definição de Primariedade, Autenticidade e Integridade na Lei de Acesso à Informação (art. 6º)?",
           "b": "• Primariedade: coletada na FONTE, com máximo detalhamento, sem modificações.\n• Autenticidade: certeza de QUEM produziu, expediu ou recebeu.\n• Integridade: informação NÃO MODIFICADA (origem, trânsito e destino).",
           "back": "• Primariedade: coletada na FONTE, com máximo detalhamento, sem modificações.\n• Autenticidade: certeza de QUEM produziu, expediu ou recebeu.\n• Integridade: informação NÃO MODIFICADA (origem, trânsito e destino).",
           "lessonTitle": "7. Legislações Federal (Lei Federal nº 12.527/2011), Estadual e Municipal (se houver) de Acesso à Informação"
@@ -290,8 +290,8 @@
           "lessonTitle": "7. Legislações Federal (Lei Federal nº 12.527/2011), Estadual e Municipal (se houver) de Acesso à Informação"
         },
         {
-          "f": "Qual a diferença entre Autenticidade, Integridade e Primariedade na Lei de Acesso à Informação (Art. 4º)?",
-          "front": "Qual a diferença entre Autenticidade, Integridade e Primariedade na Lei de Acesso à Informação (Art. 4º)?",
+          "f": "Qual a diferença entre Autenticidade, Integridade e Primariedade na Lei de Acesso à Informação (art. 6º)?",
+          "front": "Qual a diferença entre Autenticidade, Integridade e Primariedade na Lei de Acesso à Informação (art. 6º)?",
           "b": "Autenticidade = certeza de QUEM produziu/modificou; Integridade = informação NÃO modificada (origem, trânsito e destino); Primariedade = coletada direto na FONTE com o máximo de detalhamento.",
           "back": "Autenticidade = certeza de QUEM produziu/modificou; Integridade = informação NÃO modificada (origem, trânsito e destino); Primariedade = coletada direto na FONTE com o máximo de detalhamento.",
           "lessonTitle": "7. Legislações Federal (Lei Federal nº 12.527/2011), Estadual e Municipal (se houver) de Acesso à Informação"

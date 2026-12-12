@@ -171,7 +171,7 @@ A segunda parte da **LC Municipal nº 385/2010** disciplina os direitos, licenç
 
 ### Flashcards (2)
 
-- **Card 1:** Quais são os prazos de prescrição da ação disciplinar e de cancelamento de registro na LC 385/2010? -> Prescrição: 5 anos (demissão/cassação), 2 anos (suspensão) e 180 dias (advertência). Cancelamento de registro: 3 anos (advertência) e 5 anos (suspensão).
+- **Card 1:** Quais são os prazos de prescrição da ação disciplinar e de cancelamento de registro na LC 385/2010? -> Prescrição (art. 160): 5 anos para demissão ou cassação, 3 anos para suspensão superior a 30 dias, 1 ano para suspensão de até 30 dias e 180 dias para repreensão. Cancelamento (art. 164): 3 anos para repreensão e 5 para suspensão, sem nova infração no período.
 - **Card 2:** Qual a diferença entre abandono de cargo e inassiduidade habitual na LC 385/2010? -> Abandono de cargo: ausência intencional por mais de 30 dias CONSECUTIVOS. Inassiduidade habitual: falta sem causa justificada por 60 dias INTERPOLADOS durante o período de 12 meses.
 
 ## Bloco 3: Bloco 2.3 — Desenvolvimento Integral Passo a Passo, Subassuntos Destrinchados, Estudos de Caso Resolvidos e Atividade Prática de Fixação (Regime Jurídico dos Servidores Públicos Municipais de Porto Velho (LC Municipal nº 385/2010))
@@ -452,7 +452,7 @@ Quadro Resumo: As 7 Formas de Provimento e Prazos do Regime Disciplinar (LC 385/
 - **Card 1:** Qual o prazo de Posse e de Exercício na LC nº 385/2010 de Porto Velho? -> • Posse: 30 dias da publicação da nomeação (prorrogável por +30 dias). • Exercício: 15 dias contados da data da posse.
 - **Card 2:** Qual a diferença entre Reversão, Readaptação e Reintegração? -> • Reversão: retorno do APOSENTADO. • Readaptação: mudança de cargo por LIMITAÇÃO física/mental. • Reintegração: retorno do demitido quando INVALIDADA A DEMISSÃO.
 - **Card 3:** Quais são os 5 fatores avaliados no Estágio Probatório na LC 385/2010? -> 1. Assiduidade 2. Disciplina 3. Capacidade de iniciativa 4. Produtividade 5. Responsabilidade
-- **Card 4:** Após quantos anos de efetivo exercício sem nova infração são cancelados os registros de Advertência e de Suspensão na ficha do servidor (LC 385/2010)? -> Após 3 (três) anos para Advertência e 5 (cinco) anos para Suspensão.
+- **Card 4:** Após quantos anos de efetivo exercício sem nova infração são cancelados os registros de repreensão e suspensão na ficha do servidor (LC 385/2010)? -> Após 3 anos para repreensão e 5 anos para suspensão (art. 164).
 
 ## Bloco 4: Bloco 2.4 — Texto Integral Consolidado da LC nº 385/2010 (Parte 1): Título I (Disposições Preliminares) e Título II (Provimento, Concurso, Posse, Exercício, Estágio Probatório, Estabilidade, Vacância e Movimentação — Arts. 1º a 43)
 
@@ -739,10 +739,10 @@ Quadro Resumo: As 7 Formas de Provimento e Prazos do Regime Disciplinar (LC 385/
 
 ### Flashcards (4)
 
-- **Card 1:** Qual é o percentual mínimo de vagas reservadas para Pessoas com Deficiência (PcD) nos concursos de Porto Velho segundo o Art. 10, § 2º da LC 385/2010? -> No mínimo 10% (dez por cento) das vagas oferecidas no concurso.
-- **Card 2:** Quais são os prazos de Posse e de Exercício na LC nº 385/2010 de Porto Velho? -> Posse: 30 dias (prorrogável por +30 dias). Exercício: 15 dias contados da posse (prorrogável por +15 dias).
+- **Card 1:** Qual é a reserva geral de vagas para pessoas com deficiência no art. 5º da LC nº 385/2010? -> Reserva de 10% das vagas do cargo, com regra de arredondamento e disposição própria para menos de dez vagas.
+- **Card 2:** Quais são os prazos de Posse e de Exercício na LC nº 385/2010 de Porto Velho? -> Posse: 30 dias (prorrogável por +30 dias). Exercício: 15 dias contados da posse (art. 16, § 1º).
 - **Card 3:** O que acontece se o candidato nomeado NÃO tomar posse no prazo legal vs. se tomar posse e NÃO entrar em exercício (LC 385/2010)? -> Não tomou posse: ato de nomeação é TORNADO SEM EFEITO. Tomou posse e não entrou em exercício: servidor é EXONERADO de ofício.
-- **Card 4:** Quais são os 5 fatores avaliados no Estágio Probatório de 36 meses em Porto Velho (Art. 24 da LC 385/2010)? -> Assiduidade, Disciplina, Capacidade de Iniciativa, Produtividade e Responsabilidade (ADIPR).
+- **Card 4:** Quais são os 5 fatores avaliados no Estágio Probatório de 36 meses em Porto Velho (Art. 23 da LC 385/2010)? -> Assiduidade, Disciplina, Capacidade de Iniciativa, Produtividade e Responsabilidade (ADIPR).
 
 ## Bloco 5: Bloco 2.5 — Texto Integral Consolidado da LC nº 385/2010 (Parte 2): Título III Completo — Dos Direitos e Vantagens (Vencimento, Remuneração, Indenizações, Auxílios, Gratificações, Adicionais, Férias, Licenças, Afastamentos, Concessões, Tempo de Serviço e Petição — Arts. 44 a 132)
 
@@ -1301,9 +1301,9 @@ Atualização de 28/10/2026 (LC nº 1.091/2026). O estatuto municipal passou a c
 
 ### Flashcards (4)
 
-- **Card 1:** Qual é o percentual do Adicional Noturno (22h às 5h) no Estatuto dos Servidores de Porto Velho (Art. 88 da LC 385/2010)? -> 25% (vinte e cinco por cento) sobre o valor-hora, computando-se cada hora como 52 minutos e 30 segundos.
-- **Card 2:** Quantos dias de ausência remunerada (concessões do Art. 129 da LC 385/2010) o servidor de Porto Velho tem para doação de sangue, alistamento eleitoral e casamento/luto? -> 1 dia para doação de sangue; até 2 dias para alistamento eleitoral; e 8 dias consecutivos para casamento ou falecimento (cônjuge, pais, filhos, irmãos, etc.).
-- **Card 3:** Como funciona a Licença-Prêmio por Assiduidade na LC nº 385/2010 de Porto Velho (Art. 116)? -> Após cada quinquênio (5 anos) ininterrupto de exercício, o servidor faz jus a 3 (três) meses de licença remunerada.
+- **Card 1:** Qual é o percentual do Adicional Noturno (22h às 5h) no Estatuto dos Servidores de Porto Velho (Art. 89 da LC 385/2010)? -> 25% (vinte e cinco por cento) sobre o valor-hora, computando-se cada hora como 52 minutos e 30 segundos.
+- **Card 2:** Quantos dias de ausência remunerada (concessões do Art. 119 da LC 385/2010) o servidor de Porto Velho tem para doação de sangue, alistamento eleitoral e casamento/luto? -> 1 dia para doação de sangue; até 2 dias para alistamento eleitoral; e 8 dias consecutivos para casamento ou falecimento (cônjuge, pais, filhos, irmãos, etc.).
+- **Card 3:** Como funciona a Licença-Prêmio por Assiduidade na LC nº 385/2010 de Porto Velho (Art. 100)? -> Após cada quinquênio (5 anos) ininterrupto de exercício, o servidor faz jus a 3 (três) meses de licença remunerada.
 - **Card 4:** Qual é a duração da Licença à Gestante no Estatuto de Porto Velho (Art. 110 da LC 385/2010)? -> 180 (cento e oitenta) dias consecutivos, sem prejuízo da remuneração.
 
 ## Bloco 6: Bloco 2.6 — Texto Integral Consolidado da LC nº 385/2010 (Parte 3): Títulos IV, V, VI e VII Completos — Regime Disciplinar, PAD, Seguridade Social e Disposições Gerais com Art. 230 Exclusivo do ACE (Arts. 133 a 237)
@@ -1727,7 +1727,7 @@ Atualização de 28/10/2026 (LC nº 1.091/2026). O estatuto municipal passou a c
 
 ### Flashcards (4)
 
-- **Card 1:** Qual é a diferença entre Abandono de Cargo (Art. 176) e Inassiduidade Habitual (Art. 177) na LC 385/2010 de Porto Velho? -> Abandono de cargo: ausência intencional por MAIS de 30 dias consecutivos. Inassiduidade habitual: 60 dias de faltas injustificadas, interpoladamente, em 12 meses. Ambos geram DEMISSÃO.
-- **Card 2:** Quais são os prazos de prescrição da ação disciplinar no Art. 180 da LC 385/2010? -> 5 anos (Demissão, Cassação e Destituição); 2 anos (Suspensão); e 180 dias (Advertência), contados da data em que o fato se tornou conhecido.
-- **Card 3:** Qual é a penalidade máxima que uma Sindicância pode aplicar diretamente sem instaurar PAD (Art. 183 da LC 385/2010)? -> Advertência ou Suspensão de até 30 (trinta) dias. (Penalidades acima de 30 dias de suspensão ou demissão exigem PAD).
-- **Card 4:** Em quantos anos ocorre o cancelamento do registro das penalidades de Advertência e de Suspensão na LC 385/2010 (Art. 169)? -> Advertência: após 3 anos de efetivo exercício. Suspensão: após 5 anos de efetivo exercício (desde que não pratique nova infração).
+- **Card 1:** Qual é a diferença entre abandono de cargo e inassiduidade habitual (art. 156, §§ 1º e 2º) na LC 385/2010 de Porto Velho? -> Abandono de cargo: ausência intencional por MAIS de 30 dias consecutivos. Inassiduidade habitual: 60 dias de faltas injustificadas, interpoladamente, em 12 meses. Ambos geram DEMISSÃO.
+- **Card 2:** Quais são os prazos de prescrição da ação disciplinar no art. 160 da LC 385/2010? -> 5 anos para demissão ou cassação, 3 anos para suspensão superior a 30 dias, 1 ano para suspensão de até 30 dias e 180 dias para repreensão, contados da data em que o fato se tornou conhecido.
+- **Card 3:** Qual é a penalidade máxima que uma Sindicância pode aplicar diretamente sem instaurar PAD (Art. 183 da LC 385/2010)? -> Repreensão ou suspensão de até 30 dias. (Penalidades acima de 30 dias de suspensão ou demissão exigem PAD).
+- **Card 4:** Em quantos anos ocorre o cancelamento do registro das penalidades de repreensão e de suspensão na LC nº 385/2010 (art. 164)? -> Repreensão: após 3 anos de efetivo exercício. Suspensão: após 5 anos de efetivo exercício (desde que não pratique nova infração).

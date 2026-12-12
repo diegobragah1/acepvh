@@ -63,7 +63,7 @@ Proporcionalidade, regra de três e porcentagem são os assuntos desenvolvidos n
 
 **ATALHO DA REGRA DE TRÊS COMPOSTA:**
 
-Multiplique em linha reta quem faz o trabalho (Pessoas × Tempo) e inverta na diagonal apenas o resultado final (Obra/Imóveis visitados): Agentes_(1) · Dias_(1) · Horas_(1) · **Obra_(2)** = Agentes_(2) · Dias_(2) · Horas_(2) · **Obra_(1)**.
+Com produtividade individual constante e igual entre os cenários, multiplique os fatores de trabalho (Pessoas × Tempo) e inverta na diagonal apenas o resultado final (Obra/Imóveis visitados): Agentes_(1) · Dias_(1) · Horas_(1) · **Obra_(2)** = Agentes_(2) · Dias_(2) · Horas_(2) · **Obra_(1)**.
 
 ### Questões (1)
 
@@ -77,7 +77,7 @@ Multiplique em linha reta quem faz o trabalho (Pessoas × Tempo) e inverta na di
 ### Flashcards (2)
 
 - **Card 1:** Qual o resultado final de um aumento de 10% seguido de outro aumento de 10%, e de um aumento de 10% seguido de um desconto de 10%? -> Dois aumentos de 10%: 1,1 x 1,1 = 1,21 (+21%). Aumento de 10% seguido de desconto de 10%: 1,1 x 0,9 = 0,99 (-1%, queda de 1%).
-- **Card 2:** Como montar rapidamente qualquer Regra de Três Composta pelo método Processo vs. Produto? -> (Trabalhadores1 x Dias1 x Horas1) / Produto1 = (Trabalhadores2 x Dias2 x Horas2) / Produto2.
+- **Card 2:** Como montar rapidamente uma regra de três composta com produtividade individual constante e igual pelo método Processo vs. Produto? -> (Trabalhadores1 x Dias1 x Horas1) / Produto1 = (Trabalhadores2 x Dias2 x Horas2) / Produto2.
 
 ## Bloco 2: Bloco 2.2 — Desenvolvimento Integral Passo a Passo, Subassuntos Destrinchados, Estudos de Caso Resolvidos e Atividade Prática de Fixação (Razões e Proporções; Regra de Três Simples e Composta; Porcentagem; Grandezas e Medidas)
 
@@ -309,7 +309,7 @@ Quadro Resumo: Fórmulas de Proporção, Porcentagem e Conversão de Medidas
 | Tema do Edital | Fórmula / Equivalência Direta | Armadilha Clássica da Banca IBGP |
 | :--- | :--- | :--- |
 | Divisão Direta vs. Inversa | Direta: A×k + B×k = T \| Inversa: k/A + k/B = T | Na inversa, o menor número recebe a MAIOR fatia |
-| Regra de 3 Composta | (Agentes × Dias × Horas) ÷ Serviço = constante | O Serviço/Produto fica sempre no denominador (cruzado) |
+| Regra de 3 Composta | (Agentes × Dias × Horas) ÷ Serviço = constante | A relação vale quando a produtividade por pessoa-hora é constante |
 | Aumentos Sucessivos (+20% e +20%) | 1,20 × 1,20 = 1,44 → +44% de aumento total | Não some 20% + 20% = 40% (o correto é 44%!) |
 | Volume ↔ Capacidade | 1 m³ = 1.000 L \| 1 dm³ = 1 L \| 1 cm³ = 1 mL | De m³ para L multiplica por 1.000 (não por 100!) |
 | Tempo Decimal | Minutos = Parte decimal da hora × 60 | 1,3 hora = 1h18min (e jamais 1h30min!) |
@@ -355,7 +355,7 @@ Quadro Resumo: Fórmulas de Proporção, Porcentagem e Conversão de Medidas
 ### Flashcards (4)
 
 - **Card 1:** Quantos litros cabem em 1 metro cúbico (1 m³) e em 1 decímetro cúbico (1 dm³)? -> • 1 m³ = 1.000 litros • 1 dm³ = 1 litro
-- **Card 2:** Qual é a fórmula prática para montar qualquer Regra de Três Composta sem usar setas? -> (Processo 1) / (Produto 1) = (Processo 2) / (Produto 2) Onde Processo = Trabalhadores × Dias × Horas/dia, e Produto = Serviço realizado.
+- **Card 2:** Qual é a fórmula prática para montar uma regra de três composta com produtividade individual constante e igual sem usar setas? -> (Processo 1) / (Produto 1) = (Processo 2) / (Produto 2) Onde Processo = Trabalhadores × Dias × Horas/dia, e Produto = Serviço realizado.
 - **Card 3:** Qual a relação exata entre metros cúbicos (m³), decímetros cúbicos (dm³), centímetros cúbicos (cm³) e Litros/mL? -> 1 m³ = 1.000 Litros; 1 dm³ = 1 Litro; 1 cm³ = 1 mL.
 - **Card 4:** Como converter horas em formato decimal (ex: 4,3 horas) para horas e minutos? -> Mantém-se a parte inteira (4 horas) e multiplica-se a parte decimal por 60: 0,3 × 60 = 18 minutos → 4h18min.
 
@@ -421,7 +421,7 @@ Nunca mais erre se a seta é para cima ou para baixo! Separe as grandezas em doi
 
 ### Flashcards (3)
 
-- **Card 1:** Como funciona a fórmula 'Causa / Efeito' para resolver qualquer Regra de Três Composta sem usar setas? -> (Trabalhadores1 x Dias1 x Horas1) / Produção1 = (Trabalhadores2 x Dias2 x Horas2) / Produção2.
+- **Card 1:** Como funciona a fórmula 'Causa / Efeito' para resolver uma regra de três composta com produtividade individual constante e igual sem usar setas? -> (Trabalhadores1 x Dias1 x Horas1) / Produção1 = (Trabalhadores2 x Dias2 x Horas2) / Produção2.
 - **Card 2:** Qual é o resultado acumulado de um aumento de 20% seguido de um desconto de 20%? -> Uma redução de 4%! (Base 100 -> +20% vai para 120 -> -20% de 120 tira 24, caindo para 96).
 - **Card 3:** Qual é o atalho para dividir um Total em duas partes INVERSAMENTE proporcionais a 'a' e 'b'? -> Inverta os coeficientes: a primeira parte vale 'b.k' e a segunda vale 'a.k', onde (b + a).k = Total.
 
@@ -446,7 +446,7 @@ eq 0$) ou relação quadrática/cúbica (como a área de um círculo em função
 
 - **Divisão Diretamente Proporcional:** Multiplique pela constante **k**.
 
-- **Aumento de +x% seguido de desconto de -x%:** NUNCA volta ao valor original — sempre dá **prejuízo de (x² / 100)%**! (Ex.: +10% e -10% = -1% no final).
+- **Aumento de +x% seguido de desconto de -x%:** Para x > 0 e valor inicial positivo, não volta ao valor original — sempre dá **prejuízo de (x² / 100)%**! (Ex.: +10% e -10% = -1% no final).
 
 - Dobrar o raio quadruplica a área (não é proporção linear direta).
 - Para anular um aumento de 25% (× 5/4), aplica-se desconto de 20% (× 4/5) sobre o novo valor.
@@ -476,9 +476,9 @@ eq 0$) ou relação quadrática/cúbica (como a área de um círculo em função
 
 ### Flashcards (3)
 
-- **Card 1:** Qual é o atalho do "Produto pela Soma" para duas equipes ou torneiras trabalhando juntas? -> Tempo juntas = (T1 × T2) / (T1 + T2). Exemplo: 6h e 3h juntas = (6 × 3) / (6 + 3) = 18 / 9 = 2 horas.
+- **Card 1:** Qual é o atalho do "Produto pela Soma" para duas equipes ou torneiras trabalhando juntas? -> Com taxas constantes que se somam, tempo juntas = (T1 × T2) / (T1 + T2). Exemplo: 6h e 3h juntas = (6 × 3) / (6 + 3) = 18 / 9 = 2 horas.
 - **Card 2:** Se um valor sofre um aumento de 20% e, em seguida, um desconto de 20% sobre o novo valor, o que ocorre com o valor final? -> Reduz 4% em relação ao valor inicial (pois 1,20 × 0,80 = 0,96 = 96%).
-- **Card 3:** Na Regra de Três Composta, qual grandeza deve ficar sempre isolada ou no denominador da razão principal? -> O PRODUTO / OBRA / TAREFA realizada (ex.: número de imóveis visitados, metros de muro construídos), enquanto Tempo, Operários e Horas/dia multiplicam-se entre si.
+- **Card 3:** Na Regra de Três Composta, com produtividade individual constante e igual, qual grandeza fica no denominador da razão principal? -> O PRODUTO / OBRA / TAREFA realizada (ex.: número de imóveis visitados, metros de muro construídos), enquanto Tempo, Operários e Horas/dia multiplicam-se entre si.
 
 ## Bloco 5: Complemento autoral — Porcentagens sucessivas e proporcionalidade
 

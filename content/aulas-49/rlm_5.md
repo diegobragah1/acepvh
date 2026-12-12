@@ -300,13 +300,13 @@ Checklist de Domínio Obrigatório antes de avançar para a próxima Aula:
 
 1. Definições Essenciais de Bolso:
 
-- **Proposição Lógica:** Sentença declarativa (afirmativa ou negativa) com verbo e sentido completo à qual se pode atribuir um único valor lógico: Verdadeiro (V) ou Falso (F). Frases interrogativas, exclamativas, imperativas e sentenças abertas NÃO são proposições.
+- **Proposição Lógica:** Sentença declarativa (afirmativa ou negativa) à qual se pode atribuir um único valor lógico: Verdadeiro (V) ou Falso (F). Perguntas, ordens e sentenças abertas sem atribuição à variável ou quantificador ficam fora desse critério. A pontuação por si só não determina o valor de verdade.
 - **Tautologia vs. Contradição vs. Contingência:** Tautologia = resultado 100% Verdadeiro (V) na tabela-verdade; Contradição = resultado 100% Falso (F); Contingência = resultado misto (V e F).
 - **Leis de De Morgan e Regra do MANÉ:** Regras de negação: para negar 'E' troca por 'OU' negando ambas; para negar 'OU' troca por 'E' negando ambas; para negar 'Se P, então Q' (MANÉ), mantém P E nega Q (P ∧ ~Q).
 
 2. Gatilhos de Prova e Associações Rápidas (Banca IBGP):
 
-- **Não são Proposições (P-E-I-A):** → Perguntas (?), Exclamações (!), Imperativas (ordens) e Abertas (x + 2 = 5 sem quantificador).
+- **Não são Proposições (P-E-I-A):** → Perguntas, ordens e sentenças abertas (x + 2 = 5 sem atribuição a x ou quantificador).
 - **Linhas da Tabela-Verdade:** → 2ⁿ linhas (2 prop = 4; 3 prop = 8; 4 prop = 16; 5 prop = 32).
 - **Vera Fischer (V → F = F):** → Única linha falsa do 'Se P, então Q'.
 - **MANÉ (Negação do Se... então):** → MAntém a 1ª E NEga a 2ª: ~(P → Q) ≡ P ∧ ~Q.
@@ -669,7 +669,7 @@ Na condicional **"Se $p$, então $q$"** ($p \rightarrow q$):
 
 - Em p → q: p é condição suficiente para q; q é condição necessária para p.
 - Disjunção exclusiva (p ⊻ q) equivale a ¬(p ↔ q); sua negação é p ↔ q.
-- Negação de (∀x P(x) ∨ q) é (∃x ¬P(x)) ∧ ¬q.
+- Com q independente de x, negar (∀x P(x)) ∨ q resulta em (∃x ¬P(x)) ∧ ¬q.
 
 ### Questões (4)
 

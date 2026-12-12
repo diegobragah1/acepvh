@@ -19,7 +19,7 @@ Uma doença infecciosa é causada por agente biológico; isso não significa nec
 
 ## Classificação taxonômica dos agentes e papéis de hospedeiro nas 14 doenças do edital
 Uma das questões mais frequentes da banca IBGP pede para agrupar ou distinguir as doenças do edital segundo a **natureza biológica do agente etiológico** (vírus, bactéria, protozoário ou helminto) e identificar quem é o **hospedeiro definitivo** e o **intermediário**:
-- **6 Doenças Virais:** Dengue (*Flavivirus*), Chikungunya (*Alphavirus*), Zika (*Flavivirus*), Febre Amarela (*Flavivirus*), Raiva (*Lyssavirus*) e Influenza / COVID-19 (*Orthomyxovirus* / *SARS-CoV-2* — totalizando **7 agravos virais** na lista de 14).
+- **7 Doenças Virais:** Dengue (*Flavivirus*), Chikungunya (*Alphavirus*), Zika (*Flavivirus*), Febre Amarela (*Flavivirus*), Raiva (*Lyssavirus*) e Influenza / COVID-19 (*Orthomyxovirus* / *SARS-CoV-2* — totalizando **7 agravos virais** na lista de 14).
 - **2 Doenças Bacterianas:** Leptospirose (*Leptospira interrogans* — espiroqueta) e Febre Maculosa (*Rickettsia rickettsii* — bactéria intracelular obrigatória transmitida por carrapato *Amblyomma*).
 - **4 Protozooses:** Malária (*Plasmodium*), Doença de Chagas (*Trypanosoma cruzi*), Leishmaniose Tegumentar (*Leishmania*) e Leishmaniose Visceral (*Leishmania infantum chagasi*).
 - **1 Helmintíase (Verminose):** Esquistossomose (*Schistosoma mansoni* — trematódeo digenético).
@@ -84,14 +84,14 @@ Agente causa; reservatório mantém; vetor transmite; hospedeiro abriga. Incuba�
 
 ### Questão 5
 
-[Autoral] Na vigilância e profilaxia da Raiva (causada por vírus do gênero Lyssavirus, família Rhabdoviridae), a conduta diante de agressão por animal doméstico (cão ou gato) clinicamente sadio e passível de observação domiciliada difere radicalmente da conduta diante de acidente por morcego (quiróptero). De acordo com o Guia de Vigilância em Saúde do Ministério da Saúde, assinale a alternativa correta:
+[Autoral] Considerando pessoa imunocompetente sem profilaxia antirrábica prévia documentada, na vigilância e profilaxia da Raiva (causada por vírus do gênero Lyssavirus, família Rhabdoviridae), a conduta diante de agressão por animal doméstico (cão ou gato) clinicamente sadio e passível de observação domiciliada difere radicalmente da conduta diante de acidente por morcego (quiróptero). De acordo com o Guia de Vigilância em Saúde do Ministério da Saúde, assinale a alternativa correta:
 
 - A) Cães e gatos clinicamente sadios que agridam uma pessoa devem ser observados por 10 (dez) dias quanto ao surgimento de sinais compatíveis com raiva; já qualquer acidente (mordedura, arranhadura ou contato com mucosa) envolvendo morcego de qualquer espécie é sempre classificado como GRAVE, exigindo lavagem abundante com água e sabão e profilaxia imediata com soro antirrábico (SAR/IGHAR) e vacina.
 - B) Tanto cães quanto morcegos devem ficar em observação domiciliar por 60 dias antes de se lavar o ferimento.
 - C) O período de observação do cão agressor é de apenas 24 horas, porque o vírus rábico só é eliminado na saliva três meses após a morte do animal.
 - D) Acidentes com morcegos frugívoros ou insetívoros não oferecem risco de raiva e dispensam notificação ou vacinação.
 
-**Gabarito: A.** Gabarito: A. Cães e gatos passíveis de observação ficam 10 dias observados; agressões ou contatos de risco com morcegos (hematófagos, frugívoros ou insetívoros) são sempre graves e exigem lavagem imediata com água e sabão + sorovacinação antirrábica. Erro da B: ferimento deve ser lavado imediatamente e o prazo de cão/gato é 10 dias; erro da C: 24 horas não cobre a excreção salivar pré-sintomática de 2–5 dias; erro da D: qualquer morcego pode transmitir raiva.
+**Gabarito: A.** Gabarito: A. Para pessoa previamente vacinada, a conduta segue as regras de reexposição e não se generaliza soro + quatro doses. Cães e gatos passíveis de observação ficam 10 dias observados; agressões ou contatos de risco com morcegos (hematófagos, frugívoros ou insetívoros) são sempre graves e exigem lavagem imediata com água e sabão + sorovacinação antirrábica. Erro da B: ferimento deve ser lavado imediatamente e o prazo de cão/gato é 10 dias; erro da C: 24 horas não cobre a excreção salivar pré-sintomática de 2–5 dias; erro da D: qualquer morcego pode transmitir raiva.
 
 ## Flashcards
 

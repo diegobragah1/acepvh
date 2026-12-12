@@ -59,9 +59,9 @@ Domínio das regras de acentuação gráfica, ortografia e semântica exigidas p
 
 • **Elipse:** Omissão de um termo facilmente identificável pelo contexto (ex.: *"Na caixa d'água, apenas duas larvas"* — omissão do verbo *havia*).
 
-• **Zeugma:** Tipo específico de elipse em que se omite um termo que **já foi expressamente citado antes** na frase (ex.: *"João vistoriou as casas; Maria, [vistoriou] os comércios"* — marcado por vírgula!).
+• **Zeugma:** Tipo específico de elipse em que se omite um termo que **já foi expressamente citado antes** na frase (ex.: *"João vistoriou as casas; Maria, [vistoriou] os comércios"* — a vírgula pode marcar essa omissão!).
 
-• **Pleonasmo (Estilístico vs. Vicioso):** Repetição de ideia para dar ênfase expressiva (*"Chovia uma triste chuva de resignação"*; objeto direto/indireto pleonástico: *"Aos moradores, orientei-os ontem"*).
+• **Pleonasmo (Estilístico vs. Vicioso):** Repetição de ideia para dar ênfase expressiva (*"Chovia uma triste chuva de resignação"*; objeto direto/indireto pleonástico: *"Os moradores, orientei-os ontem"*).
 
 • **Polissíndeto vs. Assíndeto:** **Polissíndeto** = repetição enfática da conjunção coordenativa (geralmente *e*: *"Trabalha, e teima, e lima, e sofre, e sua"*). **Assíndeto** = ausência de conjunção, separando orações apenas por vírgulas (*"Vim, vi, venci"*).
 
@@ -114,19 +114,6 @@ Estudo de Caso Aplicado: Diferenciação Prática: Metáfora vs. Metonímia vs. 
 ## Bloco 2: Bloco 15.2 — Síntese das Regras de Acentuação Gráfica e Mudanças do Novo Acordo Ortográfico (Ditongos Abertos, Hiatos e Acentos Diferenciais)
 
 ### Teoria Base
-
-### Acentuação de Formas Verbais com Pronomes Enclíticos, Monossílabos e Ditongos
-1. **Formas Verbais com Pronomes Oblíquos (*-lo, -la, -los, -las*)**:
-   - Na análise de acentuação de formas como *encontrá-lo, mantê-lo, compô-lo, distribuí-lo*, **desconsidera-se o pronome enclítico** e aplica-se a regra diretamente à forma verbal resultante:
-     - *encontra-* → oxítona terminada em **-a** (*encontrá-lo*);
-     - *mante-* → oxítona terminada em **-e** (*mantê-lo*);
-     - *compo-* → oxítona terminada em **-o** (*compô-lo*) ou monossílabo tônico (*pô-lo, fá-lo, dá-lo*);
-     - *distribui-* → o **i** forma hiato sozinho na sílaba (*dis-tri-bu-í-lo*), recebendo acento pela regra do hiato (enquanto *partir + o = parti-lo*, oxítona em *-i*, não leva acento).
-2. **Paroxítonas Terminadas em Ditongo Crescente (*Proparoxítonas Aparentes*)**:
-   - Vocábulos como *história, município, vigilância, série, água, mágoa* são classificados tradicionalmente como **paroxítonas terminadas em ditongo crescente**, admitindo também, segundo o Acordo Ortográfico (Base XI), a leitura como **proparoxítonas aparentes/eventuais**. Em ambas as interpretações, o acento gráfico é obrigatório e decorre da mesma base ortográfica.
-3. **Ditongos Abertos (*éi, ói, éu*)**:
-   - A Base IX dispensa o acento em **ei** e **oi** na sílaba tônica das paroxítonas (*ideia, assembleia, boia, heroico, paranoia*).
-   - Continuam acentuados nas **oxítonas** e nos **monossílabos tônicos** (*herói, heróis, anéis, papéis, chapéu, céu, véu, dói*).<!-- AUDITORIA:POR15 -->
 
 ### Acentuação de Formas Verbais com Pronomes Enclíticos, Monossílabos e Ditongos
 1. **Formas Verbais com Pronomes Oblíquos (*-lo, -la, -los, -las*)**:

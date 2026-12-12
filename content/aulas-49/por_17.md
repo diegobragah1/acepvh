@@ -37,7 +37,7 @@ flashcardsCount: 6
 Objetivos Específicos de Aprendizagem desta Aula:
 
 - Dominar a Análise Sintática do Período Simples: tipos de sujeito (simples, composto, oculto/desinencial, indeterminado e oração sem sujeito), predicado (verbal, nominal e verbo-nominal), complementos verbais (OD e OI), Agente da Passiva, Vocativo e Aposto.
-- Diferenciar com segurança absoluta Complemento Nominal (CN — paciente, sempre preposicionado, liga-se a substantivo abstrato, adjetivo ou advérbio) e Adjunto Adnominal (AA — agente/possuidor, liga-se apenas a substantivo concreto ou abstrato).
+- Diferenciar com segurança absoluta Complemento Nominal (CN — termo preposicionado que completa a significação de substantivo, adjetivo ou advérbio) e Adjunto Adnominal (AA — caracteriza ou determina substantivo). A oposição paciente/agente pode ajudar com certos substantivos deverbais, mas não substitui a análise de regência e sentido.
 - Classificar as orações do Período Composto por Coordenação (Assindéticas e Sindéticas: Aditiva, Adversativa, Alternativa, Conclusiva e Explicativa) e por Subordinação (Substantivas, Adjetivas Restritivas vs. Explicativas, e Adverbiais).
 - Dominar as regras de Pontuação (uso da vírgula, proibição de separar Sujeito-Verbo-Complemento, vírgula em adjuntos adverbiais deslocados e orações adjetivas), Acentuação Gráfica (oxítonas, paroxítonas, proparoxítonas, hiatos, Novo Acordo Ortográfico) e uso dos 4 'Porquês'.
 
@@ -160,9 +160,9 @@ Estudo de Caso Resolvido #1: Análise de Pontuação e Sentido: Oração Adjetiv
 **Situação-Problema / Enunciado:** Analise os dois períodos abaixo e responda se a pontuação está correta e qual o efeito da retirada das vírgulas no segundo período: (Período 1) 'Todos os Agentes de Combate às Endemias aprovados no concurso de Porto Velho, iniciarão o curso introdutório no próximo mês.'; (Período 2) 'Os moradores do bairro, que limparam seus quintais, elogiaram a campanha.'
 
 1. **Passo 1:** Passo 1 (Analisar o Período 1): O sujeito do verbo 'iniciarão' é todo o bloco 'Todos os Agentes de Combate às Endemias aprovados no concurso de Porto Velho'. A vírgula colocada logo antes de 'iniciarão' separa diretamente o Sujeito do Verbo, o que é um ERRO GRAVÍSSIMO de pontuação (por mais longo que seja o sujeito, jamais se põe vírgula entre o sujeito e o verbo!).
-2. **Passo 2:** Passo 2 (Analisar o Período 2): A oração 'que limparam seus quintais' está entre vírgulas, sendo uma Oração Subordinada Adjetiva EXPLICATIVA (significa que TODOS os moradores do bairro limparam seus quintais). Se retirarmos as duas vírgulas, a frase continua gramaticalmente correta, mas vira Adjetiva RESTRITIVA, mudando o sentido (passa a significar que APENAS os moradores que limparam os quintais elogiaram a campanha!).
+2. **Passo 2:** Passo 2 (Analisar o Período 2): A oração 'que limparam seus quintais' está entre vírgulas, sendo uma Oração Subordinada Adjetiva EXPLICATIVA (significa que TODOS os moradores do bairro limparam seus quintais). Se retirarmos as duas vírgulas, a frase continua gramaticalmente correta, mas vira Adjetiva RESTRITIVA, mudando o sentido (a oração passa a delimitar os moradores de que se fala: os que limparam os quintais. Isso não prova, isoladamente, que existam moradores que não limparam nem que nenhum outro morador tenha elogiado a campanha).
 
-**Conclusão e Aplicação Direta na Prova IBGP:** Período 1 = Incorreto (vírgula proibida entre sujeito e verbo); Período 2 = Correto, e a retirada das vírgulas mantém a correção gramatical, mas altera o sentido (de explicativo/total para restritivo/parcial).
+**Conclusão e Aplicação Direta na Prova IBGP:** Período 1 = Incorreto (vírgula proibida entre sujeito e verbo); Período 2 = Correto, e a retirada das vírgulas mantém a correção gramatical, mas altera o sentido (a informação acessória passa a delimitar o referente; não se deve deduzir automaticamente a existência de um grupo excluído).
 
 Estudo de Caso Resolvido #2: Justificativa de Acentuação Gráfica (Saúde vs. História vs. Café vs. Médico)
 

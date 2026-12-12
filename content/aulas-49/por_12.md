@@ -135,15 +135,6 @@ Método dos 3 Passos para Decidir Crase com Segurança
    - **Possessivo Substantivo** (quando substitui um substantivo já citado, sem nome expresso depois): o artigo é obrigatório, tornando a crase **obrigatória** (*"Não me refiro à equipe do setor norte, mas **à sua**"*).
 2. **Demonstrativos *Aquele, Aquela, Aquilo***: A crase ocorre pela fusão da preposição **a** com a vogal inicial **a-** do demonstrativo, independentemente do gênero do substantivo que o acompanha (*"Entregou o laudo **àquele** supervisor"*).
 3. **Topônimos e as palavras *Casa* e *Terra***:
-   - *Casa* (no sentido de próprio lar/domicílio, sem especificador) e *terra* (no sentido de solo firme em oposição a bordo) não admitem artigo: *"Voltou **a** casa cedo"*, *"Os tripulantes desceram **a** terra"*. Quando especificadas, recebem artigo e crase: *"Voltou **à** casa dos pais"*, *"Retornou **à** terra natal"*.<!-- AUDITORIA:POR12 -->
-
-### Condições Estruturais da Crase: Pronomes Possessivos, Demonstrativos e Paralelismo
-1. **Pronomes Possessivos Femininos (*minha, tua, sua, nossa, vossa*)**:
-   - **Possessivo Adjetivo no Singular** (acompanhando substantivo feminino expresso): a crase é **facultativa**, porque o artigo definido antes do possessivo adjetivo é facultativo (*"Refiro-me **a** sua equipe"* = apenas preposição / *"Refiro-me **à** sua equipe"* = preposição + artigo).
-   - **Possessivo Adjetivo no Plural**: se usado *"a suas equipes"* (sem artigo), não há crase; se usado *"às suas equipes"* (com artigo plural *"as"*), a crase é **obrigatória**.
-   - **Possessivo Substantivo** (quando substitui um substantivo já citado, sem nome expresso depois): o artigo é obrigatório, tornando a crase **obrigatória** (*"Não me refiro à equipe do setor norte, mas **à sua**"*).
-2. **Demonstrativos *Aquele, Aquela, Aquilo***: A crase ocorre pela fusão da preposição **a** com a vogal inicial **a-** do demonstrativo, independentemente do gênero do substantivo que o acompanha (*"Entregou o laudo **àquele** supervisor"*).
-3. **Topônimos e as palavras *Casa* e *Terra***:
    - *Casa* (no sentido de próprio lar/domicílio, sem especificador) e *terra* (no sentido de solo firme em oposição a bordo) não admitem artigo: *"Voltou **a** casa cedo"*, *"Os tripulantes desceram **a** terra"*. Quando especificadas, recebem artigo e crase: *"Voltou **à** casa dos pais"*, *"Retornou **à** terra natal"*.
 
 ### Resumo Estratégico

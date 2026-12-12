@@ -117,13 +117,6 @@ FiguraMecanismo EstruturalExemplo Contextualizado
 2. **Anacoluto vs. Topicalização com Retomada**:
    - **Anacoluto**: o termo inicial fica **sintaticamente solto**, sem função na oração que se segue, porque houve mudança no planejamento da frase (*Esses lotes abandonados, é fundamental que a limpeza ocorra antes das chuvas* — *esses lotes abandonados* não é sujeito nem complemento de nenhum verbo).
    - **Topicalização / Objeto Pleonástico**: quando o termo deslocado é retomado por pronome oblíquo (*Esses lotes abandonados, a equipe já os vistoriou*), há função sintática retomada pelo pronome *os*.
-3. **Silepse e Adequação de Registro**: Na silepse (de gênero, número ou pessoa), a concordância faz-se com a ideia subjacente (*Os moradores estamos atentos*). Em textos literários, crônicas e discursos persuasivos, produz efeito de inclusão ou expressividade; já na redação oficial estrita (ofícios, relatórios técnicos), prefere-se a concordância gramatical explícita.<!-- AUDITORIA:POR4 -->
-
-### Aprofundamento: Zeugma sem Vírgula, Anacoluto vs. Topicalização e Registro na Silepse
-1. **Elipse e Zeugma**: A **elipse** é o gênero amplo (omissão de termo recuperável pelo contexto ou pela desinência verbal, como em *Visitamos o setor norte*, com sujeito *nós* elíptico). A **zeugma** é a espécie em que o termo omitido **já foi expresso anteriormente no enunciado** (*A equipe inspecionou as caixas; o supervisor, as calhas*). Embora a vírgula frequentemente marque o lugar do verbo suprimido, pode haver zeugma sem vírgula quando a estrutura sintática não exigir pausa (*Na primeira rua havia três terrenos baldios e na segunda apenas um* = *havia apenas um*).
-2. **Anacoluto vs. Topicalização com Retomada**:
-   - **Anacoluto**: o termo inicial fica **sintaticamente solto**, sem função na oração que se segue, porque houve mudança no planejamento da frase (*Esses lotes abandonados, é fundamental que a limpeza ocorra antes das chuvas* — *esses lotes abandonados* não é sujeito nem complemento de nenhum verbo).
-   - **Topicalização / Objeto Pleonástico**: quando o termo deslocado é retomado por pronome oblíquo (*Esses lotes abandonados, a equipe já os vistoriou*), há função sintática retomada pelo pronome *os*.
 3. **Silepse e Adequação de Registro**: Na silepse (de gênero, número ou pessoa), a concordância faz-se com a ideia subjacente (*Os moradores estamos atentos*). Em textos literários, crônicas e discursos persuasivos, produz efeito de inclusão ou expressividade; já na redação oficial estrita (ofícios, relatórios técnicos), prefere-se a concordância gramatical explícita.
 
 ### Resumo Estratégico

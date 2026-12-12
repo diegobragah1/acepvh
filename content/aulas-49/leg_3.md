@@ -789,5 +789,5 @@ A composição remuneratória do cargo de **Agente de Combate às Endemias (ACE)
 ### Flashcards (3)
 
 - **Card 1:** Qual é o objeto da Lei Complementar Municipal nº 1.018/2025 em Porto Velho? -> Atualizar a estrutura remuneratória e os dispositivos de carreira dos servidores da saúde/agentes da SEMUSA em consonância com o piso nacional e valorização funcional.
-- **Card 2:** O servidor de Porto Velho pode acumular simultaneamente adicional de insalubridade e adicional de periculosidade? -> NÃO! Deverá optar por um deles (Art. 78, § 1º da LC 385/2010).
+- **Card 2:** O servidor de Porto Velho pode acumular simultaneamente adicional de insalubridade e adicional de periculosidade? -> NÃO! Deverá optar por um deles (Art. 81, § 1º da LC 385/2010).
 - **Card 3:** Quais são as 5 Leis Complementares Municipais que compõem o bloco de legislação de carreira da SEMUSA/ACE no Edital 25/2026? -> LC 390/2010, LC 391/2010, LC 447/2012, LC 449/2012 e LC 1.018/2025.
