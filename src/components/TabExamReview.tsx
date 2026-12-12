@@ -1,3 +1,4 @@
+import Banco from './Banco'
 import React, { useMemo, useState } from 'react';
 import { examReview, REVIEW_KEY_URL, REVIEW_NOTICE } from '../data/examReview';
 
@@ -43,7 +44,7 @@ export const TabExamReview: React.FC = () => {
   }
   function choose(n: number) { setSelected(n); setShowExplanation(false); }
   const answered = item ? progress.answers[item.number] : undefined;
-  return <section className="space-y-4" aria-label="Análise didática da prova">
+  return <section className="space-y-4" aria-label="Análise didática da prova"><Banco/>
     <div className="rounded-2xl bg-slate-900 text-white p-4 sm:p-6 space-y-3">
       <p className="text-xs font-bold text-teal-300 uppercase tracking-wide">Caderno de erros · IBGP</p>
       <h2 className="text-xl sm:text-2xl font-extrabold">Aprender com os erros</h2>
@@ -90,3 +91,4 @@ export const TabExamReview: React.FC = () => {
     </article>}
   </section>;
 };
+
