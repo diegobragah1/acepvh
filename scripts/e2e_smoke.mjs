@@ -362,7 +362,7 @@ try {
 
     // Navigate to local server
     console.log(`[E2E] Navigating to http://127.0.0.1:${port}/ ...`);
-    await sendCommand('Page.navigate', { url: `http://127.0.0.1:${port}/#analise` });
+    await sendCommand('Page.navigate', { url: `http://127.0.0.1:${port}/?e2eViewport=${vp.width}#analise` });
 
     // Wait for DOM readiness and initial render (expanded from 25 to 60 attempts = 12s)
     let ready = false;
