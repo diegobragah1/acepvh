@@ -16,6 +16,7 @@ export const HEADER_TABS = [
   { id: 'tab-cronograma', icon: '📅', shortLabel: 'Cronograma', desktopLabel: 'Cronograma', colSpan: 'col-span-3' },
   { id: 'tab-biblioteca', icon: '🔎', shortLabel: 'Fontes', desktopLabel: 'Fontes (126)', colSpan: 'col-span-3' },
   { id: 'tab-ace-cards', icon: '🗃️', shortLabel: 'Cards', desktopLabel: 'ACE em Cards', colSpan: 'col-span-3' },
+  { id: 'tab-analise', icon: '🎯', shortLabel: 'Erros', desktopLabel: 'Análise da Prova', colSpan: 'col-span-3' },
 ] as const;
 
 export const Header: React.FC = () => {

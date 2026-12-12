@@ -362,7 +362,7 @@ try {
 
     // Navigate to local server
     console.log(`[E2E] Navigating to http://127.0.0.1:${port}/ ...`);
-    await sendCommand('Page.navigate', { url: `http://127.0.0.1:${port}/` });
+    await sendCommand('Page.navigate', { url: `http://127.0.0.1:${port}/#analise` });
 
     // Wait for DOM readiness and initial render (expanded from 25 to 60 attempts = 12s)
     let ready = false;
@@ -382,18 +382,20 @@ try {
         returnByValue: true,
       });
       const val = readyCheck.result?.value;
-      if (val && val.hasNav && val.buttonCount === 8 && val.mainLength > 500) {
+      if (val && val.hasNav && val.buttonCount === 9 && val.mainLength > 500) {
         ready = true;
         break;
       }
     }
 
     if (!ready) {
-      throw new Error(`Initial page load timed out or failed to render 8 tabs in ${vp.name}.`);
+      throw new Error(`Initial page load timed out or failed to render 9 tabs in ${vp.name}.`);
     }
+    const deepLinkCheck=await sendCommand('Runtime.evaluate',{expression:`Boolean(document.querySelector('section[aria-label="Análise didática da prova"]'))`,returnByValue:true});
+    if(!deepLinkCheck.result.value)throw Error('Analysis direct link failed');
 
-    // 8. Sequentially click each of the 8 tab buttons
-    for (let tabIndex = 0; tabIndex < 8; tabIndex++) {
+    // 8. Sequentially click each of the 9 tab buttons
+    for (let tabIndex = 0; tabIndex < 9; tabIndex++) {
       const clickRes = await sendCommand('Runtime.evaluate', {
         expression: `(() => {
           const buttons = Array.from(document.querySelectorAll('nav[aria-label="Menu principal da plataforma"] button'));
@@ -447,6 +449,37 @@ try {
         `  [OK] Tab [${tabIndex}] "${clickVal?.label}" -> <main> rendered ${mainVal.textLength} chars (${mainVal.childrenCount} children)`
       );
     }
+    const reviewCheck = await sendCommand('Runtime.evaluate', {
+      expression: `(async () => {
+        const main = document.querySelector('main');
+        const pause = () => new Promise(r=>setTimeout(r,80));
+        const questions = main.querySelector('nav[aria-label="Questões da análise"]');
+        if (questions.querySelectorAll('button').length !== 28) throw Error('Missing review questions');
+        const choice = [...main.querySelectorAll('fieldset button')].find(b=>b.textContent.startsWith('D)'));
+        choice.click(); await pause();
+        if (!main.querySelector('[role="status"]').textContent.includes('Você acertou')) throw Error('Practice feedback missing');
+        const select=main.querySelector('select'); select.value='Raciocínio Lógico'; select.dispatchEvent(new Event('change',{bubbles:true})); await pause();
+        if (questions.querySelectorAll('button').length!==9) throw Error('Subject filter failed');
+        const search=main.querySelector('input[type="search"]');
+        Object.getOwnPropertyDescriptor(HTMLInputElement.prototype,'value').set.call(search,'estoque'); search.dispatchEvent(new Event('input',{bubbles:true})); await pause();
+        if (!main.innerText.includes('Nenhuma questão corresponde')) throw Error('Empty filter failed');
+        Object.getOwnPropertyDescriptor(HTMLInputElement.prototype,'value').set.call(search,''); search.dispatchEvent(new Event('input',{bubbles:true})); select.value='Todas'; select.dispatchEvent(new Event('change',{bubbles:true})); await pause();
+        const q45=[...questions.querySelectorAll('button')].find(b=>b.textContent.startsWith('Q45'));q45.click();await pause();
+        if (!main.innerText.includes('132')) throw Error('Stock explanation missing');
+        const reviewed=main.querySelector('article input[type="checkbox"]');if(!reviewed.checked)reviewed.click();await pause();
+        if (!JSON.parse(localStorage.getItem('ace_exam_review_343_c_v1')).reviewed.includes(45)) throw Error('Review progress not saved');
+        const files=[];const oldClick=HTMLAnchorElement.prototype.click;HTMLAnchorElement.prototype.click=function(){files.push({name:this.download,href:this.href});};
+        try{[...main.querySelectorAll('button')].find(b=>b.textContent==='Baixar guia completo').click();await pause();}finally{HTMLAnchorElement.prototype.click=oldClick;}
+        if(files.length!==1||!files[0].name.endsWith('.html'))throw Error('Guide download failed');
+        const guide=await(await fetch(files[0].href)).text();
+        if((guide.match(/<article>/g)||[]).length!==28||!guide.includes('Treino autoral'))throw Error('Incomplete downloaded guide');
+        if (document.documentElement.scrollWidth > innerWidth) throw Error('Analysis horizontal overflow');
+        document.querySelectorAll('nav[aria-label="Menu principal da plataforma"] button')[7].click();await pause();
+        return {questions:28,practiceFeedback:true,filter:true,progress:true,download:true,width:innerWidth};
+      })()`, awaitPromise:true, returnByValue:true,
+    });
+    if(reviewCheck.exceptionDetails) throw Error(JSON.stringify(reviewCheck.exceptionDetails));
+    console.log('[ANALYSIS OK]',reviewCheck.result.value);
     const cardsCheck = await sendCommand('Runtime.evaluate', {
       expression: `(async () => {
         const main = document.querySelector('main');
@@ -485,7 +518,7 @@ try {
     exitCode = 1;
     process.exitCode = 1;
   } else {
-    console.log('[E2E PASS] All 8 tabs successfully rendered on Desktop and Mobile with 0 errors!');
+    console.log('[E2E PASS] All 9 tabs successfully rendered on Desktop and Mobile with 0 errors!');
     exitCode = 0;
     process.exitCode = 0;
   }

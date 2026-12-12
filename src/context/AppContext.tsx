@@ -196,7 +196,7 @@ export const AppProvider: React.FC<{ children: React.ReactNode }> = ({ children 
     }
   });
 
-  const [currentTab, setCurrentTabState] = useState<string>('tab-apostila');
+  const [currentTab, setCurrentTabState] = useState<string>(() => window.location.hash === '#analise' ? 'tab-analise' : 'tab-apostila');
   const [currentLessonId, setCurrentLessonIdState] = useState<string>(() => lastStudy?.lessonId || 'esp_1');
   const [currentStudyMode, setCurrentStudyMode] = useState<'ALL' | 'VISUAL' | 'MAPA' | 'A' | 'B' | 'C'>('ALL');
   const [globalSearchTarget, setGlobalSearchTarget] = useState<GlobalSearchNavigationTarget | null>(null);
