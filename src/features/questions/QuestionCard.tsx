@@ -1,3 +1,4 @@
+import {Base} from '../../components/Base'
 import React, { useMemo } from 'react';
 import type { Question } from '../../types';
 import { renderMathInHtml } from '../../utils/math';
@@ -188,6 +189,7 @@ export const QuestionCard: React.FC<QuestionCardProps> = React.memo(({
               : '⚠️ Atenção ao Gabarito Comentado:'}
           </p>
           <div dangerouslySetInnerHTML={{ __html: renderedComment }} />
+          {targetLessonId && <Base id={targetLessonId} compact/>}
         </div>
       )}
     </div>

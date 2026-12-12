@@ -455,10 +455,21 @@ try {
         const pause = () => new Promise(r=>setTimeout(r,80));
         const questions = main.querySelector('nav[aria-label="Questões da análise"]');
         if (questions.querySelectorAll('button').length !== 28) throw Error('Missing review questions');
+        const base=main.querySelector('[data-guide="11"]');
+        if(!base || base.querySelectorAll('tbody tr').length!==4)throw Error('Tabela ausente');
+        base.querySelector('button').click();await pause();
+        const mini=base.querySelector('[data-stage]');
+        mini.querySelector('button').click();await pause();
+        if(!mini.innerText.includes('Refazer'))throw Error('Sem retorno');
+        const sprint=main.querySelector('#sprint');
+        sprint.open=true;await pause();
+        if(sprint.querySelectorAll('select option').length!==20)throw Error('Trilha lógica '+sprint.innerText.slice(0,370)+' '+sprint.querySelectorAll('select option').length);
+        if(document.documentElement.scrollWidth>innerWidth+2)throw Error('Sprint overflow');
+        sprint.open=false;
         const choice = [...main.querySelectorAll('fieldset button')].find(b=>b.textContent.startsWith('D)'));
         choice.click(); await pause();
         if (!main.querySelector('[role="status"]').textContent.includes('Você acertou')) throw Error('Practice feedback missing');
-        const select=main.querySelector('select'); select.value='Raciocínio Lógico'; select.dispatchEvent(new Event('change',{bubbles:true})); await pause();
+        const select=main.querySelector('[aria-label="Matéria da análise"]'); select.value='Raciocínio Lógico'; select.dispatchEvent(new Event('change',{bubbles:true})); await pause();
         if (questions.querySelectorAll('button').length!==9) throw Error('Subject filter failed');
         const search=main.querySelector('input[type="search"]');
         Object.getOwnPropertyDescriptor(HTMLInputElement.prototype,'value').set.call(search,'estoque'); search.dispatchEvent(new Event('input',{bubbles:true})); await pause();
@@ -569,3 +580,6 @@ try {
   process.exitCode = exitCode;
   process.exit(exitCode);
 }
+
+
+

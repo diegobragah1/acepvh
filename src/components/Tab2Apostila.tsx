@@ -1,3 +1,4 @@
+import {Base} from './Base'
 import React, { useState, useMemo, useEffect, useCallback } from 'react';
 import { useApp } from '../context/AppContext';
 import { questionIdentity } from '../utils/questionIdentity';
@@ -368,6 +369,7 @@ export const Tab2Apostila: React.FC = () => {
                   <strong>Edital (Anexo IV):</strong> {activeLesson.editalRef}
                 </p>
 
+                <Base key={activeLesson.id} id={activeLesson.id}/>
                 {/* Personal Study Actions: Favorite, Notes, Quick Practice */}
                 <div className="flex flex-wrap items-center gap-1.5 pt-1.5 no-print">
                   <button
