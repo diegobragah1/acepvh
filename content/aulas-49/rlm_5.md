@@ -696,7 +696,7 @@ Na condicional **"Se $p$, então $q$"** ($p \rightarrow q$):
 
 4. **** [Intermediário]
    - A) A) Se não chove em Porto Velho, então o índice de pendência não sobe ou o cronograma não atrasa.
-   - B) B) Chove em Porto Velho e o índice de pendência não sobe ou o cronograma não atrasa.
+   - B) B) Chove em Porto Velho e ocorre pelo menos uma destas situações: o índice de pendência não sobe ou o cronograma não atrasa.
    - C) C) Não chove em Porto Velho ou o índice de pendência sobe e o cronograma atrasa.
    - D) D) Se chove em Porto Velho, então o índice de pendência não sobe e o cronograma não atrasa.
    - **Gabarito:** A

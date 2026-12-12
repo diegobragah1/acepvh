@@ -52,23 +52,23 @@ Argumento válido impede premissas V com conclusão F. Modus Ponens e Tollens s�
 
 [Autoral] Em um grupo de 50 servidores da saúde, 28 realizaram o curso de vigilância de arboviroses, 25 realizaram o curso de controle de roedores e 10 realizaram ambos os cursos. Quantos desses servidores NÃO realizaram nenhum dos dois cursos?
 
-- A) 7 servidores.
-- B) 0 servidores.
+- A) 0 servidores.
+- B) 7 servidores.
 - C) 10 servidores.
 - D) 17 servidores.
 
-**Gabarito: A.** Gabarito: A. Pelo Princípio da Inclusão-Exclusão para dois conjuntos: n(A ∪ B) = n(A) + n(B) - n(A ∩ B) = 28 + 25 - 10 = 43 servidores que fizeram pelo menos um dos cursos. O número de servidores que não fizeram nenhum dos dois cursos é o complementar em relação ao total: 50 - 43 = 7 servidores. Erro da B: soma 28 + 25 = 53 e supõe que todos fizeram; erro da C: 10 é o número de servidores que fizeram ambos os cursos; erro da D: calcula 28 - 10 = 18 ou 25 - 10 = 15 sem relacionar com o universo.
+**Gabarito: B.** Gabarito: B. Pelo Princípio da Inclusão-Exclusão para dois conjuntos: n(A ∪ B) = n(A) + n(B) - n(A ∩ B) = 28 + 25 - 10 = 43 servidores que fizeram pelo menos um dos cursos. O número de servidores que não fizeram nenhum dos dois cursos é o complementar em relação ao total: 50 - 43 = 7 servidores. Erro da A: soma 28 + 25 = 53 e supõe que todos fizeram; erro da C: 10 é o número de servidores que fizeram ambos os cursos; erro da D: calcula 28 - 10 = 18 ou 25 - 10 = 15 sem relacionar com o universo.
 
 ### Questão 2
 
 [Autoral] Considere verdadeiras as premissas: P1: “Se chover forte durante a tarde, então o mutirão de borrifação será adiado”; P2: “O mutirão de borrifação NÃO foi adiado”. Aplicando a regra de inferência válida (Modus Tollens), conclui-se necessariamente que:
 
-- A) Não choveu forte durante a tarde.
-- B) Choveu forte durante a tarde.
-- C) A equipe de borrifação não compareceu ao trabalho.
+- A) Choveu forte durante a tarde.
+- B) A equipe de borrifação não compareceu ao trabalho.
+- C) Não choveu forte durante a tarde.
 - D) O mutirão foi transferido para o período noturno.
 
-**Gabarito: A.** Gabarito: A. Pelo Modus Tollens: dadas as premissas p -> q e ~q, conclui-se necessariamente ~p. Como a consequência ("o mutirão foi adiado") não ocorreu (~q), a condição suficiente ("choveu forte") obrigatoriamente não ocorreu (~p). Erro da B: contradiz a validade lógica (se tivesse chovido forte, o mutirão teria sido adiado); erro da C e D: conclusões sem respaldo nas premissas fornecidas.
+**Gabarito: C.** Gabarito: C. Pelo Modus Tollens: dadas as premissas p -> q e ~q, conclui-se necessariamente ~p. Como a consequência ("o mutirão foi adiado") não ocorreu (~q), a condição suficiente ("choveu forte") obrigatoriamente não ocorreu (~p). Erro da A: contradiz a validade lógica (se tivesse chovido forte, o mutirão teria sido adiado); erro da B e D: conclusões sem respaldo nas premissas fornecidas.
 
 ### Questão 3
 
@@ -85,23 +85,23 @@ Argumento válido impede premissas V com conclusão F. Modus Ponens e Tollens s�
 
 [Autoral] O argumento lógico “Todo agente que atua no Baixo Madeira utiliza transporte fluvial; Marcos utiliza transporte fluvial; portanto, Marcos atua no Baixo Madeira” é classificado como:
 
-- A) Inválido, pois comete a falácia da afirmação do consequente (o conjunto dos que usam transporte fluvial pode conter outras pessoas além dos agentes do Baixo Madeira).
-- B) Válido, pois a premissa universal garante a igualdade de todos os elementos.
-- C) Uma tautologia clássica de Modus Ponens.
+- A) Válido, pois a premissa universal garante a igualdade de todos os elementos.
+- B) Uma tautologia clássica de Modus Ponens.
+- C) Inválido, pois comete a falácia da afirmação do consequente (o conjunto dos que usam transporte fluvial pode conter outras pessoas além dos agentes do Baixo Madeira).
 - D) Verdadeiro exclusivamente no caso em que Marcos é o supervisor da equipe.
 
-**Gabarito: A.** Gabarito: A. Se o conjunto A (agentes do Baixo Madeira) está contido no conjunto B (usuários de transporte fluvial), pertencer a B não garante pertencer a A (Marcos pode ser um ribeirinho, turista ou comerciante). Trata-se da clássica falácia da afirmação do consequente (p -> q e q não autorizam concluir p). Erro da B: confunde inclusão de conjuntos com identidade; erro da C: Modus Ponens exige afirmar o antecedente (p), e não o consequente (q); erro da D: validade é propriedade formal e independe de fatos empíricos não premissados.
+**Gabarito: C.** Gabarito: C. Se o conjunto A (agentes do Baixo Madeira) está contido no conjunto B (usuários de transporte fluvial), pertencer a B não garante pertencer a A (Marcos pode ser um ribeirinho, turista ou comerciante). Trata-se da clássica falácia da afirmação do consequente (p -> q e q não autorizam concluir p). Erro da A: confunde inclusão de conjuntos com identidade; erro da B: Modus Ponens exige afirmar o antecedente (p), e não o consequente (q); erro da D: validade é propriedade formal e independe de fatos empíricos não premissados.
 
 ### Questão 5
 
 [Autoral] Em uma investigação sanitária sobre 3 arboviroses (Dengue, Zika e Chikungunya) em 100 pacientes febris, constatou-se que: 50 tiveram Dengue, 40 tiveram Zika, 30 tiveram Chikungunya; 20 tiveram Dengue e Zika; 15 tiveram Dengue e Chikungunya; 10 tiveram Zika e Chikungunya; e 5 pacientes apresentaram coinfecção simultânea pelas três arboviroses. Quantos desses 100 pacientes NÃO tiveram nenhuma das três doenças?
 
-- A) 20 pacientes.
-- B) 15 pacientes.
-- C) 10 pacientes.
-- D) 25 pacientes.
+- A) 15 pacientes.
+- B) 10 pacientes.
+- C) 25 pacientes.
+- D) 20 pacientes.
 
-**Gabarito: A.** Gabarito: A. Pelo Princípio da Inclusão-Exclusão para 3 conjuntos: n(D ∪ Z ∪ C) = n(D) + n(Z) + n(C) - [n(D ∩ Z) + n(D ∩ C) + n(Z ∩ C)] + n(D ∩ Z ∩ C). Substituindo: n(D ∪ Z ∪ C) = 50 + 40 + 30 - [20 + 15 + 10] + 5 = 120 - 45 + 5 = 80 pacientes com pelo menos uma arbovirose. Portanto, o número de pacientes que não tiveram nenhuma das três é: 100 - 80 = 20 pacientes. Erro da B: esquece de somar a interseção tríplice (+5); erro da C: calcula 100 - 90; erro da D: soma e subtrai as interseções com erros de sinal.
+**Gabarito: D.** Gabarito: D. Pelo Princípio da Inclusão-Exclusão para 3 conjuntos: n(D ∪ Z ∪ C) = n(D) + n(Z) + n(C) - [n(D ∩ Z) + n(D ∩ C) + n(Z ∩ C)] + n(D ∩ Z ∩ C). Substituindo: n(D ∪ Z ∪ C) = 50 + 40 + 30 - [20 + 15 + 10] + 5 = 120 - 45 + 5 = 80 pacientes com pelo menos uma arbovirose. Portanto, o número de pacientes que não tiveram nenhuma das três é: 100 - 80 = 20 pacientes. Erro da A: esquece de somar a interseção tríplice (+5); erro da B: calcula 100 - 90; erro da C: soma e subtrai as interseções com erros de sinal.
 
 ## Flashcards
 

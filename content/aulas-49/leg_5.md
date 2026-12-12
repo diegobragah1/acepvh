@@ -313,7 +313,7 @@ Para gabaritar qualquer questão do Título I, decore os 3 grandes mnemônicos c
 - **Regra da Proibição de Acumulação Remunerada de Cargos Públicos e as 3 Exceções Constitucionais (Art. 37, XVI — havendo compatibilidade de horários!):**
 
   1. **a)** a de **dois cargos de professor**;
-  2. **b)** a de **um cargo de professor com outro técnico ou científico**;
+  2. **b)** a de **um cargo de professor com outro de qualquer natureza**;
   3. **c)** a de **dois cargos ou empregos privativos de profissionais de saúde, com profissões regulamentadas**.
 - **Responsabilidade Civil do Estado (Art. 37, § 6º):** As pessoas jurídicas de direito público e as de direito privado prestadoras de serviços públicos responderão pelos danos que seus agentes, nessa qualidade, causarem a terceiros (responsabilidade **objetiva**), assegurado o direito de regresso contra o responsável nos casos de **dolo ou culpa** (responsabilidade subjetiva do agente).
 
@@ -354,7 +354,7 @@ Nas apostilas '6. Direitos Sociais.pdf' e '7. Nacionalidade.pdf': São Direitos 
 
 2.2.4Organização dos Municípios (Arts. 29 a 31) e Administração Pública Constitucional (Arts. 37 a 39) 8. Dos Municípios - art. 29, 29-A, 3.pdf (20.413 tokens) + 9. Administração Pública.pdf (80.387 tokens)
 
-Nas apostilas '8. Dos Municípios' e '9. Administração Pública': Os Municípios regem-se por Lei Orgânica votada em 2 turnos, com interstício mínimo de 10 dias, e aprovada por 2/3 dos membros da Câmara Municipal (Art. 29). Há segundo turno para Prefeito apenas em Municípios com mais de 200 mil eleitores (Art. 29, II). A fiscalização do Município é exercida pelo Poder Legislativo Municipal mediante controle externo (com auxílio do Tribunal de Contas) e pelos sistemas de controle interno do Executivo, sendo vedada a criação de Tribunais ou Conselhos de Contas Municipais novos (Art. 31, § 4º). Na Administração Pública (Art. 37): princípios expressos LIMPE (Legalidade, Impessoalidade, Moralidade, Publicidade e Eficiência); validade do concurso de até 2 anos, prorrogável uma vez por igual período (III); funções de confiança exclusivas de servidores efetivos e cargos em comissão de livre nomeação/exoneração destinados apenas às atribuições de direção, chefia e assessoramento (V); vedação de acumulação remunerada de cargos públicos, exceto, havendo compatibilidade de horários (XVI): a) 2 cargos de professor; b) 1 de professor com outro técnico ou científico; e c) 2 cargos ou empregos privativos de profissionais de saúde, com profissões regulamentadas (inclui ACS e ACE pela Lei 14.536/2023!); e responsabilidade civil objetiva do Estado e subjetiva do agente em ação de regresso (§ 6º).
+Nas apostilas '8. Dos Municípios' e '9. Administração Pública': Os Municípios regem-se por Lei Orgânica votada em 2 turnos, com interstício mínimo de 10 dias, e aprovada por 2/3 dos membros da Câmara Municipal (Art. 29). Há segundo turno para Prefeito apenas em Municípios com mais de 200 mil eleitores (Art. 29, II). A fiscalização do Município é exercida pelo Poder Legislativo Municipal mediante controle externo (com auxílio do Tribunal de Contas) e pelos sistemas de controle interno do Executivo, sendo vedada a criação de Tribunais ou Conselhos de Contas Municipais novos (Art. 31, § 4º). Na Administração Pública (Art. 37): princípios expressos LIMPE (Legalidade, Impessoalidade, Moralidade, Publicidade e Eficiência); validade do concurso de até 2 anos, prorrogável uma vez por igual período (III); funções de confiança exclusivas de servidores efetivos e cargos em comissão de livre nomeação/exoneração destinados apenas às atribuições de direção, chefia e assessoramento (V); vedação de acumulação remunerada de cargos públicos, exceto, havendo compatibilidade de horários (XVI): a) 2 cargos de professor; b) 1 de professor com outro de qualquer natureza; e c) 2 cargos ou empregos privativos de profissionais de saúde, com profissões regulamentadas (inclui ACS e ACE pela Lei 14.536/2023!); e responsabilidade civil objetiva do Estado e subjetiva do agente em ação de regresso (§ 6º).
 
 ##### Esquema Constitucional: Dos Fundamentos (Art. 1º) à Administração Pública (Art. 39)
 
@@ -468,7 +468,7 @@ Pergunta de Fixação #3: Qual é o quórum exigido na Câmara Municipal para qu
 
 Pergunta de Fixação #4: Quais são as três hipóteses constitucionais de acumulação remunerada lícita de cargos públicos (Art. 37, XVI)?
 
-**Gabarito / Conferência Imediata:** Havendo compatibilidade de horários e respeito ao teto: (a) a de dois cargos de professor; (b) a de um cargo de professor com outro técnico ou científico; (c) a de dois cargos ou empregos privativos de profissionais de saúde, com profissões regulamentadas.
+**Gabarito / Conferência Imediata:** Havendo compatibilidade de horários e respeito ao teto: (a) a de dois cargos de professor; (b) a de um cargo de professor com outro de qualquer natureza; (c) a de dois cargos ou empregos privativos de profissionais de saúde, com profissões regulamentadas.
 
 Checklist de Domínio Obrigatório antes de avançar para a próxima Aula:
 
@@ -515,7 +515,7 @@ Quadro Resumo: Remédios Constitucionais (Art. 5º) e Regras da Administração 
 
 1. **** [Difícil]
    - A) A) A de três cargos de Agente Administrativo em municípios vizinhos.
-   - B) B) A de dois cargos de professor; a de um cargo de professor com outro técnico ou científico; e a de dois cargos ou empregos privativos de profissionais de saúde, com profissões regulamentadas.
+   - B) B) A de dois cargos de professor; a de um cargo de professor com outro de qualquer natureza; e a de dois cargos ou empregos privativos de profissionais de saúde, com profissões regulamentadas.
    - C) C) A de um cargo de policial militar com um cargo de juiz de direito.
    - D) D) A de dois cargos em comissão de livre nomeação em tempo integral.
    - **Gabarito:** A

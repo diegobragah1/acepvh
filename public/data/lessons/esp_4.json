@@ -375,7 +375,7 @@
           "questionType": "Legislação Literal"
         },
         {
-          "q": "(FGV / Questão Oficial — 2024) Sobre a participação da iniciativa privada no Sistema Único de Saúde (SUS), nos termos do art. 199 da Constituição Federal de 1988, é correto afirmar que:",
+          "q": "(Questão de estudo — origem não autenticada) Sobre a participação da iniciativa privada no Sistema Único de Saúde (SUS), nos termos do art. 199 da Constituição Federal de 1988, é correto afirmar que:",
           "options": [
             "A) É vedada em qualquer hipótese a participação de instituições privadas no SUS.",
             "B) As instituições privadas poderão participar de forma complementar do SUS, mediante contrato de direito público ou convênio, tendo preferência as entidades filantrópicas e as sem fins lucrativos.",
@@ -385,7 +385,8 @@
           "ans": 1,
           "comment": "Gabarito: B. Reproduz o art. 199, § 1º, da CF/88 (participação complementar mediante contrato de direito público ou convênio, preferindo filantrópicas e sem fins lucrativos). Erro da A: a assistência é livre e complementarmente integrável; erro da C: o § 2º veda auxílios/subvenções públicas a instituições privadas com fins lucrativos; erro da D: o § 4º proíbe qualquer comercialização de sangue e hemoderivados.",
           "difficulty": "Intermediário",
-          "questionType": "Cálculo ACE"
+          "questionType": "Cálculo ACE",
+          "revision": "202612-origem-nao-autenticada"
         },
         {
           "q": "(Questão Autoral Inédita — Foco Art. 198 e EC 120/2022 — Perfil Edital SEMUSA/IBGP) A Emenda Constitucional nº 120/2022 acrescentou os §§ 7º a 11 ao art. 198 da Constituição Federal de 1988, consolidando garantias constitucionais para os Agentes Comunitários de Saúde (ACS) e os Agentes de Combate às Endemias (ACE). Assinale a alternativa CORRETA de acordo com o texto constitucional vigente:",

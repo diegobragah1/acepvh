@@ -774,7 +774,7 @@ Quadro Comparativo de Revisão: Conferência de Saúde vs. Conselho de Saúde (L
 | **Objetivos (Art. 5º) vs. Campo de Atuação (Art. 6º)** | Arts. 5º e 6º | **Objetivos (3):** Identificar fatores condicionantes, formular política e dar assistência integral. **Campo de Atuação:** Vigilâncias (Sanitária, Epidemiológica, Saúde do Trabalhador), assistência terapêutica integral (inclusive farmacêutica) e **Saúde Bucal (Art. 6º, § 4º — Lei 14.572/2023)**. |
 | **15 Princípios do SUS** | Art. 7º (I a XV) | Universalidade, Integralidade, Equidade (igualdade sem preconceitos), Descentralização com direção única, Regionalização/Hierarquização, **Inciso XIV** (atendimento público específico para mulheres e vítimas de violência doméstica) e **Inciso XV** (proteção integral dos direitos humanos na saúde mental — Lei 14.821/2024). |
 | **Verbos de Competência Federativa** | Arts. 16, 17 e 18 | **União (Art. 16):** *Formular, avaliar e normatizar nacionalmente* + vigilância de portos, aeroportos e fronteiras. **Estado (Art. 17):** *Coordenar e, em caráter complementar, executar*. **Município (Art. 18):** *Planejar, organizar, controlar, avaliar, gerir e **EXECUTAR*** os serviços públicos de saúde. |
-| **4 Subsistemas Especiais (Arts. 19-A a 19-U)** | Capítulos V a VIII | **1. SasiSUS (Indígena — Arts. 19-A a 19-H):** Financiado pela **União** (DSEIs). **2. Atendimento e Internação Domiciliar (Art. 19-I):** Equipes multidisciplinares, exige **expressa concordância do paciente e de sua família**. **3. Acompanhamento à Parturiente (Art. 19-J):** 1 acompanhante indicado pela gestante no pré-parto, parto e pós-parto. **4. Telessaúde (Arts. 19-R a 19-U):** Autonomia profissional e consentimento livre do paciente. |
+| **4 Subsistemas Especiais (Arts. 19-A a 19-U)** | Capítulos V a VIII | **1. SasiSUS (Indígena — Arts. 19-A a 19-H):** Financiado pela **União** (DSEIs). **2. Atendimento e Internação Domiciliar (Art. 19-I):** Equipes multidisciplinares, exige **expressa concordância do paciente e de sua família**. **3. Direito a acompanhante (art. 19-J):** toda mulher pode indicar pessoa maior de idade para acompanhá-la durante consultas, exames e procedimentos em unidades públicas ou privadas, sem notificação prévia (Lei 14.737/2023). **4. Telessaúde (Arts. 19-R a 19-U):** Autonomia profissional e consentimento livre do paciente. |
 
 #### Texto Oficial Consolidado — Lei Federal nº 8.080, de 19 de setembro de 1990 (Lei Orgânica da Saúde — Parte 1: Disposição Preliminar, Título I e Título II, Capítulos I a V — Objetivos, Princípios e Diretrizes, Organização, Competências das 3 Esferas e Subsistema de Atenção à Saúde Indígena — Arts. 1º a 19-H Completos)
 
@@ -1020,7 +1020,7 @@ Da Competência
 ### ⚡ Dica de Ouro IBGP — Os 4 Subsistemas da Lei 8.080/1990
 - **Art. 19-A a 19-H (Saúde Indígena - SasiSUS):** Caberá à **União**, com seus recursos próprios, financiar o Subsistema de Atenção à Saúde Indígena (Estados e Municípios atuam de forma complementar).
 - **Art. 19-I (Internação Domiciliar):** Só pode ser realizada por indicação médica, com **expressa concordância do paciente e de sua família**.
-- **Art. 19-J (Parto):** Direito a **1 (um) acompanhante** de livre escolha da parturiente durante todo o trabalho de parto, parto e pós-parto imediato.
+- **Art. 19-J (direito a acompanhante):** toda mulher pode indicar pessoa maior de idade durante consultas, exames e procedimentos em unidades públicas ou privadas, sem notificação prévia.
 
 ### Questões (4)
 

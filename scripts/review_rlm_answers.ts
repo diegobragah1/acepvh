@@ -32,7 +32,7 @@ const working: Record<string,string[][]> = {
     ['p→q falso: p=V,q=F. q∨r verdadeiro exige r=V.','2⁴=16 linhas; contradição sempre falsa.','(p∧q)→p não admite antecedente verdadeiro e consequente falso.'],
     ['Em p→q, p é suficiente e q é necessária. A conclusão é formal e não valida o protocolo epidemiológico.','2⁵=32 linhas.'],
     ['Negação p∧¬q; contrapositiva ¬q→¬p.'],
-    ['P1 ativa P2; P3 e P4 excluem esquecimento. Resta não fez ou, se fez, perdeu: ¬fez∨perdeu. Origem CEBRASPE não foi autenticada.','100−(52+35−17)=30.','¬ponte e (¬igarapé∨ponte) dão ¬igarapé; modus tollens dá ¬chuva.','500=62·8+4; 4ª letra U; 2⁴=16 subconjuntos.'],
+    ['¬∀x(A(x)→V(x))≡∃x(A(x)∧¬V(x)): existe um agente vacinado que não faz visitas.','Em P→Q, P basta para Q e Q é necessária para P.','P⊕Q é falsa quando ambas têm o mesmo valor de verdade.','¬[P→(Q∧R)]≡P∧(¬Q∨¬R). A redação explicita que a chuva é necessária na alternativa correta.'],
   ],
   rlm_6: [
     ['ACE⊆conhecedores e existe servidor ACE: existe servidor conhecedor.','Contrapositiva de v→¬l é l→¬v.','¬∀x P(x)=∃x ¬P(x); ¬(p→q)=p∧¬q.'],
@@ -86,7 +86,7 @@ working.rlm_8[3].push(
 );
 const data=JSON.parse(fs.readFileSync('data/app_data.json','utf8'));
 const lines=['# Conferência matemática das questões principais de RLM','',
-  'Data: 31/10/2026. Conferência dos enunciados, alternativas e resposta assinalada das questões principais, com memória de cálculo/inferência abaixo. Não autentica a atribuição a bancas, não certifica os comentários completos, os cartões nem toda a teoria. Contextos clínicos, técnicos e operacionais são hipóteses matemáticas, não instruções de campo.','',
+  'Revisão em 11/12/2026. Conferência dos enunciados, alternativas e resposta assinalada das questões principais, com memória de cálculo ou inferência. A revisão trata os contextos de campo como hipóteses matemáticas.','',
   '| Aula | Bloco | Questão | Alternativa após correção | Memória de conferência / ressalva |','| --- | ---: | ---: | --- | --- |'];
 let total=0;
 for(const [id,blocks] of Object.entries(working)) {
@@ -100,6 +100,6 @@ for(const [id,blocks] of Object.entries(working)) {
     });
   });
 }
-lines.splice(4,0,`Total examinado: ${total} questões principais. A conferência encontrou um gabarito errado (rlm_8/1/1), símbolos corrompidos e enunciados a esclarecer. Os complementos anteriores não entram nessa contagem.`,'');
+lines.splice(4,0,`Total examinado: ${total} questões principais. A revisão atual corrigiu a formulação da opção B em rlm_5/6/4 e atualizou as quatro memórias de rlm_5/6. O gabarito de rlm_8/1/1 já estava corrigido na versão reconciliada.`,'');
 fs.writeFileSync('docs/REVISAO_QUESTOES_RLM.md',lines.join('\n')+'\n');
 console.log(`${total} memórias de conferência registradas.`);

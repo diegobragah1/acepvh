@@ -72,15 +72,16 @@ A escolha entre Máximo Divisor Comum (MDC) e Mínimo Múltiplo Comum (MMC) depe
       {
         q: '[Autoral] Em uma base distrital da SEMUSA, uma coordenação de vigilância recebeu 84 frascos de reagente azul e 126 frascos de reagente verde para distribuir entre as equipes de campo. Deseja-se organizar esses insumos em kits idênticos contendo a mesma composição de reagentes em cada um, sem sobras e de modo a formar a maior quantidade possível de kits. Quantos kits serão formados e quantos frascos de cada cor conterá cada kit?',
         options: [
-          '42 kits, contendo cada um 2 frascos de reagente azul e 3 de reagente verde.',
           '21 kits, contendo cada um 4 frascos de reagente azul e 6 de reagente verde.',
           '84 kits, contendo cada um 1 frasco de reagente azul e 1 de reagente verde.',
+          '42 kits, contendo cada um 2 frascos de reagente azul e 3 de reagente verde.',
           '252 kits, contendo cada um 3 frascos de reagente azul e 2 de reagente verde.'
         ],
-        ans: 0,
+        ans: 2,
+        revision: '20261211-rlm',
         difficulty: 'Fácil',
         questionType: 'Caso Prático ACE',
-        comment: 'Gabarito: A. Para dividir simultaneamente duas quantidades na maior divisão comum exata sem sobras, calcula-se o Máximo Divisor Comum: decompondo em fatores primos, 84 = 2² × 3 × 7 e 126 = 2 × 3² × 7. O MDC(84, 126) corresponde ao produto dos fatores primos comuns com seus menores expoentes: 2 × 3 × 7 = 42 kits. Dividindo as quantidades: 84 ÷ 42 = 2 frascos azuis e 126 ÷ 42 = 3 frascos verdes por kit. Erro da B: 21 é divisor comum, mas não é o máximo divisor comum; erro da C: 84 divide 84, mas não divide 126 exatamente (haveria sobra); erro da D: 252 é o MMC(84, 126), representando um múltiplo comum, e não um divisor das quantidades.'
+        comment: 'Gabarito: C. Para dividir simultaneamente duas quantidades na maior divisão comum exata sem sobras, calcula-se o Máximo Divisor Comum: decompondo em fatores primos, 84 = 2² × 3 × 7 e 126 = 2 × 3² × 7. O MDC(84, 126) corresponde ao produto dos fatores primos comuns com seus menores expoentes: 2 × 3 × 7 = 42 kits. Dividindo as quantidades: 84 ÷ 42 = 2 frascos azuis e 126 ÷ 42 = 3 frascos verdes por kit. Erro da A: 21 é divisor comum, mas não é o máximo divisor comum; erro da B: 84 divide 84, mas não divide 126 exatamente (haveria sobra); erro da D: 252 é o MMC(84, 126), representando um múltiplo comum, e não um divisor das quantidades.'
       },
       {
         q: '[Autoral] Duas rotinas de monitoramento entomológico da SEMUSA em Porto Velho repetem-se ciclicamente: a inspeção de bueiros ocorre a cada 12 dias e a vistoria de cemitérios ocorre a cada 18 dias. Se ambas as equipes iniciaram suas rotinas simultaneamente no dia de hoje, daqui a quantos dias essas duas vistorias coincidirão novamente pela primeira vez?',
@@ -98,41 +99,44 @@ A escolha entre Máximo Divisor Comum (MDC) e Mínimo Múltiplo Comum (MMC) depe
       {
         q: '[Autoral] Uma coordenação de endemias recebeu 120 tubos de ensaio plásticos e 180 etiquetas de identificação adesivas e deseja organizá-los em caixas fechadas com a mesma quantidade de itens em cada caixa, sem misturar tubos com etiquetas na mesma caixa, sem sobra e de modo que cada caixa tenha a MAIOR capacidade possível. Quantas caixas serão formadas ao todo?',
         options: [
-          '5 caixas ao todo (2 caixas de tubos e 3 caixas de etiquetas, contendo 60 itens em cada caixa).',
           '60 caixas ao todo.',
           '300 caixas ao todo.',
-          '12 caixas ao todo.'
+          '12 caixas ao todo.',
+          '5 caixas ao todo (2 caixas de tubos e 3 caixas de etiquetas, contendo 60 itens em cada caixa).'
         ],
-        ans: 0,
+        ans: 3,
+        revision: '20261211-rlm',
         difficulty: 'Intermediário',
         questionType: 'Caso Prático ACE',
-        comment: 'Gabarito: A. A maior capacidade de cada caixa corresponde ao MDC(120, 180). Fatorando: 120 = 2³ × 3 × 5 e 180 = 2² × 3² × 5. O MDC é 2² × 3 × 5 = 60 itens por caixa. O total de caixas formadas será: 120 ÷ 60 = 2 caixas de tubos de ensaio e 180 ÷ 60 = 3 caixas de etiquetas adesivas, totalizando 2 + 3 = 5 caixas. Erro da B: 60 é a quantidade de itens por caixa (capacidade), e não a quantidade de caixas formadas; erro da C: 300 é a soma simples dos itens (120 + 180); erro da D: 12 resulta de dividir 60 por 5 ou decomposição incompleta.'
+        comment: 'Gabarito: D. A maior capacidade de cada caixa corresponde ao MDC(120, 180). Fatorando: 120 = 2³ × 3 × 5 e 180 = 2² × 3² × 5. O MDC é 2² × 3 × 5 = 60 itens por caixa. O total de caixas formadas será: 120 ÷ 60 = 2 caixas de tubos de ensaio e 180 ÷ 60 = 3 caixas de etiquetas adesivas, totalizando 2 + 3 = 5 caixas. Erro da A: 60 é a quantidade de itens por caixa (capacidade), e não a quantidade de caixas formadas; erro da B: 300 é a soma simples dos itens (120 + 180); erro da C: 12 resulta de dividir 60 por 5 ou decomposição incompleta.'
       },
       {
         q: '[Autoral] Sabendo que o número natural $N = 2^3 \\times 3^1 \\times 5^2 = 600$ representa o total de residências cadastradas em determinado setor sanitário, quantos divisores naturais positivos possui o número 600?',
         options: [
-          '24 divisores naturais positivos.',
           '6 divisores naturais positivos.',
+          '24 divisores naturais positivos.',
           '10 divisores naturais positivos.',
           '30 divisores naturais positivos.'
         ],
-        ans: 0,
+        ans: 1,
+        revision: '20261211-rlm',
         difficulty: 'Intermediário',
         questionType: 'Cálculo',
-        comment: 'Gabarito: A. Pelo teorema do número de divisores de um número natural decomposto em fatores primos N = p₁ᵃ · p₂ᵇ · p₃ᶜ, a quantidade de divisores positivos é D(N) = (a + 1)(b + 1)(c + 1). Para 600 = 2³ × 3¹ × 5², temos: (3 + 1) × (1 + 1) × (2 + 1) = 4 × 2 × 3 = 24 divisores. Erro da B: resulta de multiplicar diretamente os expoentes (3 × 1 × 2 = 6) sem somar 1 a cada um; erro da C: 10 equivale à soma dos fatores primos ou expoentes; erro da D: erro aritmético na multiplicação dos fatores incrementados.'
+        comment: 'Gabarito: B. Pelo teorema do número de divisores de um número natural decomposto em fatores primos N = p₁ᵃ · p₂ᵇ · p₃ᶜ, a quantidade de divisores positivos é D(N) = (a + 1)(b + 1)(c + 1). Para 600 = 2³ × 3¹ × 5², temos: (3 + 1) × (1 + 1) × (2 + 1) = 4 × 2 × 3 = 24 divisores. Erro da A: resulta de multiplicar diretamente os expoentes (3 × 1 × 2 = 6) sem somar 1 a cada um; erro da C: 10 equivale à soma dos fatores primos ou expoentes; erro da D: erro aritmético na multiplicação dos fatores incrementados.'
       },
       {
         q: '[Autoral] Em relação aos conjuntos numéricos e à representação de números decimais, assinale a afirmativa CORRETA:',
         options: [
-          'A dízima periódica composta $1,2444\\dots$ é um número racional (pertencente a $\\mathbb{Q}$) cuja fração geratriz irredutível é $\\frac{56}{45}$.',
           'O número 1 é classificado como número primo por possuir apenas o divisor 1.',
           'O valor da expressão numérica $-3^2 + (-3)^2$ é igual a 18.',
+          'A dízima periódica composta $1,2444\\dots$ é um número racional (pertencente a $\\mathbb{Q}$) cuja fração geratriz irredutível é $\\frac{56}{45}$.',
           'Toda dízima com infinitas casas decimais é obrigatoriamente um número irracional (pertencente a $\\mathbb{I}$).'
         ],
-        ans: 0,
+        ans: 2,
+        revision: '20261211-rlm',
         difficulty: 'Intermediário',
         questionType: 'Conceitual',
-        comment: 'Gabarito: A. Toda dízima periódica é racional. Para encontrar a fração geratriz de 1,2444...: seja x = 1,2444... Logo, 10x = 12,444... e 100x = 124,444... Subtraindo: 100x - 10x = 124 - 12 => 90x = 112 => x = 112/90 = 56/45. Erro da B: 1 não é primo (números primos exigem exatamente dois divisores positivos distintos); erro da C: -3² = -9 (a base da potência é apenas 3) e (-3)² = +9, logo -9 + 9 = 0 (e não 18); erro da D: dízimas periódicas possuem infinitas casas e são números racionais (pertencem a Q).'
+        comment: 'Gabarito: C. Toda dízima periódica é racional. Para encontrar a fração geratriz de 1,2444...: seja x = 1,2444... Logo, 10x = 12,444... e 100x = 124,444... Subtraindo: 100x - 10x = 124 - 12 => 90x = 112 => x = 112/90 = 56/45. Erro da A: 1 não é primo (números primos exigem exatamente dois divisores positivos distintos); erro da B: -3² = -9 (a base da potência é apenas 3) e (-3)² = +9, logo -9 + 9 = 0 (e não 18); erro da D: dízimas periódicas possuem infinitas casas e são números racionais (pertencem a Q).'
       }
     ],
     flashcards: [
@@ -162,7 +166,7 @@ Uma razão expressa a divisão entre duas grandezas $a$ e $b$ ($b \neq 0$). Uma 
 - **Grandezas Inversamente Proporcionais**: quando a multiplicação de uma grandeza por $k$ divide a outra por $k$, mantendo constante o produto ($x \cdot y = k \implies y = \frac{k}{x}$).
 - **Divisão Proporcional**:
   * Em partes diretamente proporcionais a $p_1, p_2$: somam-se as partes e estabelece-se a constante $k = \frac{\text{Total}}{p_1 + p_2}$;
-  * Em partes inversamente proporcionais a $q_1, q_2$: divide-se em partes diretamente proporcionais aos inversos $\frac{1}{q_1}, \frac{1}{q_2}$ (multiplicando-se pelo MMC dos denominadores).
+  * Com critérios estritamente positivos, em partes inversamente proporcionais a $q_1, q_2$: divide-se em partes diretamente proporcionais aos inversos $\frac{1}{q_1}, \frac{1}{q_2}$ (multiplicando-se pelo MMC dos denominadores).
 
 ### 2. Método do Processo/Produto para Regra de Três Composta
 O método tradicional de setas para cima e para baixo gera frequentes ambiguidades em problemas com 4 ou mais grandezas. O método analítico do **Processo/Produto** (Causa e Efeito) segrega os fatores com base na função que desempenham:
@@ -203,15 +207,16 @@ A distinção entre variação absoluta em pontos percentuais e variação relat
       {
         q: '[Autoral] Em uma ação de controle vetorial da SEMUSA, 4 agentes de endemias, trabalhando 6 horas por dia durante 3 dias, inspecionam 360 imóveis em condições normais de terreno. Mantendo o mesmo ritmo de trabalho e a mesma produtividade individual, quantos imóveis serão inspecionados por 6 agentes trabalhando 5 horas por dia durante 4 dias?',
         options: [
-          '600 imóveis.',
           '300 imóveis.',
           '480 imóveis.',
-          '720 imóveis.'
+          '720 imóveis.',
+          '600 imóveis.'
         ],
-        ans: 0,
+        ans: 3,
+        revision: '20261211-rlm',
         difficulty: 'Intermediário',
         questionType: 'Caso Prático ACE',
-        comment: 'Gabarito: A. Pelo método Processo/Produto: Processo 1 = 4 agentes × 6 h/dia × 3 dias = 72 agente-horas; Produto 1 = 360 imóveis. Taxa de produtividade = 360 ÷ 72 = 5 imóveis por agente-hora. No novo cenário: Processo 2 = 6 agentes × 5 h/dia × 4 dias = 120 agente-horas. Produto 2 = 120 × 5 = 600 imóveis. Erro da B: 300 subestima o esforço da equipe ampliada; erro da C: 480 calcula incorretamente a relação de horas; erro da D: 720 duplica erroneamente os 360 imóveis.'
+        comment: 'Gabarito: D. Pelo método Processo/Produto: Processo 1 = 4 agentes × 6 h/dia × 3 dias = 72 agente-horas; Produto 1 = 360 imóveis. Taxa de produtividade = 360 ÷ 72 = 5 imóveis por agente-hora. No novo cenário: Processo 2 = 6 agentes × 5 h/dia × 4 dias = 120 agente-horas. Produto 2 = 120 × 5 = 600 imóveis. Erro da A: 300 subestima o esforço da equipe ampliada; erro da B: 480 calcula incorretamente a relação de horas; erro da C: 720 duplica erroneamente os 360 imóveis.'
       },
       {
         q: '[Autoral] Em determinado estrato de Porto Velho, o Índice de Infestação Predial (IIP) para Aedes aegypti subiu de 20% no início do ano para 25% no pico das chuvas. Em relação a essas duas medições, a variação absoluta em pontos percentuais e a taxa de crescimento relativo foram, respectivamente, de:',
@@ -229,41 +234,44 @@ A distinção entre variação absoluta em pontos percentuais e variação relat
       {
         q: '[Autoral] O número de criadouros positivos registrados em um bairro aumentou 20% do primeiro para o segundo mês do ano. Após uma intensa ação de bloqueio da equipe de ACE, o número de focos caiu 25% do segundo para o terceiro mês. Em relação à quantidade inicial do primeiro mês, a quantidade de focos no terceiro mês apresentou:',
         options: [
-          'Redução acumulada de 10%.',
           'Redução acumulada de 5%.',
+          'Redução acumulada de 10%.',
           'Aumento acumulado de 5%.',
           'Estabilidade absoluta (0% de variação).'
         ],
-        ans: 0,
+        ans: 1,
+        revision: '20261211-rlm',
         difficulty: 'Intermediário',
         questionType: 'Cálculo',
-        comment: 'Gabarito: A. Aplicando os fatores de variação sucessivos sobre a base inicial 1,00: aumento de 20% gera o fator (1 + 0,20) = 1,20; redução subsequente de 25% gera o fator (1 - 0,25) = 0,75. Fator acumulado final: 1,20 × 0,75 = 0,90 (ou 90% do valor inicial). Logo, houve uma redução líquida de 1,00 - 0,90 = 0,10 = 10%. Erro da B: soma ingenuamente as taxas (+20% - 25% = -5%), ignorando que a queda de 25% incide sobre a base ampliada de 120%; erro da C e D: desconsideram o efeito composto de variações percentuais sucessivas.'
+        comment: 'Gabarito: B. Aplicando os fatores de variação sucessivos sobre a base inicial 1,00: aumento de 20% gera o fator (1 + 0,20) = 1,20; redução subsequente de 25% gera o fator (1 - 0,25) = 0,75. Fator acumulado final: 1,20 × 0,75 = 0,90 (ou 90% do valor inicial). Logo, houve uma redução líquida de 1,00 - 0,90 = 0,10 = 10%. Erro da A: soma ingenuamente as taxas (+20% - 25% = -5%), ignorando que a queda de 25% incide sobre a base ampliada de 120%; erro da C e D: desconsideram o efeito composto de variações percentuais sucessivas.'
       },
       {
         q: '[Autoral] Um lote de 220 caixas de larvicida será distribuído entre duas equipes distritais em partes inversamente proporcionais ao número de veículos avariados de cada uma durante o mês, que foram de 2 e 3 veículos, respectivamente. Quantas caixas de larvicida receberá a equipe que teve MENOS veículos avariados?',
         options: [
-          '132 caixas de larvicida.',
           '88 caixas de larvicida.',
           '110 caixas de larvicida.',
-          '150 caixas de larvicida.'
+          '150 caixas de larvicida.',
+          '132 caixas de larvicida.'
         ],
-        ans: 0,
+        ans: 3,
+        revision: '20261211-rlm',
         difficulty: 'Difícil',
         questionType: 'Caso Prático ACE',
-        comment: 'Gabarito: A. Dividir inversamente a 2 e 3 equivale a dividir diretamente pelos inversos 1/2 e 1/3. Multiplicando ambos pelo MMC(2,3) = 6, obtemos os pesos proporcionais 3 e 2. Montando a constante de proporcionalidade k: 3k + 2k = 220 => 5k = 220 => k = 44. A equipe que teve MENOS veículos avariados (2 avarias) tem direito à MAIOR cota (peso 3): 3 × 44 = 132 caixas. Erro da B: 88 caixas (2 × 44) é a cota da equipe com 3 avarias; erro da C: 110 caixas seria uma divisão igualitária (220 ÷ 2); erro da D: cálculo arbitrário.'
+        comment: 'Gabarito: D. Dividir inversamente a 2 e 3 equivale a dividir diretamente pelos inversos 1/2 e 1/3. Multiplicando ambos pelo MMC(2,3) = 6, obtemos os pesos proporcionais 3 e 2. Montando a constante de proporcionalidade k: 3k + 2k = 220 => 5k = 220 => k = 44. A equipe que teve MENOS veículos avariados (2 avarias) tem direito à MAIOR cota (peso 3): 3 × 44 = 132 caixas. Erro da A: 88 caixas (2 × 44) é a cota da equipe com 3 avarias; erro da B: 110 caixas seria uma divisão igualitária (220 ÷ 2); erro da C: cálculo arbitrário.'
       },
       {
         q: '[Autoral] Em uma campanha de LIRAa realizada em determinado bairro de Porto Velho, foram inspecionados 800 imóveis, dos quais 32 apresentavam larvas de Aedes aegypti em pelo menos um recipiente, totalizando 48 depósitos positivos com larvas. Com base nas diretrizes do Ministério da Saúde, o Índice de Infestação Predial (IIP) e o Índice de Breteau (IB) desse bairro são, respectivamente:',
         options: [
-          'IIP = 4,0% (Risco de Surto) e IB = 6,0.',
           'IIP = 6,0% (Risco de Surto) e IB = 4,0.',
           'IIP = 2,5% (Alerta) e IB = 3,2.',
+          'IIP = 4,0% (Risco de Surto) e IB = 6,0.',
           'IIP = 0,4% (Satisfatório) e IB = 0,6.'
         ],
-        ans: 0,
+        ans: 2,
+        revision: '20261211-rlm',
         difficulty: 'Intermediário',
         questionType: 'Caso Prático ACE',
-        comment: 'Gabarito: A. O IIP mede o percentual de imóveis com larvas: (32 ÷ 800) × 100% = 0,04 × 100% = 4,0% (pelo Ministério da Saúde, IIP ≥ 4,0% classifica o estrato em Alto Risco / Risco de Surto). O Índice de Breteau (IB) mede a relação entre depósitos positivos e total de imóveis inspecionados por 100: (48 ÷ 800) × 100 = 6,0. Erro da B: inverte os dois índices; erro da C: calcula frações incorretas; erro da D: erro de uma casa decimal (esquece de multiplicar por 100).'
+        comment: 'Gabarito: C. O IIP mede o percentual de imóveis com larvas: (32 ÷ 800) × 100% = 0,04 × 100% = 4,0% (pelo Ministério da Saúde, IIP ≥ 4,0% classifica o estrato em Alto Risco / Risco de Surto). O Índice de Breteau (IB) mede a relação entre depósitos positivos e total de imóveis inspecionados por 100: (48 ÷ 800) × 100 = 6,0. Erro da A: inverte os dois índices; erro da B: calcula frações incorretas; erro da D: erro de uma casa decimal (esquece de multiplicar por 100).'
       }
     ],
     flashcards: [
@@ -329,36 +337,32 @@ No controle químico de criadouros de mosquitos vetores (*Aedes aegypti*), o ACE
    $$V = 3,14 \times 1^2 \times 1,5 = 4,71\text{ m}^3 = 4.710\text{ litros}$$
 
 ### 5. DOSAGEM DE LARVICIDAS EM GRAMAS E PARTES POR MILHÃO (PPM)
-A concentração de larvicidas e produtos saneantes é expressa em partes por milhão (ppm):
-- **Equivalência Física**: $1\text{ ppm} = 1\text{ mg de princípio ativo por litro de água} = 1\text{ g/m}^3$.
-- **Cálculo da Massa de Larvicida**:
-  $$\text{Dose em gramas (g)} = \text{Volume útil (m}^3\text{)} \times \text{Concentração exigida (g/m}^3\text{)}$$
-  *Exemplo*: Tratar um reservatório com volume de $3,5\text{ m}^3$ de água na dosagem recomendada pelo Ministério da Saúde de $1\text{ ppm}$ ($1\text{ g/m}^3$):
-  $$\text{Massa} = 3,5\text{ m}^3 \times 1\text{ g/m}^3 = 3,5\text{ gramas de larvicida}$$`,
-    summary: String.raw`Fatores métricos dependem da dimensão (10 em 1D, 100 em 2D, 1000 em 3D). 1 m³ = 1000 L; 1 dm³ = 1 L; 1 cm³ = 1 mL. 1 ppm = 1 mg/L = 1 g/m³. No cilindro, o raio é a metade do diâmetro.
+Em exercícios de conversão, 1 mg/L equivale a 1 g/m³. Uma proporção em massa expressa em ppm depende da densidade para ser convertida em massa por volume.`,
+    summary: String.raw`Fatores métricos dependem da dimensão (10 em 1D, 100 em 2D, 1000 em 3D). 1 m³ = 1000 L; 1 dm³ = 1 L; 1 cm³ = 1 mL. 1 mg/L = 1 g/m³. No cilindro, o raio é a metade do diâmetro.
 
 | Grandeza / Geometria | Fórmula de Volume e Conversão | Exemplo Prático de Campo | Erro Frequente na Prova |
 | --- | --- | --- | --- |
 | **Depósito Retangular (Paralelepípedo)** | $V = c \times l \times h$ (em metros). Capacidade $= V \times 1.000\text{ L}$. | Caixa de $1,2\text{m} \times 0,8\text{m} \times 0,5\text{m} = 0,48\text{m}^3 = 480\text{L}$. | Multiplicar metros por centímetros sem uniformizar a unidade antes. |
 | **Depósito Cilíndrico (Tambor/Cisterna)** | $V = \pi \cdot r^2 \cdot h = \pi \cdot (D/2)^2 \cdot h$. | Diâmetro $2\text{m} \implies r=1\text{m}$; com $h=1,5\text{m} \implies 4,71\text{m}^3 = 4.710\text{L}$. | Usar o diâmetro no lugar do raio, quadruplicando o volume final. |
-| **Dosagem de Larvicida (ppm $\leftrightarrow$ g)** | $1\text{ ppm} = 1\text{ mg/L} = 1\text{ g/m}^3$. $\text{Dose(g)} = V(\text{m}^3) \times \text{ppm}$. | Tratar $3,5\text{m}^3$ a $1\text{ ppm} \implies 3,5\text{ g}$ de produto comercial. | Confundir concentração em mg/L com g/L (erro de fator 1.000). |
+| **Conversão de concentração** | 1 mg/L = 1 g/m³. | Compare as unidades antes de multiplicar uma concentração por um volume. | Não confunda mg/L com g/L. |
 | **Tempo Decimal $\to$ Horas e Minutos** | Multiplicar a parte decimal por 60 minutos. | $3,4\text{ h} = 3\text{ h} + (0,4 \times 60) = \mathbf{3\text{ h } 24\text{ min}}$. | Ler $3,4\text{ horas}$ como *"3 horas e 40 minutos"*. |`,
     questions: [
       {
         q: '[Autoral] Um Agente de Combate às Endemias inspeciona um depósito retangular (caixa-d\'água de alvenaria) com medidas internas de 1,2 metro de comprimento, 80 centímetros de largura e 50 centímetros de altura útil. Qual é a capacidade máxima desse reservatório em litros?',
         options: [
-          '480 litros.',
           '48 litros.',
+          '480 litros.',
           '4.800 litros.',
           '480.000 litros.'
         ],
-        ans: 0,
+        ans: 1,
+        revision: '20261211-rlm',
         difficulty: 'Fácil',
         questionType: 'Caso Prático ACE',
-        comment: 'Gabarito: A. Uniformizando as unidades para metros: comprimento = 1,2 m; largura = 80 cm = 0,8 m; altura = 50 cm = 0,5 m. O volume interno em metros cúbicos é: V = c × l × h = 1,2 × 0,8 × 0,5 = 0,48 m³. Como 1 m³ equivale exatamente a 1.000 litros, a capacidade é 0,48 × 1.000 = 480 litros. Erro da B: erra a conversão multiplicando por 100 em vez de 1.000; erro da C: multiplica por 10.000 por equívoco de casas decimais; erro da D: expressa em centímetros cúbicos ou mililitros (480.000 cm³ = 480 L).'
+        comment: 'Gabarito: B. Uniformizando as unidades para metros: comprimento = 1,2 m; largura = 80 cm = 0,8 m; altura = 50 cm = 0,5 m. O volume interno em metros cúbicos é: V = c × l × h = 1,2 × 0,8 × 0,5 = 0,48 m³. Como 1 m³ equivale exatamente a 1.000 litros, a capacidade é 0,48 × 1.000 = 480 litros. Erro da A: erra a conversão multiplicando por 100 em vez de 1.000; erro da C: multiplica por 10.000 por equívoco de casas decimais; erro da D: expressa em centímetros cúbicos ou mililitros (480.000 cm³ = 480 L).'
       },
       {
-        q: '[Autoral] Um tambor metálico cilíndrico vertical (criadouro de Aedes aegypti) possui diâmetro interno de 2 metros e altura de água de 1,5 metro (adote $\\pi = 3,14$). Qual é o volume de água contido nesse depósito em metros cúbicos e sua respectiva capacidade em litros?',
+        q: '[Autoral] Um tambor metálico cilíndrico vertical (criadouro de Aedes aegypti) possui diâmetro interno de 2 metros e altura de água de 1,5 metro (adote $\\pi = 3,14$). Qual é o volume de água contido nesse depósito em metros cúbicos e qual é esse mesmo volume em litros?',
         options: [
           '$4,71\\text{ m}^3$ e $4.710\\text{ litros}$.',
           '$9,42\\text{ m}^3$ e $9.420\\text{ litros}$.',
@@ -366,48 +370,52 @@ A concentração de larvicidas e produtos saneantes é expressa em partes por mi
           '$0,471\\text{ m}^3$ e $471\\text{ litros}$.'
         ],
         ans: 0,
+        revision: '20261211-rlm',
         difficulty: 'Intermediário',
         questionType: 'Caso Prático ACE',
         comment: 'Gabarito: A. O raio r é a metade do diâmetro D: r = 2 ÷ 2 = 1 metro. A fórmula do volume do cilindro é V = π · r² · h. Substituindo os valores: V = 3,14 × (1)² × 1,5 = 3,14 × 1 × 1,5 = 4,71 m³. Convertendo para capacidade (1 m³ = 1.000 L): 4,71 × 1.000 = 4.710 litros. Erro da B: utiliza o diâmetro (2 m) no lugar do raio sem elevar ao quadrado (3,14 × 2 × 1,5 = 9,42 m³); erro da C: utiliza o diâmetro inteiro (2 m) como raio (r = 2 => r² = 4), quadruplicando o volume para 18,84 m³; erro da D: divide por 10 indevidamente.'
       },
       {
-        q: '[Autoral] Um larvicida granulado deve ser aplicado na dosagem recomendada pelo Ministério da Saúde de $1\\text{ ppm}$ ($1\\text{ parte por milhão} = 1\\text{ mg/L} = 1\\text{ g/m}^3$) de produto comercial por volume de água tratada. Se um ACE precisa tratar uma cisterna com volume útil de $3,5\\text{ m}^3$ de água, qual massa de larvicida em gramas deverá ser dosada?',
+        q: '[Autoral] Num exercício de conversão, uma solução fictícia contém 1 mg de soluto por litro. Qual é a massa de soluto em 3,5 m³ dessa solução?',
         options: [
-          '$3,5\\text{ gramas}$.',
           '$35\\text{ gramas}$.',
           '$0,35\\text{ grama}$.',
-          '$350\\text{ gramas}$.'
+          '$350\\text{ gramas}$.',
+          '$3,5\\text{ gramas}$.'
         ],
-        ans: 0,
+        ans: 3,
+        revision: '20261211-rlm',
         difficulty: 'Fácil',
         questionType: 'Caso Prático ACE',
-        comment: 'Gabarito: A. Pela equivalência de grandezas físicas: 1 ppm equivale a 1 mg de produto por litro de água, o que corresponde a 1.000 mg por 1.000 litros, isto é, exatamente 1 g por metro cúbico (1 g/m³). Para um volume de 3,5 m³ à concentração de 1 g/m³, a massa necessária de larvicida é: 3,5 m³ × 1 g/m³ = 3,5 gramas. Erro da B: multiplica por 10 por confusão de conversão de unidades; erro da C: divide por 10 indevidamente; erro da D: confunde gramas com decigramas ou aplica fator 100.'
+        comment: 'Gabarito: D. 3,5 m³ são 3.500 L. A 1 mg/L, são 3.500 mg, ou 3,5 g. As demais alternativas usam fatores de conversão incorretos.'
       },
       {
         q: '[Autoral] Em uma missão de campo em comunidade ribeirinha de Porto Velho, um ACE registrou no boletim que a viagem fluvial de ida e volta durou exatas $3,4\\text{ horas}$. Ao converter esse tempo decimal para horas e minutos do sistema sexagesimal, obtém-se:',
         options: [
-          '3 horas e 24 minutos.',
           '3 horas e 40 minutos.',
+          '3 horas e 24 minutos.',
           '3 horas e 4 minutos.',
           '204 minutos ou 3 horas e 44 minutos.'
         ],
-        ans: 0,
+        ans: 1,
+        revision: '20261211-rlm',
         difficulty: 'Fácil',
         questionType: 'Caso Prático ACE',
-        comment: 'Gabarito: A. No sistema sexagesimal, a hora possui 60 minutos. A parte inteira é de 3 horas. A fração decimal de 0,4 hora deve ser multiplicada por 60 para obter os minutos correspondentes: 0,4 × 60 = 24 minutos. Portanto, 3,4 horas = 3 horas e 24 minutos. Erro da B: erro comum de interpretar a casa decimal 0,4 como 40 minutos (confundindo base 10 com base 60); erro da C: lê diretamente o algarismo 4 como 4 minutos; erro da D: 3,4 h equivale a 204 minutos, mas 204 min são 3 h e 24 min, e não 3 h e 44 min.'
+        comment: 'Gabarito: B. No sistema sexagesimal, a hora possui 60 minutos. A parte inteira é de 3 horas. A fração decimal de 0,4 hora deve ser multiplicada por 60 para obter os minutos correspondentes: 0,4 × 60 = 24 minutos. Portanto, 3,4 horas = 3 horas e 24 minutos. Erro da A: erro comum de interpretar a casa decimal 0,4 como 40 minutos (confundindo base 10 com base 60); erro da C: lê diretamente o algarismo 4 como 4 minutos; erro da D: 3,4 h equivale a 204 minutos, mas 204 min são 3 h e 24 min, e não 3 h e 44 min.'
       },
       {
         q: '[Autoral] Em uma planta cartográfica de reconhecimento geográfico do município desenhada na escala $1:2.000$, a distância linear medida entre duas residências é de $3\\text{ cm}$. A distância real correspondente no terreno é de:',
         options: [
-          '60 metros.',
           '6 metros.',
           '600 metros.',
+          '60 metros.',
           '6.000 metros.'
         ],
-        ans: 0,
+        ans: 2,
+        revision: '20261211-rlm',
         difficulty: 'Fácil',
         questionType: 'Cálculo',
-        comment: 'Gabarito: A. Pela definição de escala linear E = d / D, onde 1 : 2.000 significa que cada 1 cm no mapa representa 2.000 cm no terreno. Para 3 cm: D = 3 × 2.000 = 6.000 cm. Como 1 metro tem 100 cm, divide-se por 100: 6.000 ÷ 100 = 60 metros. Erro da B: divide por 1.000 por engano; erro da C: divide por 10; erro da D: esquece de converter centímetros em metros, mantendo o valor numérico em centímetros.'
+        comment: 'Gabarito: C. Pela definição de escala linear E = d / D, onde 1 : 2.000 significa que cada 1 cm no mapa representa 2.000 cm no terreno. Para 3 cm: D = 3 × 2.000 = 6.000 cm. Como 1 metro tem 100 cm, divide-se por 100: 6.000 ÷ 100 = 60 metros. Erro da A: divide por 1.000 por engano; erro da B: divide por 10; erro da D: esquece de converter centímetros em metros, mantendo o valor numérico em centímetros.'
       }
     ],
     flashcards: [
@@ -420,8 +428,8 @@ A concentração de larvicidas e produtos saneantes é expressa em partes por mi
         'Calcula-se o raio r = D / 2 e aplica-se a fórmula do volume: V = π · r² · h = π · (D/2)² · h. Multiplica-se o resultado em m³ por 1.000 para obter litros.'
       ],
       [
-        'Quanto vale a concentração de 1 ppm de larvicida em gramas por metro cúbico?',
-        '1 ppm (uma parte por milhão) equivale a 1 mg por litro, o que corresponde exatamente a 1 g por metro cúbico (1 g/m³).'
+        'Quanto vale 1 mg/L em gramas por metro cúbico?',
+        '1 mg/L equivale a 1.000 mg/m³, ou 1 g/m³.'
       ]
     ],
     references: [
@@ -499,41 +507,44 @@ A função afim é definida por $f(x) = ax + b$, com $a, b \in \mathbb{R}$ e $a 
       {
         q: '[Autoral] Em um mutirão de combate à dengue, foram vistoriados 50 imóveis entre residências térreas (cada uma possuindo 2 caixas-d\'água) e pequenos comércios (cada um possuindo 5 caixas-d\'água), totalizando 136 caixas-d\'água inspecionadas. Quantas residências térreas foram vistoriadas?',
         options: [
-          '38 residências térreas.',
           '12 residências térreas.',
           '25 residências térreas.',
+          '38 residências térreas.',
           '40 residências térreas.'
         ],
-        ans: 0,
+        ans: 2,
+        revision: '20261211-rlm',
         difficulty: 'Intermediário',
         questionType: 'Caso Prático ACE',
-        comment: 'Gabarito: A. Seja R o número de residências e C o de comércios. Monta-se o sistema: 1) R + C = 50 => C = 50 - R; 2) 2R + 5C = 136. Substituindo C: 2R + 5(50 - R) = 136 => 2R + 250 - 5R = 136 => 250 - 136 = 3R => 3R = 114 => R = 38 residências. Erro da B: 12 é o número de comércios (50 - 38); erro da C: 25 divide 50 por 2 sem considerar o número de caixas; erro da D: 40 residências daria 2(40) + 5(10) = 130 caixas, divergindo de 136.'
+        comment: 'Gabarito: C. Seja R o número de residências e C o de comércios. Monta-se o sistema: 1) R + C = 50 => C = 50 - R; 2) 2R + 5C = 136. Substituindo C: 2R + 5(50 - R) = 136 => 2R + 250 - 5R = 136 => 250 - 136 = 3R => 3R = 114 => R = 38 residências. Erro da A: 12 é o número de comércios (50 - 38); erro da B: 25 divide 50 por 2 sem considerar o número de caixas; erro da D: 40 residências daria 2(40) + 5(10) = 130 caixas, divergindo de 136.'
       },
       {
         q: '[Autoral] Um candidato ao concurso de ACE obteve nota 8,0 na prova de Conhecimentos Específicos (peso 3), nota 7,0 em Língua Portuguesa (peso 2) e nota 9,0 em Noções de RLM (peso 5). Qual foi a média aritmética ponderada obtida pelo candidato nessas três disciplinas?',
         options: [
-          '8,3.',
           '8,0.',
+          '8,3.',
           '7,8.',
           '8,8.'
         ],
-        ans: 0,
+        ans: 1,
+        revision: '20261211-rlm',
         difficulty: 'Fácil',
         questionType: 'Cálculo',
-        comment: 'Gabarito: A. A média ponderada é calculada dividindo a soma dos produtos nota × peso pela soma dos pesos: [(8,0 × 3) + (7,0 × 2) + (9,0 × 5)] ÷ (3 + 2 + 5) = (24 + 14 + 45) ÷ 10 = 83 ÷ 10 = 8,3. Erro da B: 8,0 é a média aritmética simples (8 + 7 + 9) ÷ 3 = 8,0, que desconsidera os diferentes pesos das provas; erro da C: calcula a média com pesos invertidos; erro da D: atribui peso maior apenas à maior nota.'
+        comment: 'Gabarito: B. A média ponderada é calculada dividindo a soma dos produtos nota × peso pela soma dos pesos: [(8,0 × 3) + (7,0 × 2) + (9,0 × 5)] ÷ (3 + 2 + 5) = (24 + 14 + 45) ÷ 10 = 83 ÷ 10 = 8,3. Erro da A: 8,0 é a média aritmética simples (8 + 7 + 9) ÷ 3 = 8,0, que desconsidera os diferentes pesos das provas; erro da C: calcula a média com pesos invertidos; erro da D: atribui peso maior apenas à maior nota.'
       },
       {
         q: '[Autoral] O custo total de manutenção mensal de uma frota de motocicletas da vigilância ambiental é modelado por uma função afim $C(x) = 1500 + 40x$, onde $x$ representa o número de vistorias rurais realizadas no mês e $C(x)$ é o custo em reais. A respeito dessa função, assinale a afirmativa CORRETA:',
         options: [
-          'A função é afim, possui valor fixo inicial de R$ 1.500,00 e taxa de variação de R$ 40,00 por vistoria, não sendo estritamente proporcional porque C(0) ≠ 0.',
           'A função é diretamente proporcional porque o custo aumenta quando x aumenta.',
           'Para realizar 50 vistorias rurais, o custo total será de exatamente R$ 2.000,00.',
-          'A raiz ou zero dessa função é x = 40 vistorias.'
+          'A raiz ou zero dessa função é x = 40 vistorias.',
+          'A função é afim, possui valor fixo inicial de R$ 1.500,00 e taxa de variação de R$ 40,00 por vistoria, não sendo estritamente proporcional porque C(0) ≠ 0.'
         ],
-        ans: 0,
+        ans: 3,
+        revision: '20261211-rlm',
         difficulty: 'Intermediário',
         questionType: 'Conceitual',
-        comment: 'Gabarito: A. Toda função da forma f(x) = ax + b com b ≠ 0 é dita afim, possuindo uma parcela constante (b = 1.500) e uma taxa linear (a = 40). Ela NÃO é diretamente proporcional, pois na proporcionalidade direta a reta deve passar pela origem (b = 0, C(0) = 0). Erro da B: o simples fato de crescer não garante proporcionalidade direta (duplicar x não duplica C(x)); erro da C: para x = 50, C(50) = 1500 + 40(50) = 1500 + 2000 = R$ 3.500,00 (e não R$ 2.000,00); erro da D: a raiz seria 1500 + 40x = 0 => x = -1500/40 = -37,5.'
+        comment: 'Gabarito: D. A expressão C(x) = 40x + 1500 tem a forma f(x) = ax + b, com a ≠ 0, possuindo uma parcela constante (b = 1.500) e uma taxa linear (a = 40). Ela NÃO é diretamente proporcional, pois na proporcionalidade direta a reta deve passar pela origem (b = 0, C(0) = 0). Erro da A: o simples fato de crescer não garante proporcionalidade direta (duplicar x não duplica C(x)); erro da B: para x = 50, C(50) = 1500 + 40(50) = 1500 + 2000 = R$ 3.500,00 (e não R$ 2.000,00); erro da C: a extensão da expressão aos reais tem raiz −37,5, fora do domínio das quantidades de vistorias.'
       },
       {
         q: '[Autoral] Duas equipes de campo realizaram vistorias em áreas distintas: a Equipe Alfa (com 10 agentes) apresentou uma média de 6 focos identificados por agente, enquanto a Equipe Bravo (com 20 agentes) apresentou uma média de 9 focos identificados por agente. A média conjunta de focos por agente considerando todos os 30 agentes das duas equipes é igual a:',
@@ -634,28 +645,30 @@ A proposição condicional $p \to q$ admite duas equivalências universais funda
       {
         q: '[Autoral] Qual é a negação lógica da proposição condicional: “Se o imóvel está fechado, então o agente não realiza a inspeção”?',
         options: [
-          'O imóvel está fechado e o agente realiza a inspeção.',
           'Se o imóvel não está fechado, então o agente realiza a inspeção.',
           'O imóvel não está fechado ou o agente não realiza a inspeção.',
-          'Se o agente realiza a inspeção, então o imóvel não está fechado.'
+          'Se o agente realiza a inspeção, então o imóvel não está fechado.',
+          'O imóvel está fechado e o agente realiza a inspeção.'
         ],
-        ans: 0,
+        ans: 3,
+        revision: '20261211-rlm',
         difficulty: 'Fácil',
         questionType: 'Lógica Proposicional',
-        comment: 'Gabarito: A. Pela regra lógica de negação da condicional (regra do MANÉ): ~(p -> q) ≡ p ∧ ~q (Mantém a primeira proposição E Nega a segunda). Sendo p = "o imóvel está fechado" e q = "o agente não realiza a inspeção", sua negação lógica é: "O imóvel está fechado E o agente realiza a inspeção" (p ∧ ~q). Erro da B: nega o antecedente e o consequente mantendo a condicional (~p -> ~q, que é a inversa); erro da C: disjunção que não corresponde à negação; erro da D: contrapositiva ou recíproca na forma condicional.'
+        comment: 'Gabarito: D. Pela regra lógica de negação da condicional (regra do MANÉ): ~(p -> q) ≡ p ∧ ~q (Mantém a primeira proposição E Nega a segunda). Sendo p = "o imóvel está fechado" e q = "o agente não realiza a inspeção", sua negação lógica é: "O imóvel está fechado E o agente realiza a inspeção" (p ∧ ~q). Erro da A: nega o antecedente e o consequente mantendo a condicional (~p -> ~q, que é a inversa); erro da B: disjunção que não corresponde à negação; erro da C: contrapositiva ou recíproca na forma condicional.'
       },
       {
         q: '[Autoral] Uma proposição logicamente equivalente à condicional “Se o reservatório foi tratado com larvicida, então não há proliferação de mosquitos” é:',
         options: [
-          'Se há proliferação de mosquitos, então o reservatório não foi tratado com larvicida.',
           'Se o reservatório não foi tratado com larvicida, então há proliferação de mosquitos.',
           'O reservatório foi tratado com larvicida e há proliferação de mosquitos.',
+          'Se há proliferação de mosquitos, então o reservatório não foi tratado com larvicida.',
           'Se não há proliferação de mosquitos, então o reservatório foi tratado com larvicida.'
         ],
-        ans: 0,
+        ans: 2,
+        revision: '20261211-rlm',
         difficulty: 'Intermediário',
         questionType: 'Lógica Proposicional',
-        comment: 'Gabarito: A. Pela regra da contrapositiva, a condicional p -> q é logicamente equivalente a ~q -> ~p (inverte-se a ordem das proposições e negam-se ambas). Negando o consequente ("há proliferação de mosquitos") e o antecedente ("o reservatório não foi tratado"), obtemos: "Se há proliferação de mosquitos, então o reservatório não foi tratado com larvicida". Erro da B: nega as proposições sem inverter a ordem (inversa); erro da C: conjunção correspondente à negação (p ∧ ~q); erro da D: inverte a ordem sem negar (recíproca).'
+        comment: 'Gabarito: C. Pela regra da contrapositiva, a condicional p -> q é logicamente equivalente a ~q -> ~p (inverte-se a ordem das proposições e negam-se ambas). Negando o consequente ("há proliferação de mosquitos") e o antecedente ("o reservatório não foi tratado"), obtemos: "Se há proliferação de mosquitos, então o reservatório não foi tratado com larvicida". Erro da A: nega as proposições sem inverter a ordem (inversa); erro da B: conjunção correspondente à negação (p ∧ ~q); erro da D: inverte a ordem sem negar (recíproca).'
       },
       {
         q: '[Autoral] A negação lógica da proposição categórica “Todos os agentes de combate às endemias foram vacinados contra a febre amarela” é:',
@@ -673,28 +686,30 @@ A proposição condicional $p \to q$ admite duas equivalências universais funda
       {
         q: '[Autoral] Pelas Leis de De Morgan, a negação lógica da proposição composta “O agente realizou a coleta de larvas OU o supervisor lavrou a notificação” é:',
         options: [
-          'O agente não realizou a coleta de larvas E o supervisor não lavrou a notificação.',
           'O agente não realizou a coleta de larvas OU o supervisor não lavrou a notificação.',
+          'O agente não realizou a coleta de larvas E o supervisor não lavrou a notificação.',
           'Se o agente realizou a coleta de larvas, então o supervisor lavrou a notificação.',
           'O agente realizou a coleta de larvas E o supervisor lavrou a notificação.'
         ],
-        ans: 0,
+        ans: 1,
+        revision: '20261211-rlm',
         difficulty: 'Fácil',
         questionType: 'Lógica Proposicional',
-        comment: 'Gabarito: A. Pela 2ª Lei de De Morgan: ~(p ∨ q) ≡ ~p ∧ ~q. Para negar uma disjunção ("ou"), negam-se ambas as proposições simples componentes e troca-se o conectivo "ou" pelo conectivo "e". Erro da B: nega as proposições simples mas mantém incorretamente o conectivo "ou"; erro da C: converte em condicional; erro da D: troca o conectivo sem negar os termos.'
+        comment: 'Gabarito: B. Pela 2ª Lei de De Morgan: ~(p ∨ q) ≡ ~p ∧ ~q. Para negar uma disjunção ("ou"), negam-se ambas as proposições simples componentes e troca-se o conectivo "ou" pelo conectivo "e". Erro da A: nega as proposições simples mas mantém incorretamente o conectivo "ou"; erro da C: converte em condicional; erro da D: troca o conectivo sem negar os termos.'
       },
       {
         q: '[Autoral] Uma proposição composta é classificada como TAUTOLOGIA quando seu valor lógico for:',
         options: [
-          'Verdadeiro em todas as linhas possíveis de sua tabela-verdade, independentemente dos valores lógicos das proposições simples que a compõem.',
           'Falso em todas as linhas possíveis de sua tabela-verdade.',
           'Verdadeiro em pelo menos uma linha e falso em pelo menos outra linha de sua tabela-verdade.',
-          'Dependente exclusivamente de confirmação pericial empírica em laboratório.'
+          'Dependente exclusivamente de confirmação pericial empírica em laboratório.',
+          'Verdadeiro em todas as linhas possíveis de sua tabela-verdade, independentemente dos valores lógicos das proposições simples que a compõem.'
         ],
-        ans: 0,
+        ans: 3,
+        revision: '20261211-rlm',
         difficulty: 'Fácil',
         questionType: 'Conceitual',
-        comment: 'Gabarito: A. Tautologia é uma proposição logicamente necessária, cuja coluna final da tabela-verdade contém exclusivamente valores Verdadeiro (V). Se todas as linhas forem Falsas (F), temos uma Contradição. Se houver mistura de V e F, temos uma Contingência. Erro da B: define Contradição; erro da C: define Contingência; erro da D: a lógica proposicional formal independe de validação empírica.'
+        comment: 'Gabarito: D. Tautologia é uma proposição logicamente necessária, cuja coluna final da tabela-verdade contém exclusivamente valores Verdadeiro (V). Se todas as linhas forem Falsas (F), temos uma Contradição. Se houver mistura de V e F, temos uma Contingência. Erro da A: define Contradição; erro da B: define Contingência; erro da C: a lógica proposicional formal independe de validação empírica.'
       }
     ],
     flashcards: [
@@ -768,28 +783,30 @@ Problemas em que personagens fazem declarações e apenas um fala a verdade (ou 
       {
         q: '[Autoral] Em um grupo de 50 servidores da saúde, 28 realizaram o curso de vigilância de arboviroses, 25 realizaram o curso de controle de roedores e 10 realizaram ambos os cursos. Quantos desses servidores NÃO realizaram nenhum dos dois cursos?',
         options: [
-          '7 servidores.',
           '0 servidores.',
+          '7 servidores.',
           '10 servidores.',
           '17 servidores.'
         ],
-        ans: 0,
+        ans: 1,
+        revision: '20261211-rlm',
         difficulty: 'Fácil',
         questionType: 'Cálculo',
-        comment: 'Gabarito: A. Pelo Princípio da Inclusão-Exclusão para dois conjuntos: n(A ∪ B) = n(A) + n(B) - n(A ∩ B) = 28 + 25 - 10 = 43 servidores que fizeram pelo menos um dos cursos. O número de servidores que não fizeram nenhum dos dois cursos é o complementar em relação ao total: 50 - 43 = 7 servidores. Erro da B: soma 28 + 25 = 53 e supõe que todos fizeram; erro da C: 10 é o número de servidores que fizeram ambos os cursos; erro da D: calcula 28 - 10 = 18 ou 25 - 10 = 15 sem relacionar com o universo.'
+        comment: 'Gabarito: B. Pelo Princípio da Inclusão-Exclusão para dois conjuntos: n(A ∪ B) = n(A) + n(B) - n(A ∩ B) = 28 + 25 - 10 = 43 servidores que fizeram pelo menos um dos cursos. O número de servidores que não fizeram nenhum dos dois cursos é o complementar em relação ao total: 50 - 43 = 7 servidores. Erro da A: soma 28 + 25 = 53 e supõe que todos fizeram; erro da C: 10 é o número de servidores que fizeram ambos os cursos; erro da D: calcula 28 - 10 = 18 ou 25 - 10 = 15 sem relacionar com o universo.'
       },
       {
         q: '[Autoral] Considere verdadeiras as premissas: P1: “Se chover forte durante a tarde, então o mutirão de borrifação será adiado”; P2: “O mutirão de borrifação NÃO foi adiado”. Aplicando a regra de inferência válida (Modus Tollens), conclui-se necessariamente que:',
         options: [
-          'Não choveu forte durante a tarde.',
           'Choveu forte durante a tarde.',
           'A equipe de borrifação não compareceu ao trabalho.',
+          'Não choveu forte durante a tarde.',
           'O mutirão foi transferido para o período noturno.'
         ],
-        ans: 0,
+        ans: 2,
+        revision: '20261211-rlm',
         difficulty: 'Intermediário',
         questionType: 'Lógica Proposicional',
-        comment: 'Gabarito: A. Pelo Modus Tollens: dadas as premissas p -> q e ~q, conclui-se necessariamente ~p. Como a consequência ("o mutirão foi adiado") não ocorreu (~q), a condição suficiente ("choveu forte") obrigatoriamente não ocorreu (~p). Erro da B: contradiz a validade lógica (se tivesse chovido forte, o mutirão teria sido adiado); erro da C e D: conclusões sem respaldo nas premissas fornecidas.'
+        comment: 'Gabarito: C. Pelo Modus Tollens: dadas as premissas p -> q e ~q, conclui-se necessariamente ~p. Como a consequência ("o mutirão foi adiado") não ocorreu (~q), a condição suficiente ("choveu forte") obrigatoriamente não ocorreu (~p). Erro da A: contradiz a validade lógica (se tivesse chovido forte, o mutirão teria sido adiado); erro da B e D: conclusões sem respaldo nas premissas fornecidas.'
       },
       {
         q: '[Autoral] Um kit padrão de inspeção de campo do ACE é composto por um conjunto $A$ com exatamente 6 instrumentos distintos. O número total de subconjuntos possíveis que podem ser formados com esses instrumentos (isto é, o número de elementos do Conjunto das Partes $\\mathcal{P}(A)$) é:',
@@ -807,28 +824,30 @@ Problemas em que personagens fazem declarações e apenas um fala a verdade (ou 
       {
         q: '[Autoral] O argumento lógico “Todo agente que atua no Baixo Madeira utiliza transporte fluvial; Marcos utiliza transporte fluvial; portanto, Marcos atua no Baixo Madeira” é classificado como:',
         options: [
-          'Inválido, pois comete a falácia da afirmação do consequente (o conjunto dos que usam transporte fluvial pode conter outras pessoas além dos agentes do Baixo Madeira).',
           'Válido, pois a premissa universal garante a igualdade de todos os elementos.',
           'Uma tautologia clássica de Modus Ponens.',
+          'Inválido, pois comete a falácia da afirmação do consequente (o conjunto dos que usam transporte fluvial pode conter outras pessoas além dos agentes do Baixo Madeira).',
           'Verdadeiro exclusivamente no caso em que Marcos é o supervisor da equipe.'
         ],
-        ans: 0,
+        ans: 2,
+        revision: '20261211-rlm',
         difficulty: 'Intermediário',
         questionType: 'Diagramas Lógicos',
-        comment: 'Gabarito: A. Se o conjunto A (agentes do Baixo Madeira) está contido no conjunto B (usuários de transporte fluvial), pertencer a B não garante pertencer a A (Marcos pode ser um ribeirinho, turista ou comerciante). Trata-se da clássica falácia da afirmação do consequente (p -> q e q não autorizam concluir p). Erro da B: confunde inclusão de conjuntos com identidade; erro da C: Modus Ponens exige afirmar o antecedente (p), e não o consequente (q); erro da D: validade é propriedade formal e independe de fatos empíricos não premissados.'
+        comment: 'Gabarito: C. Se o conjunto A (agentes do Baixo Madeira) está contido no conjunto B (usuários de transporte fluvial), pertencer a B não garante pertencer a A (Marcos pode ser um ribeirinho, turista ou comerciante). Trata-se da clássica falácia da afirmação do consequente (p -> q e q não autorizam concluir p). Erro da A: confunde inclusão de conjuntos com identidade; erro da B: Modus Ponens exige afirmar o antecedente (p), e não o consequente (q); erro da D: validade é propriedade formal e independe de fatos empíricos não premissados.'
       },
       {
         q: '[Autoral] Em uma investigação sanitária sobre 3 arboviroses (Dengue, Zika e Chikungunya) em 100 pacientes febris, constatou-se que: 50 tiveram Dengue, 40 tiveram Zika, 30 tiveram Chikungunya; 20 tiveram Dengue e Zika; 15 tiveram Dengue e Chikungunya; 10 tiveram Zika e Chikungunya; e 5 pacientes apresentaram coinfecção simultânea pelas três arboviroses. Quantos desses 100 pacientes NÃO tiveram nenhuma das três doenças?',
         options: [
-          '20 pacientes.',
           '15 pacientes.',
           '10 pacientes.',
-          '25 pacientes.'
+          '25 pacientes.',
+          '20 pacientes.'
         ],
-        ans: 0,
+        ans: 3,
+        revision: '20261211-rlm',
         difficulty: 'Intermediário',
         questionType: 'Caso Prático ACE',
-        comment: 'Gabarito: A. Pelo Princípio da Inclusão-Exclusão para 3 conjuntos: n(D ∪ Z ∪ C) = n(D) + n(Z) + n(C) - [n(D ∩ Z) + n(D ∩ C) + n(Z ∩ C)] + n(D ∩ Z ∩ C). Substituindo: n(D ∪ Z ∪ C) = 50 + 40 + 30 - [20 + 15 + 10] + 5 = 120 - 45 + 5 = 80 pacientes com pelo menos uma arbovirose. Portanto, o número de pacientes que não tiveram nenhuma das três é: 100 - 80 = 20 pacientes. Erro da B: esquece de somar a interseção tríplice (+5); erro da C: calcula 100 - 90; erro da D: soma e subtrai as interseções com erros de sinal.'
+        comment: 'Gabarito: D. Pelo Princípio da Inclusão-Exclusão para 3 conjuntos: n(D ∪ Z ∪ C) = n(D) + n(Z) + n(C) - [n(D ∩ Z) + n(D ∩ C) + n(Z ∩ C)] + n(D ∩ Z ∩ C). Substituindo: n(D ∪ Z ∪ C) = 50 + 40 + 30 - [20 + 15 + 10] + 5 = 120 - 45 + 5 = 80 pacientes com pelo menos uma arbovirose. Portanto, o número de pacientes que não tiveram nenhuma das três é: 100 - 80 = 20 pacientes. Erro da A: esquece de somar a interseção tríplice (+5); erro da B: calcula 100 - 90; erro da C: soma e subtrai as interseções com erros de sinal.'
       }
     ],
     flashcards: [
@@ -912,43 +931,46 @@ Para saber exatamente qual fórmula combinatória aplicar na prova da banca IBGP
         comment: 'Gabarito: A. Como a ordem de escolha dos integrantes não altera a dupla de campo (a dupla formada por Ana e Bruno é rigorosamente a mesma dupla formada por Bruno e Ana), trata-se de uma Combinação Simples de 5 elementos tomados 2 a 2: C(5, 2) = (5 × 4) ÷ (2 × 1) = 20 ÷ 2 = 10 duplas. Erro da B: calcula o Arranjo A(5, 2) = 5 × 4 = 20, que consideraria as duplas (Ana, Bruno) e (Bruno, Ana) como duas duplas distintas; erro da C: número de agentes isolados; erro da D: admite repetição do mesmo agente na dupla (5 × 5).'
       },
       {
-        q: '[Autoral] Em uma unidade de vigilância, 6 agentes precisam ser distribuídos para ocupar duas funções específicas e distintas: 1 Coordenador de Campo e 1 Operador de Termonebulizador (fumacê). De quantas maneiras diferentes essas duas funções podem ser preenchidas?',
+        q: '[Autoral] Em uma unidade de vigilância, 6 agentes precisam ser distribuídos para ocupar duas funções específicas e distintas: 1 Coordenador de Campo e 1 Operador de Termonebulizador (fumacê). Cada função deve ser ocupada por um agente diferente. De quantas maneiras essas duas funções podem ser preenchidas?',
         options: [
-          '30 maneiras distintas.',
           '15 maneiras distintas.',
           '36 maneiras distintas.',
-          '12 maneiras distintas.'
+          '12 maneiras distintas.',
+          '30 maneiras distintas.'
         ],
-        ans: 0,
+        ans: 3,
+        revision: '20261211-rlm',
         difficulty: 'Intermediário',
         questionType: 'Cálculo',
-        comment: 'Gabarito: A. Como as duas funções são distintas e hierarquizadas (Coordenador ≠ Operador), a ordem de escolha altera o resultado. Trata-se de um Arranjo Simples de 6 elementos tomados 2 a 2: A(6, 2) = 6 × 5 = 30 maneiras (pelo PFC: 6 opções para o 1º cargo × 5 para o 2º cargo). Erro da B: 15 resulta de dividir por 2! (Combinação Simples), que só seria aplicável se as funções fossem idênticas; erro da C: admite a mesma pessoa ocupando os dois cargos (6 × 6); erro da D: soma 6 + 6.'
+        comment: 'Gabarito: D. Como as duas funções são distintas (Coordenador ≠ Operador), a ordem de escolha altera o resultado. Trata-se de um Arranjo Simples de 6 elementos tomados 2 a 2: A(6, 2) = 6 × 5 = 30 maneiras (pelo PFC: 6 opções para o 1º cargo × 5 para o 2º cargo). Erro da A: 15 resulta de dividir por 2! (Combinação Simples), que só seria aplicável se as funções fossem idênticas; erro da B: admite a mesma pessoa ocupando os dois cargos (6 × 6); erro da C: soma 6 + 6.'
       },
       {
         q: '[Autoral] Quantos anagramas distintos podem ser formados com todas as letras da palavra DENGUE (que possui 6 letras com a repetição da letra E)?',
         options: [
-          '360 anagramas.',
           '720 anagramas.',
+          '360 anagramas.',
           '120 anagramas.',
           '36 anagramas.'
         ],
-        ans: 0,
+        ans: 1,
+        revision: '20261211-rlm',
         difficulty: 'Intermediário',
         questionType: 'Cálculo',
-        comment: 'Gabarito: A. A palavra DENGUE possui 6 letras no total (D, E, N, G, U, E), com a letra E repetida 2 vezes. Aplica-se a fórmula da Permutação com Repetição: P₆^(2) = 6! ÷ 2! = (6 × 5 × 4 × 3 × 2 × 1) ÷ 2 = 720 ÷ 2 = 360 anagramas distintos. Erro da B: calcula 6! = 720 (Permutação Simples), sem descontar a repetição da letra E; erro da C: 120 é 5!; erro da D: calcula 6² = 36.'
+        comment: 'Gabarito: B. A palavra DENGUE possui 6 letras no total (D, E, N, G, U, E), com a letra E repetida 2 vezes. Aplica-se a fórmula da Permutação com Repetição: P₆^(2) = 6! ÷ 2! = (6 × 5 × 4 × 3 × 2 × 1) ÷ 2 = 720 ÷ 2 = 360 anagramas distintos. Erro da A: calcula 6! = 720 (Permutação Simples), sem descontar a repetição da letra E; erro da C: 120 é 5!; erro da D: calcula 6² = 36.'
       },
       {
         q: '[Autoral] Uma equipe sanitária é composta por 4 agentes veteranos e 3 agentes novatos. Deseja-se formar uma comissão de 3 agentes para vistoriar um ponto estratégico, exigindo-se que haja PELO MENOS 1 agente veterano na comissão. Quantas comissões distintas podem ser formadas?',
         options: [
-          '34 comissões distintas.',
           '35 comissões distintas.',
           '12 comissões distintas.',
+          '34 comissões distintas.',
           '30 comissões distintas.'
         ],
-        ans: 0,
+        ans: 2,
+        revision: '20261211-rlm',
         difficulty: 'Difícil',
         questionType: 'Caso Prático ACE',
-        comment: 'Gabarito: A. Pelo método do complementar: Total geral de comissões possíveis com 3 agentes escolhidos entre os 7 (4 veteranos + 3 novatos): C(7, 3) = (7 × 6 × 5) ÷ (3 × 2 × 1) = 35 comissões. O único caso proibido pela restrição ("ao menos 1 veterano") é a comissão formada exclusivamente por novatos (0 veteranos), ou seja, escolher os 3 novatos entre os 3 existentes: C(3, 3) = 1 comissão. Subtraindo o caso proibido do total: 35 - 1 = 34 comissões válidas. Erro da B: 35 inclui a comissão formada apenas por novatos; erro da C: multiplica 4 × 3; erro da D: contagem parcial incompleta.'
+        comment: 'Gabarito: C. Pelo método do complementar: Total geral de comissões possíveis com 3 agentes escolhidos entre os 7 (4 veteranos + 3 novatos): C(7, 3) = (7 × 6 × 5) ÷ (3 × 2 × 1) = 35 comissões. O único caso proibido pela restrição ("ao menos 1 veterano") é a comissão formada exclusivamente por novatos (0 veteranos), ou seja, escolher os 3 novatos entre os 3 existentes: C(3, 3) = 1 comissão. Subtraindo o caso proibido do total: 35 - 1 = 34 comissões válidas. Erro da A: 35 inclui a comissão formada apenas por novatos; erro da B: multiplica 4 × 3; erro da D: contagem parcial incompleta.'
       },
       {
         q: '[Autoral] Quantos códigos de 3 dígitos numéricos distintos (sem repetição de algarismos) podem ser formados utilizando-se exclusivamente os algarismos de 1 a 9?',
@@ -1042,44 +1064,47 @@ Questões da banca IBGP que exigem o número **mínimo** de retiradas às cegas 
       {
         q: '[Autoral] Em uma caixa de transporte térmico do laboratório de entomologia há 3 frascos com amostras de Aedes aegypti e 2 frascos com amostras de Culex quinquefasciatus. Se o agente retirar sucessivamente dois frascos ao acaso e SEM REPOSIÇÃO, qual é a probabilidade de ambos os frascos retirados serem de Aedes aegypti?',
         options: [
-          '3/10 (ou 30%).',
           '9/25 (ou 36%).',
           '2/5 (ou 40%).',
+          '3/10 (ou 30%).',
           '1/2 (ou 50%).'
         ],
-        ans: 0,
+        ans: 2,
+        revision: '20261211-rlm',
         difficulty: 'Intermediário',
         questionType: 'Cálculo',
-        comment: 'Gabarito: A. Na primeira retirada, há 3 frascos favoráveis entre 5 no total: P(1ª ser Aedes) = 3/5. Como não há reposição, restam 4 frascos na caixa, sendo 2 de Aedes: P(2ª ser Aedes | 1ª foi Aedes) = 2/4 = 1/2. Pela regra da multiplicação: P(ambas Aedes) = (3/5) × (2/4) = 6/20 = 3/10 = 30%. Erro da B: 9/25 = (3/5) × (3/5) é a probabilidade caso houvesse reposição do frasco; erro da C: 2/5 considera apenas o evento simples de Culex; erro da D: 1/2 é a probabilidade isolada da segunda retirada.'
+        comment: 'Gabarito: C. Na primeira retirada, há 3 frascos favoráveis entre 5 no total: P(1ª ser Aedes) = 3/5. Como não há reposição, restam 4 frascos na caixa, sendo 2 de Aedes: P(2ª ser Aedes | 1ª foi Aedes) = 2/4 = 1/2. Pela regra da multiplicação: P(ambas Aedes) = (3/5) × (2/4) = 6/20 = 3/10 = 30%. Erro da A: 9/25 = (3/5) × (3/5) é a probabilidade caso houvesse reposição do frasco; erro da B: 2/5 considera apenas o evento simples de Culex; erro da D: 1/2 é a probabilidade isolada da segunda retirada.'
       },
       {
         q: '[Autoral] No calendário de plantões da SEMUSA, sabe-se que o dia 1º de março de determinado ano não bissexto caiu em uma segunda-feira. Em qual dia da semana cairá o dia 31 de março desse mesmo mês?',
         options: [
-          'Quarta-feira.',
           'Segunda-feira.',
+          'Quarta-feira.',
           'Terça-feira.',
           'Quinta-feira.'
         ],
-        ans: 0,
+        ans: 1,
+        revision: '20261211-rlm',
         difficulty: 'Fácil',
         questionType: 'Raciocínio Sequencial',
-        comment: 'Gabarito: A. Entre o dia 1º e o dia 31 transcorrem exatamente 31 - 1 = 30 dias. Como os dias da semana possuem periodicidade cíclica de 7 dias, divide-se o deslocamento por 7: 30 = 7 × 4 + 2 (isto é, 4 semanas completas e resto de 2 dias). Avançando 2 dias a partir de segunda-feira: 1 dia = terça-feira; 2 dias = quarta-feira. Erro da B: seria segunda-feira se o resto fosse zero (ex.: após 28 dias); erro da C: terça-feira seria resto 1 (29 dias de transcurso); erro da D: quinta-feira seria resto 3 (31 dias de transcurso).'
+        comment: 'Gabarito: B. Entre o dia 1º e o dia 31 transcorrem exatamente 31 - 1 = 30 dias. Como os dias da semana possuem periodicidade cíclica de 7 dias, divide-se o deslocamento por 7: 30 = 7 × 4 + 2 (isto é, 4 semanas completas e resto de 2 dias). Avançando 2 dias a partir de segunda-feira: 1 dia = terça-feira; 2 dias = quarta-feira. Erro da A: seria segunda-feira se o resto fosse zero (ex.: após 28 dias); erro da C: terça-feira seria resto 1 (29 dias de transcurso); erro da D: quinta-feira seria resto 3 (31 dias de transcurso).'
       },
       {
         q: '[Autoral] Em um lote de 20 lâminas analisadas pela equipe de malária da SEMUSA em Porto Velho, 12 vieram do distrito de Calama (das quais 4 foram positivas) e 8 vieram do distrito de Nazaré (das quais 2 foram positivas). Selecionando-se aleatoriamente uma lâmina desse lote e sabendo-se que ela é oriunda de Calama, qual é a probabilidade condicional de ela ser positiva?',
         options: [
-          '1/3 (ou 4/12).',
           '3/10 (ou 6/20).',
           '1/4 (ou 2/8).',
-          '3/5 (ou 12/20).'
+          '3/5 (ou 12/20).',
+          '1/3 (ou 4/12).'
         ],
-        ans: 0,
+        ans: 3,
+        revision: '20261211-rlm',
         difficulty: 'Intermediário',
         questionType: 'Caso Prático ACE',
-        comment: 'Gabarito: A. A informação condicional ("sabendo-se que veio de Calama") reduz o espaço amostral relevante exclusivamente às 12 lâminas provenientes de Calama (denominador = 12). Dentre essas 12 lâminas, exatamente 4 são positivas (numerador = 4). Portanto, P(Positiva | Calama) = 4/12 = 1/3. Erro da B: 6/20 = 3/10 é a probabilidade incondicional de encontrar uma lâmina positiva no lote todo; erro da C: 2/8 = 1/4 refere-se à taxa de Nazaré; erro da D: 12/20 = 3/5 é a proporção de lâminas de Calama no lote.'
+        comment: 'Gabarito: D. A informação condicional ("sabendo-se que veio de Calama") reduz o espaço amostral relevante exclusivamente às 12 lâminas provenientes de Calama (denominador = 12). Dentre essas 12 lâminas, exatamente 4 são positivas (numerador = 4). Portanto, P(Positiva | Calama) = 4/12 = 1/3. Erro da A: 6/20 = 3/10 é a probabilidade incondicional de encontrar uma lâmina positiva no lote todo; erro da B: 2/8 = 1/4 refere-se à taxa de Nazaré; erro da C: 12/20 = 3/5 é a proporção de lâminas de Calama no lote.'
       },
       {
-        q: '[Autoral] Em uma gaveta do laboratório de campo há 4 frascos lacrados de larvicida líquido, 5 frascos de inseticida concentrado e 3 frascos de repelente térmico, todos com frascos idênticos ao tato. Quantos frascos no MÍNIMO o ACE deve retirar da gaveta no escuro (às cegas) para ter a CERTEZA MATEMÁTICA ABSOLUTA de retirar pelo menos 2 frascos de inseticida concentrado?',
+        q: '[Autoral] Em uma gaveta do laboratório de campo há 4 frascos lacrados de larvicida líquido, 5 frascos de inseticida concentrado e 3 frascos de repelente térmico, todos com frascos idênticos ao tato. Quantos frascos no MÍNIMO o ACE deve retirar da gaveta sem olhar e sem reposição para ter a CERTEZA MATEMÁTICA ABSOLUTA de retirar pelo menos 2 frascos de inseticida concentrado?',
         options: [
           '9 frascos.',
           '2 frascos.',
@@ -1087,22 +1112,24 @@ Questões da banca IBGP que exigem o número **mínimo** de retiradas às cegas 
           '11 frascos.'
         ],
         ans: 0,
+        revision: '20261211-rlm',
         difficulty: 'Difícil',
         questionType: 'Princípio das Gavetas',
-        comment: 'Gabarito: A. Pelo Princípio das Gavetas de Dirichlet (pior caso possível): o agente retira primeiro todos os frascos que NÃO são inseticida (todos os 4 de larvicida + todos os 3 de repelente = 7 frascos). Nesse ponto mais desfavorável, todos os frascos restantes na gaveta são obrigatoriamente de inseticida concentrado. Para garantir 2 frascos desse tipo, basta retirar mais 2 frascos: 7 + 2 = 9 frascos. Erro da B: 2 é a melhor hipótese possível (sorte), não garantia; erro da C: 7 frascos no pior caso poderiam ser todos os larvicidas e repelentes, sem nenhum inseticida; erro da D: 11 frascos é excessivo (sobraria apenas 1 na gaveta).'
+        comment: 'Gabarito: A. Pelo Princípio das Gavetas de Dirichlet (pior caso possível): o agente retira primeiro todos os frascos que NÃO são inseticida (todos os 4 de larvicida + todos os 3 de repelente = 7 frascos). Nesse ponto mais desfavorável, todos os frascos restantes na gaveta são obrigatoriamente de inseticida concentrado. Após 8 retiradas, ainda é possível ter 7 de outras categorias e apenas 1 da categoria-alvo. Na 9ª retirada, restam somente frascos da categoria-alvo, então 9 é o mínimo. Erro da B: 2 é a melhor hipótese possível (sorte), não garantia; erro da C: 7 frascos no pior caso poderiam ser todos os larvicidas e repelentes, sem nenhum inseticida; erro da D: 11 frascos é excessivo (sobraria apenas 1 na gaveta).'
       },
       {
-        q: '[Autoral] Uma equipe de agentes em treinamento sobe uma escadaria de acesso a reservatórios elevados. Em cada etapa do exercício, o agente sobe 4 degraus e, em seguida, desce 1 degrau. Sabendo que a escadaria possui 31 degraus no total e que o exercício se encerra assim que o agente pisa no 31º degrau (não havendo recuo ao atingir o topo), em quantas etapas de subida o agente alcançará pela primeira vez o topo da escadaria?',
+        q: '[Autoral] Uma equipe de agentes em treinamento sobe uma escadaria de acesso a reservatórios elevados. Partindo do piso, antes do primeiro degrau, em cada etapa do exercício o agente sobe 4 degraus e, em seguida, desce 1 degrau. Sabendo que a escadaria possui 31 degraus no total e que o exercício se encerra assim que o agente pisa no 31º degrau (não havendo recuo ao atingir o topo), em quantas etapas de subida o agente alcançará pela primeira vez o topo da escadaria?',
         options: [
-          '10 etapas de subida.',
           '11 etapas de subida.',
+          '10 etapas de subida.',
           '9 etapas de subida.',
           '31 etapas de subida.'
         ],
-        ans: 0,
+        ans: 1,
+        revision: '20261211-rlm',
         difficulty: 'Intermediário',
         questionType: 'Raciocínio Sequencial',
-        comment: 'Gabarito: A. Em cada etapa completa com recuo, o avanço líquido é de 4 - 1 = 3 degraus. No entanto, na etapa final de subida o agente sobe 4 degraus e atinge o topo de 31 degraus sem recuar. Portanto, antes da etapa final ele precisa atingir pelo menos 31 - 4 = 27 degraus. Com avanço líquido de 3 degraus por etapa: 27 ÷ 3 = 9 etapas completas (ao fim da 9ª etapa ele está no degrau 9 × 3 = 27). Na 10ª etapa, ele sobe 4 degraus: 27 + 4 = 31 degraus, atingindo o topo. Erro da B: divide 31 ÷ 3 ≈ 10,33 e arredonda para 11 sem deduzir o avanço final sem recuo; erro da C: na 9ª etapa ele está no degrau 27; erro da D: considera avanço de apenas 1 degrau por etapa.'
+        comment: 'Gabarito: B. Em cada etapa completa com recuo, o avanço líquido é de 4 - 1 = 3 degraus. No entanto, na etapa final de subida o agente sobe 4 degraus e atinge o topo de 31 degraus sem recuar. Portanto, antes da etapa final ele precisa atingir pelo menos 31 - 4 = 27 degraus. Com avanço líquido de 3 degraus por etapa: 27 ÷ 3 = 9 etapas completas (ao fim da 9ª etapa ele está no degrau 9 × 3 = 27). Na 10ª etapa, ele sobe 4 degraus: 27 + 4 = 31 degraus, atingindo o topo. Erro da A: divide 31 ÷ 3 ≈ 10,33 e arredonda para 11 sem deduzir o avanço final sem recuo; erro da C: na 9ª etapa ele está no degrau 27; erro da D: considera avanço de apenas 1 degrau por etapa.'
       }
     ],
     flashcards: [

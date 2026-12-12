@@ -15,7 +15,7 @@ A história institucional de Porto Velho e de Rondônia é balizada por quatro m
 
 ### 3. Demografia e Geografia de Porto Velho: Dados Definitivos do Censo IBGE 2022
 - **População Residente Oficial**: **460.434 habitantes** no Censo Demográfico do IBGE 2022 (maior população municipal de Rondônia, concentrando ~29% dos habitantes do Estado).
-- **Área Territorial Oficial**: **34.090,952 km²**, consagrando Porto Velho como a **capital brasileira de maior extensão territorial**, superando em área geográfica países como a Bélgica e estados brasileiros como Sergipe e Alagoas.
+- **Área Territorial Oficial**: **34.090,463 km² (2025)**, consagrando Porto Velho como a **capital brasileira de maior extensão territorial**, superando em área geográfica países como a Bélgica e estados brasileiros como Sergipe e Alagoas.
 - **Densidade Demográfica Média**: **13,51 hab/km²**. Trata-se de uma média aritmética espacial que encobre a hiperconcentração de moradores na sede urbana (onde residem mais de 85% da população) em contraste com o vasto vazio demográfico dos distritos florestais e ribeirinhos.
 - **PIB Municipal**: maior Produto Interno Bruto de Rondônia, superando os R$ 20 bilhões de reais, respondendo por mais de 35% de toda a atividade econômica estadual.
 
@@ -28,7 +28,7 @@ Para evitar qualquer divergência entre fontes geográficas e o quadro do concur
 
 ## Resumo de revisão
 
-Criação de PVH: Lei 757/1914 do Amazonas (instalado em 1915). Guaporé em 1943; Território de Rondônia em 1956; Estado em 1981 (instalado em 1982). Censo 2022: 460.434 hab., 34.090,952 km² e 13,51 hab/km². Distritos dividem-se em Eixo Rodoviário (BR-364) e Eixo Fluvial (Baixo Madeira).
+Criação de PVH: Lei 757/1914 do Amazonas (instalado em 1915). Guaporé em 1943; Território de Rondônia em 1956; Estado em 1981 (instalado em 1982). Censo 2022: 460.434 hab. e 13,51 hab/km². Área territorial em 2025: 34.090,463 km². Distritos dividem-se em Eixo Rodoviário (BR-364) e Eixo Fluvial (Baixo Madeira).
 
 | Marco Histórico / Dado Oficial | Data / Número Oficial | Base Legal / Fonte | Significado Crítico para a Banca IBGP |
 | --- | --- | --- | --- |
@@ -36,7 +36,7 @@ Criação de PVH: Lei 757/1914 do Amazonas (instalado em 1915). Guaporé em 1943
 | **Território Federal do Guaporé** | **13/09/1943** (Aluízio Ferreira, 1º Gov.). | Decreto-Lei nº 5.812/1943 (Vargas). | Desmembrado de áreas do Amazonas e Mato Grosso na 2ª Guerra Mundial. |
 | **Território de Rondônia** | **17/02/1956** (homenagem a Rondon). | Lei Federal nº 2.731/1956 (JK). | Homenagem histórica ao Marechal Cândido Mariano da Silva Rondon. |
 | **Criação do Estado de Rondônia** | **22/12/1981** (instalado em 04/01/1982). | Lei Complementar Federal nº 41/1981. | Governador Jorge Teixeira de Oliveira instalou o Estado em 1982. |
-| **Censo Demográfico IBGE 2022** | **460.434 hab.** e **34.090,952 km²**. | IBGE Cidades 2022. | **Maior capital brasileira em extensão**; densidade de 13,51 hab/km². |
+| **População e área de Porto Velho** | **460.434 hab. (2022)** e **34.090,463 km² (2025)**. | IBGE Cidades e Estados. | **Maior capital brasileira em extensão**; densidade de 13,51 hab/km². |
 | **Quadro de Vagas SEMUSA** | 16 códigos (340 urbano + 341–356 distritos). | Edital nº 25/2026 SEMUSA. | Eixo Rodoviário BR-364 versus Eixo Fluvial Baixo Madeira. |
 
 ## Exercícios autorais comentados
@@ -56,12 +56,12 @@ Criação de PVH: Lei 757/1914 do Amazonas (instalado em 1915). Guaporé em 1943
 
 [Autoral] Segundo os dados consolidados do Censo Demográfico do IBGE 2022, o município de Porto Velho apresenta as seguintes características demográficas e territoriais oficiais:
 
-- A) População residente de 460.434 habitantes, área territorial de 34.090,952 km² (maior capital do país em área territorial) e densidade demográfica média de 13,51 hab/km².
-- B) População residente de 100.000 habitantes e área de 500 km², sendo a menor capital do Brasil.
-- C) Densidade demográfica de 1.500 hab/km² uniforme em todos os distritos da floresta.
-- D) População de 2 milhões de habitantes recenseados exclusivamente na Praça das Três Caixas d'Água.
+- A) População de 2 milhões de habitantes recenseados exclusivamente na Praça das Três Caixas d'Água.
+- B) População residente de 460.434 habitantes, área territorial de 34.090,463 km² (2025) (maior capital do país em área territorial) e densidade demográfica média de 13,51 hab/km².
+- C) População residente de 100.000 habitantes e área de 500 km², sendo a menor capital do Brasil.
+- D) Densidade demográfica de 1.500 hab/km² uniforme em todos os distritos da floresta.
 
-**Gabarito: A.** Gabarito: A. O Censo IBGE 2022 registrou exatamente 460.434 habitantes em Porto Velho, com vasta extensão territorial de 34.090,952 km² e densidade média de 13,51 hab/km². Erro da B, C e D: números fictícios que destoam da base oficial do IBGE.
+**Gabarito: B.** Gabarito: B. O Censo IBGE 2022 registrou exatamente 460.434 habitantes em Porto Velho, e densidade média de 13,51 hab/km². A área territorial corresponde à edição de 2025. Erro da C, D e A: números fictícios que destoam da base oficial do IBGE.
 
 ### Questão 3
 
@@ -78,23 +78,23 @@ Criação de PVH: Lei 757/1914 do Amazonas (instalado em 1915). Guaporé em 1943
 
 [Autoral] Ao confrontar a divisão administrativa oficial de Porto Velho com o Quadro de Vagas do Edital nº 25/2026 da SEMUSA (16 códigos de lotação de ACE), um candidato aprovado para o Código 342 (Calama) e outro aprovado para o Código 345 (Extrema de Rondônia) estarão alocados, respectivamente, em:
 
-- A) Um distrito do Baixo Madeira com acesso predominantemente fluvial e um distrito da Ponta do Abunã com acesso rodoviário pavimentado pela BR-364.
-- B) Dois bairros urbanos contíguos do centro da cidade de Porto Velho.
-- C) Duas ilhas oceânicas desabitadas no litoral sul de Rondônia.
-- D) Dois distritos pertencentes administrativamente ao Estado do Amazonas sem vínculo com a SEMUSA.
+- A) Dois distritos pertencentes administrativamente ao Estado do Amazonas sem vínculo com a SEMUSA.
+- B) Um distrito do Baixo Madeira com acesso predominantemente fluvial e um distrito da Ponta do Abunã com acesso rodoviário pavimentado pela BR-364.
+- C) Dois bairros urbanos contíguos do centro da cidade de Porto Velho.
+- D) Duas ilhas oceânicas desabitadas no litoral sul de Rondônia.
 
-**Gabarito: A.** Gabarito: A. Calama situa-se no extremo norte fluvial do Baixo Madeira (confluência com o Machado), exigindo transporte hidroviário; Extrema localiza-se na Ponta do Abunã a mais de 300 km da sede, acessível pela BR-364. Erro da B: são distritos distantes da sede urbana; erro da C: Rondônia não possui litoral oceânico; erro da D: ambos integram o Município de Porto Velho e o edital da SEMUSA.
+**Gabarito: B.** Gabarito: B. Calama situa-se no extremo norte fluvial do Baixo Madeira (confluência com o Machado), exigindo transporte hidroviário; Extrema localiza-se na Ponta do Abunã a mais de 300 km da sede, acessível pela BR-364. Erro da C: são distritos distantes da sede urbana; erro da D: Rondônia não possui litoral oceânico; erro da A: ambos integram o Município de Porto Velho e o edital da SEMUSA.
 
 ### Questão 5
 
 [Autoral] A respeito da fundação do município vizinho de Santo Antônio do Rio Madeira e sua relação histórica com Porto Velho, é correto afirmar que:
 
-- A) Santo Antônio do Rio Madeira pertencia originariamente ao Estado de Mato Grosso e foi extinto na década de 1940, sendo seu território incorporado ao município de Porto Velho.
-- B) Santo Antônio do Rio Madeira é a atual capital do Estado do Acre.
-- C) Porto Velho foi criado como uma colônia penal militar de Santo Antônio no ano de 2010.
-- D) Santo Antônio do Rio Madeira nunca existiu, tratando-se apenas de lenda folclórica rondoniense.
+- A) Porto Velho foi criado como uma colônia penal militar de Santo Antônio no ano de 2010.
+- B) Santo Antônio do Rio Madeira nunca existiu, tratando-se apenas de lenda folclórica rondoniense.
+- C) Santo Antônio do Rio Madeira pertencia originariamente ao Estado de Mato Grosso e foi extinto na década de 1940, sendo seu território incorporado ao município de Porto Velho.
+- D) Santo Antônio do Rio Madeira é a atual capital do Estado do Acre.
 
-**Gabarito: A.** Gabarito: A. Santo Antônio pertencia a Mato Grosso (polo inicial das primeiras tentativas da ferrovia no século XIX); Porto Velho surgiu em terras do Amazonas em 1907 como ponto de transbordo e porto mais navegável. Em 1945, Santo Antônio foi anexado a Porto Velho. Erro da B: a capital do Acre é Rio Branco; erro da C: Porto Velho foi criado em 1914; erro da D: foi município histórico real de Mato Grosso.
+**Gabarito: C.** Gabarito: C. Santo Antônio pertencia a Mato Grosso (polo inicial das primeiras tentativas da ferrovia no século XIX); Porto Velho surgiu em terras do Amazonas em 1907 como ponto de transbordo e porto mais navegável. Em 1945, Santo Antônio foi anexado a Porto Velho. Erro da D: a capital do Acre é Rio Branco; erro da A: Porto Velho foi criado em 1914; erro da B: foi município histórico real de Mato Grosso.
 
 ## Flashcards
 
@@ -108,11 +108,11 @@ Território do Guaporé: Decreto-Lei nº 5.812 de 13/09/1943 (mudado para Rondô
 
 **Quais são os dados oficiais de população e área de Porto Velho segundo o Censo IBGE 2022?**
 
-População residente de 460.434 habitantes e área territorial de 34.090,952 km² (maior capital do Brasil em área territorial), com densidade de 13,51 hab/km².
+População residente de 460.434 habitantes e área territorial de 34.090,463 km² (2025) (maior capital do Brasil em área territorial), com densidade de 13,51 hab/km².
 
 ## Referências de consulta
 
-- [IBGE — Panorama do Censo 2022 em Porto Velho](https://cidades.ibge.gov.br/brasil/ro/porto-velho/panorama) — População residente (460.434 hab.), área territorial (34.090,952 km²), densidade e PIB municipal.
+- [IBGE — Panorama do Censo 2022 em Porto Velho](https://www.ibge.gov.br/cidades-e-estados/ro/porto-velho.html) — População residente (460.434 hab.), área territorial (34.090,463 km² (2025)), densidade e PIB municipal.
 - [Prefeitura Municipal de Porto Velho — História e Administração](https://www.portovelho.ro.gov.br/pagina/a-cidade) — Criação legal de 1914, instalação em 1915 e evolução territorial da capital.
 - [Planalto — Lei Complementar Federal nº 41/1981](https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp41.htm) — Criação do Estado de Rondônia e instalação de seus poderes constitucionais.
 

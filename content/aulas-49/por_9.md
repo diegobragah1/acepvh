@@ -34,18 +34,7 @@ flashcardsCount: 5
    - **Reaver**: segue a conjugação de *haver*, mas **apenas nas formas em que *haver* conserva a letra V** (*nós reavemos, vós reaveis, eu reouve, se eu reouvesse, quando eu reouver*).
 3. **Formas Nominais e Verbos Abundantes**:
    - **Infinitivo** (pessoal/impessoal), **Gerúndio** (*-ndo*, processo em curso) e **Particípio** (*-ado/-ido* regular ou formas irregulares).
-   - Nos **verbos abundantes** (*aceitar, entregar, enxugar, expressar, expulsar, imprimir, prender, suspender*), usa-se o **particípio regular (*-ado/-ido*)** com os auxiliares **ter e haver** na voz ativa (*tinha aceitado, havia entregado, tinha imprimido*) e o **particípio irregular (curto)** com **ser e estar** na voz passiva ou estado (*foi aceito, está entregue, foi impresso*).<!-- AUDITORIA:POR9 -->
-
-### Formação do Imperativo, Formas Nominais, Verbos Defectivos e Abundantes
-1. **Formação do Imperativo (Afirmativo e Negativo)**:
-   - **Imperativo Negativo**: todas as pessoas vêm integralmente do **Presente do Subjuntivo** sem alteração (*Não fales tu, não fale você, não falemos nós, não faleis vós, não falem vocês*).
-   - **Imperativo Afirmativo**: *tu* e *vós* vêm do **Presente do Indicativo sem o -S final** (*tu falas → fala tu*; *vós falais → falai vós*; exceção: *ser → sê tu, sede vós*). As demais pessoas (*você, nós, vocês*) vêm do **Presente do Subjuntivo** (*fale você, falemos nós, falem vocês*). Não misture tratamento de *tu* com forma de *você* no mesmo período formal.
-2. **Verbos Defectivos (*Precaver, Reaver, Abolir*)**:
-   - **Precaver-se**: não é derivado de *ver* nem de *vir*. É verbo defectivo da 2ª conjugação: no Presente do Indicativo só possui *nós precavemos* e *vós precaveis* (portanto, não possui Presente do Subjuntivo nem Imperativo Negativo). No Pretérito Perfeito e tempos derivados é regular (*eu me precavi, se eu me precavesse, quando eu me precaver*).
-   - **Reaver**: segue a conjugação de *haver*, mas **apenas nas formas em que *haver* conserva a letra V** (*nós reavemos, vós reaveis, eu reouve, se eu reouvesse, quando eu reouver*).
-3. **Formas Nominais e Verbos Abundantes**:
-   - **Infinitivo** (pessoal/impessoal), **Gerúndio** (*-ndo*, processo em curso) e **Particípio** (*-ado/-ido* regular ou formas irregulares).
-   - Nos **verbos abundantes** (*aceitar, entregar, enxugar, expressar, expulsar, imprimir, prender, suspender*), usa-se o **particípio regular (*-ado/-ido*)** com os auxiliares **ter e haver** na voz ativa (*tinha aceitado, havia entregado, tinha imprimido*) e o **particípio irregular (curto)** com **ser e estar** na voz passiva ou estado (*foi aceito, está entregue, foi impresso*).
+   - Nos **verbos abundantes** (*aceitar, entregar, enxugar, expressar, expulsar, imprimir, prender, suspender*), a orientação tradicional recomenda o **particípio regular (*-ado/-ido*)** com os auxiliares **ter e haver** na voz ativa (*tinha aceitado, havia entregado, tinha imprimido*) e o **particípio irregular (curto)** com **ser e estar** na voz passiva ou estado (*foi aceito, está entregue, foi impresso*).
 
 <!-- phase4-por9-b0 -->
 #### Fundamentos de Verbos Irregulares Derivados — Regra dos Primitivos
@@ -54,7 +43,13 @@ Para nunca errar verbos cobrados em provas (**intervir, provir, reaver, precaver
 - **Derivados de VIR** (*intervir, convir, provir, advir*): seguem exatamente **vir** — *ele interveio* (nunca "interviu"), *se ele intervier* (nunca "intervir"), *quando eles provierem*.
 - **Derivados de TER** (*manter, reter, conter, deter, obter*): seguem exatamente **ter** — *ele manteve*, *se mantivesse*, *quando eles retiverem*.
 - **Derivados de VER** (*prever, rever, antever*): seguem **ver** — *ele previu* (nunca "preveu"), *quando ele vir* (nunca "ver"), *se nós virmos*.
-- **Defectivos Clássicos:** **Reaver** (derivado de *haver*, só se conjuga nas formas em que *haver* tem **v**: *reavemos, reaveis; reouve, reouveram, reouvesse* — não existem "reajo" nem "reave") e **Precaver-se** (só se conjuga nas formas arrizotônicas: *precavemos, precaveis, precavia* — não existem "precavejo" nem "precavenha").
+- **Defectivos Clássicos:** **Reaver** (derivado de *haver*, só se conjuga nas formas em que *haver* tem **v**: *reavemos, reaveis; reouve, reouveram, reouvesse* — não se usam "reavejo" nem "reave" como formas de reaver) e **Precaver-se** (só se conjuga nas formas arrizotônicas: *precavemos, precaveis, precavia* — não existem "precavejo" nem "precavenha").
+
+
+### Limites da regra dos particípios
+A distribuição regular com ter/haver e irregular com ser/estar é uma orientação tradicional, mas varia conforme o verbo e a gramática adotada. Não a use para rejeitar automaticamente toda forma curta com ter/haver. Há divergência de registro para imprimir: a comparação de gramáticas documentada em estudo da UFSC (pp. 88–89) contrasta orientações restritivas com autores que admitem tinha imprimido/impresso. Em exercícios com erro inequívoco de conjugação, fundamente a resposta nesse erro, sem acrescentar uma proibição categórica de variante controvertida.
+
+Prover também não segue ver em todos os tempos: ele proveu, se provesse, quando prover, provido. Compare com provir, derivado de vir: ele proveio, quando provier. O futuro do subjuntivo de ver é virmos, sem acento: se nós virmos.
 
 ### Resumo Estratégico
 
@@ -66,7 +61,7 @@ Para nunca errar verbos cobrados em provas (**intervir, provir, reaver, precaver
 
 - Imperativo afirmativo: tu/vós vêm do Presente do Indicativo sem -S; você/nós/vocês vêm do Presente do Subjuntivo.
 - Precaver não deriva de ver: no presente do indicativo só tem "nós precavemos, vós precaveis"; no pretérito é regular (precavi, precavesse).
-- Verbos abundantes: ter/haver + particípio regular (-ado/-ido); ser/estar + particípio irregular.
+- Verbos abundantes: a orientação tradicional prefere regular com ter/haver e curto com ser/estar, mas há variantes conforme o verbo e a referência; não transforme a tendência em proibição universal.
 
 ### Questões (3)
 
@@ -122,7 +117,7 @@ Como Transformar Voz Ativa em Passiva Sem Errar o Tempo Verbal
 
         2. Voz Passiva AnalíticaSujeito Paciente + **Verbo SER + Particípio** + Agente da Passiva."Os focos **foram eliminados** pela SEMUSA." (Verbo *ser* no Pretérito Perfeito).
 
-        3. Voz Passiva Sintética (Pronominal)VTD (ou VTDI) + **Partícula Apassivadora "SE"** + Sujeito Paciente (concorda no plural!)."**Eliminaram-se** os focos." (= Os focos foram eliminados).
+        3. Voz Passiva Sintética (Pronominal)VTD (ou VTDI) + **Partícula Apassivadora "SE"** + Sujeito Paciente (concorda em número e pessoa com esse sujeito)."**Eliminaram-se** os focos." (= Os focos foram eliminados).
 
         4. Voz Reflexiva / RecíprocaO sujeito pratica e recebe a ação simultaneamente (ou mutuamente)."O agente **protegeu-se** com o EPI." / "Os colegas **cumprimentaram-se**."
 
@@ -136,7 +131,7 @@ A voz ativa não se restringe a verbos transitivos diretos: em “Os visitantes 
 As correlações são modelos contextualizados, não pares obrigatórios para qualquer frase. “Se você encontrar o documento, avise a equipe” combina futuro do subjuntivo com uma instrução. Identifique a relação de condição, a referência temporal e a intenção antes de julgar a combinação.
 
 Transformação Passo a Passo — Voz Ativa ⇄ Voz Passiva Analítica ⇄ Sintética
-1. **Condição Obrigatória:** Somente verbos **Transitivos Diretos (VTD)** ou **Transitivos Diretos e Indiretos (VTDI)** aceitam transposição para a voz passiva. Verbos VTI (*obedecer, assistir a, precisar de*), VI e VL **não** formam voz passiva nem usam **SE** como Partícula Apassivadora!
+1. **Condição Obrigatória:** A transformação usual parte de VTD ou VTDI com objeto direto. Obedecer e desobedecer admitem passiva analítica por exceção lexical reconhecida, apesar da regência indireta; não se deve estender essa possibilidade a todo VTI. Verbos intransitivos e de ligação não fornecem objeto direto para a transformação usual. Em precisar de, o se indetermina o sujeito: precisa-se de agentes.
 
 2. **Conservação do Tempo e Modo:** Ao passar da Ativa para a Passiva, o **tempo e o modo** ficam no verbo auxiliar **SER**:
 

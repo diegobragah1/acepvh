@@ -125,7 +125,7 @@ Estudo de Caso Aplicado: Diferenciação Prática: Metáfora vs. Metonímia vs. 
 2. **Paroxítonas Terminadas em Ditongo Crescente (*Proparoxítonas Aparentes*)**:
    - Vocábulos como *história, município, vigilância, série, água, mágoa* são classificados tradicionalmente como **paroxítonas terminadas em ditongo crescente**, admitindo também, segundo o Acordo Ortográfico (Base XI), a leitura como **proparoxítonas aparentes/eventuais**. Em ambas as interpretações, o acento gráfico é obrigatório e decorre da mesma base ortográfica.
 3. **Ditongos Abertos (*éi, ói, éu*)**:
-   - Perderam o acento apenas nas **palavras paroxítonas** (*ideia, assembleia, boia, heroico, paranoia*).
+   - A Base IX dispensa o acento em **ei** e **oi** na sílaba tônica das paroxítonas (*ideia, assembleia, boia, heroico, paranoia*).
    - Continuam acentuados nas **oxítonas** e nos **monossílabos tônicos** (*herói, heróis, anéis, papéis, chapéu, céu, véu, dói*).<!-- AUDITORIA:POR15 -->
 
 ### Acentuação de Formas Verbais com Pronomes Enclíticos, Monossílabos e Ditongos
@@ -138,7 +138,7 @@ Estudo de Caso Aplicado: Diferenciação Prática: Metáfora vs. Metonímia vs. 
 2. **Paroxítonas Terminadas em Ditongo Crescente (*Proparoxítonas Aparentes*)**:
    - Vocábulos como *história, município, vigilância, série, água, mágoa* são classificados tradicionalmente como **paroxítonas terminadas em ditongo crescente**, admitindo também, segundo o Acordo Ortográfico (Base XI), a leitura como **proparoxítonas aparentes/eventuais**. Em ambas as interpretações, o acento gráfico é obrigatório e decorre da mesma base ortográfica.
 3. **Ditongos Abertos (*éi, ói, éu*)**:
-   - Perderam o acento apenas nas **palavras paroxítonas** (*ideia, assembleia, boia, heroico, paranoia*).
+   - A Base IX dispensa o acento em **ei** e **oi** na sílaba tônica das paroxítonas (*ideia, assembleia, boia, heroico, paranoia*).
    - Continuam acentuados nas **oxítonas** e nos **monossílabos tônicos** (*herói, heróis, anéis, papéis, chapéu, céu, véu, dói*).
 
 <!-- phase4-por15-b1 -->

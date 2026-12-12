@@ -50,7 +50,7 @@ A **Lei Orgânica do Município de Porto Velho (LOM-PVH, promulgada em 1990 e at
 
   - **Competência Privativa (Art. 7º):** Legislar sobre assuntos de **interesse local**; suplementar a legislação federal e a estadual no que couber; instituir e arrecadar os tributos de sua competência (**IPTU, ISS, ITBI**, taxas e contribuição de melhoria); organizar e prestar, diretamente ou sob regime de concessão ou permissão, os serviços públicos de interesse local, **incluído o de transporte coletivo, que tem caráter essencial**; manter, com a cooperação técnica e financeira da União e do Estado, programas de educação infantil e de ensino fundamental e **serviços de atendimento à saúde da população**; promover o ordenamento territorial (Plano Diretor).
   - **Competência Comum com a União e o Estado (Art. 8º):** Cuidar da saúde e assistência pública, da proteção e garantia das pessoas portadoras de deficiência; proteger o meio ambiente e combater a poluição; promover programas de construção de moradias e a melhoria das condições habitacionais e de **saneamento básico**; registrar, acompanhar e fiscalizar as concessões de direitos de pesquisa e exploração de recursos hídricos e minerais em seus territórios.
-- **Administração Pública e Servidores Municipais na LOM:** Obedece aos princípios do **LIMPE (Legalidade, Impessoalidade, Moralidade, Publicidade e Eficiência)**. É garantida a livre associação sindical e o direito de greve nos termos da lei federal. É vedada a acumulação remunerada de cargos públicos, exceto quando houver compatibilidade de horários: (a) dois cargos de professor; (b) um cargo de professor com outro técnico ou científico; (c) **dois cargos ou empregos privativos de profissionais de saúde, com profissões regulamentadas (inclui ACS e ACE pela Lei 14.536/2023!)**.
+- **Administração Pública e Servidores Municipais na LOM:** Obedece aos princípios do **LIMPE (Legalidade, Impessoalidade, Moralidade, Publicidade e Eficiência)**. É garantida a livre associação sindical e o direito de greve nos termos da lei federal. É vedada a acumulação remunerada de cargos públicos, exceto quando houver compatibilidade de horários: (a) dois cargos de professor; (b) um cargo de professor com outro de qualquer natureza; (c) **dois cargos ou empregos privativos de profissionais de saúde, com profissões regulamentadas (inclui ACS e ACE pela Lei 14.536/2023!)**.
 
 #### 3. Contextualização e Exemplos Práticos (Aplicações Reais na Prova IBGP e na Rotina da SEMUSA Porto Velho)
 
@@ -147,7 +147,7 @@ A estrutura dos Poderes Municipais e a seção da Saúde na Lei Orgânica de Por
 ### Questões (1)
 
 1. **** [Intermediário]
-   - A) A) A Lei Orgânica poderá ser emendada mediante proposta de 1/3 dos membros da Câmara Municipal ou do Prefeito, discutida e votada em dois turnos, com interstício mínimo de 10 dias, considerando-se aprovada se obtiver 2/3 dos votos dos membros em ambos os turnos.
+   - A) A) A Lei Orgânica poderá ser emendada mediante proposta de 1/3 dos membros da Câmara Municipal, do Prefeito ou de iniciativa popular subscrita por pelo menos 5% dos eleitores do município, discutida e votada em dois turnos, com interstício mínimo de 10 dias, considerando-se aprovada se obtiver 2/3 dos votos dos membros em ambos os turnos.
    - B) B) O parecer prévio emitido pelo Tribunal de Contas do Estado sobre as contas anuais do Prefeito deixará de prevalecer por decisão de maioria simples de 1/5 dos Vereadores presentes.
    - C) C) As leis que disponham sobre o regime jurídico dos servidores municipais e aumento de sua remuneração são de iniciativa privativa do Presidente do Tribunal de Justiça.
    - D) D) O Prefeito Municipal pode ausentar-se do Município por até 90 dias consecutivos sem necessidade de licença da Câmara Municipal.
@@ -1044,7 +1044,7 @@ IV — é vedada a interrupção de continuidade territorial do Município ou Di
 
 1. **** [Difícil]
    - A) A) São símbolos oficiais de Porto Velho a Bandeira, o Hino, o Brasão e a Estrada de Ferro Madeira-Mamoré.
-   - B) B) São requisitos para a criação de Distrito em Porto Velho: população, eleitorado e arrecadação não inferiores à sexta parte (1/6) exigida para a criação de Município, além da existência, na povoação-sede, de pelo menos 50 (cinquenta) moradias, escola pública, posto de saúde e posto policial.
+   - B) B) São requisitos para a criação de Distrito em Porto Velho: população, eleitorado e arrecadação não inferiores à quinta parte (1/5) exigida para a criação de Município, além da existência, na povoação-sede, de pelo menos 50 (cinquenta) moradias, escola pública, posto de saúde e posto policial.
    - C) C) A criação de Distrito em Porto Velho faz-se por simples decreto do Secretário Municipal de Planejamento, exigindo apenas 20 moradias.
    - D) D) Os Distritos de Porto Velho possuem autonomia política para eleger Prefeito Distrital e Câmara Distrital própria.
    - **Gabarito:** A

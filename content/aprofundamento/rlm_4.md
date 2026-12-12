@@ -63,34 +63,34 @@ Resolva equações por equivalência. Sistemas 2x2: SPD (retas concorrentes), SP
 
 [Autoral] Em um mutirão de combate à dengue, foram vistoriados 50 imóveis entre residências térreas (cada uma possuindo 2 caixas-d'água) e pequenos comércios (cada um possuindo 5 caixas-d'água), totalizando 136 caixas-d'água inspecionadas. Quantas residências térreas foram vistoriadas?
 
-- A) 38 residências térreas.
-- B) 12 residências térreas.
-- C) 25 residências térreas.
+- A) 12 residências térreas.
+- B) 25 residências térreas.
+- C) 38 residências térreas.
 - D) 40 residências térreas.
 
-**Gabarito: A.** Gabarito: A. Seja R o número de residências e C o de comércios. Monta-se o sistema: 1) R + C = 50 => C = 50 - R; 2) 2R + 5C = 136. Substituindo C: 2R + 5(50 - R) = 136 => 2R + 250 - 5R = 136 => 250 - 136 = 3R => 3R = 114 => R = 38 residências. Erro da B: 12 é o número de comércios (50 - 38); erro da C: 25 divide 50 por 2 sem considerar o número de caixas; erro da D: 40 residências daria 2(40) + 5(10) = 130 caixas, divergindo de 136.
+**Gabarito: C.** Gabarito: C. Seja R o número de residências e C o de comércios. Monta-se o sistema: 1) R + C = 50 => C = 50 - R; 2) 2R + 5C = 136. Substituindo C: 2R + 5(50 - R) = 136 => 2R + 250 - 5R = 136 => 250 - 136 = 3R => 3R = 114 => R = 38 residências. Erro da A: 12 é o número de comércios (50 - 38); erro da B: 25 divide 50 por 2 sem considerar o número de caixas; erro da D: 40 residências daria 2(40) + 5(10) = 130 caixas, divergindo de 136.
 
 ### Questão 3
 
 [Autoral] Um candidato ao concurso de ACE obteve nota 8,0 na prova de Conhecimentos Específicos (peso 3), nota 7,0 em Língua Portuguesa (peso 2) e nota 9,0 em Noções de RLM (peso 5). Qual foi a média aritmética ponderada obtida pelo candidato nessas três disciplinas?
 
-- A) 8,3.
-- B) 8,0.
+- A) 8,0.
+- B) 8,3.
 - C) 7,8.
 - D) 8,8.
 
-**Gabarito: A.** Gabarito: A. A média ponderada é calculada dividindo a soma dos produtos nota × peso pela soma dos pesos: [(8,0 × 3) + (7,0 × 2) + (9,0 × 5)] ÷ (3 + 2 + 5) = (24 + 14 + 45) ÷ 10 = 83 ÷ 10 = 8,3. Erro da B: 8,0 é a média aritmética simples (8 + 7 + 9) ÷ 3 = 8,0, que desconsidera os diferentes pesos das provas; erro da C: calcula a média com pesos invertidos; erro da D: atribui peso maior apenas à maior nota.
+**Gabarito: B.** Gabarito: B. A média ponderada é calculada dividindo a soma dos produtos nota × peso pela soma dos pesos: [(8,0 × 3) + (7,0 × 2) + (9,0 × 5)] ÷ (3 + 2 + 5) = (24 + 14 + 45) ÷ 10 = 83 ÷ 10 = 8,3. Erro da A: 8,0 é a média aritmética simples (8 + 7 + 9) ÷ 3 = 8,0, que desconsidera os diferentes pesos das provas; erro da C: calcula a média com pesos invertidos; erro da D: atribui peso maior apenas à maior nota.
 
 ### Questão 4
 
 [Autoral] O custo total de manutenção mensal de uma frota de motocicletas da vigilância ambiental é modelado por uma função afim $C(x) = 1500 + 40x$, onde $x$ representa o número de vistorias rurais realizadas no mês e $C(x)$ é o custo em reais. A respeito dessa função, assinale a afirmativa CORRETA:
 
-- A) A função é afim, possui valor fixo inicial de R$ 1.500,00 e taxa de variação de R$ 40,00 por vistoria, não sendo estritamente proporcional porque C(0) ≠ 0.
-- B) A função é diretamente proporcional porque o custo aumenta quando x aumenta.
-- C) Para realizar 50 vistorias rurais, o custo total será de exatamente R$ 2.000,00.
-- D) A raiz ou zero dessa função é x = 40 vistorias.
+- A) A função é diretamente proporcional porque o custo aumenta quando x aumenta.
+- B) Para realizar 50 vistorias rurais, o custo total será de exatamente R$ 2.000,00.
+- C) A raiz ou zero dessa função é x = 40 vistorias.
+- D) A função é afim, possui valor fixo inicial de R$ 1.500,00 e taxa de variação de R$ 40,00 por vistoria, não sendo estritamente proporcional porque C(0) ≠ 0.
 
-**Gabarito: A.** Gabarito: A. Toda função da forma f(x) = ax + b com b ≠ 0 é dita afim, possuindo uma parcela constante (b = 1.500) e uma taxa linear (a = 40). Ela NÃO é diretamente proporcional, pois na proporcionalidade direta a reta deve passar pela origem (b = 0, C(0) = 0). Erro da B: o simples fato de crescer não garante proporcionalidade direta (duplicar x não duplica C(x)); erro da C: para x = 50, C(50) = 1500 + 40(50) = 1500 + 2000 = R$ 3.500,00 (e não R$ 2.000,00); erro da D: a raiz seria 1500 + 40x = 0 => x = -1500/40 = -37,5.
+**Gabarito: D.** Gabarito: D. A expressão C(x) = 40x + 1500 tem a forma f(x) = ax + b, com a ≠ 0, possuindo uma parcela constante (b = 1.500) e uma taxa linear (a = 40). Ela NÃO é diretamente proporcional, pois na proporcionalidade direta a reta deve passar pela origem (b = 0, C(0) = 0). Erro da A: o simples fato de crescer não garante proporcionalidade direta (duplicar x não duplica C(x)); erro da B: para x = 50, C(50) = 1500 + 40(50) = 1500 + 2000 = R$ 3.500,00 (e não R$ 2.000,00); erro da C: a extensão da expressão aos reais tem raiz −37,5, fora do domínio das quantidades de vistorias.
 
 ### Questão 5
 

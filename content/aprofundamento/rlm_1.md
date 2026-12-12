@@ -68,12 +68,12 @@ MDC divide quantidades em partes iguais máximas sem sobra; MMC calcula reencont
 
 [Autoral] Em uma base distrital da SEMUSA, uma coordenação de vigilância recebeu 84 frascos de reagente azul e 126 frascos de reagente verde para distribuir entre as equipes de campo. Deseja-se organizar esses insumos em kits idênticos contendo a mesma composição de reagentes em cada um, sem sobras e de modo a formar a maior quantidade possível de kits. Quantos kits serão formados e quantos frascos de cada cor conterá cada kit?
 
-- A) 42 kits, contendo cada um 2 frascos de reagente azul e 3 de reagente verde.
-- B) 21 kits, contendo cada um 4 frascos de reagente azul e 6 de reagente verde.
-- C) 84 kits, contendo cada um 1 frasco de reagente azul e 1 de reagente verde.
+- A) 21 kits, contendo cada um 4 frascos de reagente azul e 6 de reagente verde.
+- B) 84 kits, contendo cada um 1 frasco de reagente azul e 1 de reagente verde.
+- C) 42 kits, contendo cada um 2 frascos de reagente azul e 3 de reagente verde.
 - D) 252 kits, contendo cada um 3 frascos de reagente azul e 2 de reagente verde.
 
-**Gabarito: A.** Gabarito: A. Para dividir simultaneamente duas quantidades na maior divisão comum exata sem sobras, calcula-se o Máximo Divisor Comum: decompondo em fatores primos, 84 = 2² × 3 × 7 e 126 = 2 × 3² × 7. O MDC(84, 126) corresponde ao produto dos fatores primos comuns com seus menores expoentes: 2 × 3 × 7 = 42 kits. Dividindo as quantidades: 84 ÷ 42 = 2 frascos azuis e 126 ÷ 42 = 3 frascos verdes por kit. Erro da B: 21 é divisor comum, mas não é o máximo divisor comum; erro da C: 84 divide 84, mas não divide 126 exatamente (haveria sobra); erro da D: 252 é o MMC(84, 126), representando um múltiplo comum, e não um divisor das quantidades.
+**Gabarito: C.** Gabarito: C. Para dividir simultaneamente duas quantidades na maior divisão comum exata sem sobras, calcula-se o Máximo Divisor Comum: decompondo em fatores primos, 84 = 2² × 3 × 7 e 126 = 2 × 3² × 7. O MDC(84, 126) corresponde ao produto dos fatores primos comuns com seus menores expoentes: 2 × 3 × 7 = 42 kits. Dividindo as quantidades: 84 ÷ 42 = 2 frascos azuis e 126 ÷ 42 = 3 frascos verdes por kit. Erro da A: 21 é divisor comum, mas não é o máximo divisor comum; erro da B: 84 divide 84, mas não divide 126 exatamente (haveria sobra); erro da D: 252 é o MMC(84, 126), representando um múltiplo comum, e não um divisor das quantidades.
 
 ### Questão 2
 
@@ -90,34 +90,34 @@ MDC divide quantidades em partes iguais máximas sem sobra; MMC calcula reencont
 
 [Autoral] Uma coordenação de endemias recebeu 120 tubos de ensaio plásticos e 180 etiquetas de identificação adesivas e deseja organizá-los em caixas fechadas com a mesma quantidade de itens em cada caixa, sem misturar tubos com etiquetas na mesma caixa, sem sobra e de modo que cada caixa tenha a MAIOR capacidade possível. Quantas caixas serão formadas ao todo?
 
-- A) 5 caixas ao todo (2 caixas de tubos e 3 caixas de etiquetas, contendo 60 itens em cada caixa).
-- B) 60 caixas ao todo.
-- C) 300 caixas ao todo.
-- D) 12 caixas ao todo.
+- A) 60 caixas ao todo.
+- B) 300 caixas ao todo.
+- C) 12 caixas ao todo.
+- D) 5 caixas ao todo (2 caixas de tubos e 3 caixas de etiquetas, contendo 60 itens em cada caixa).
 
-**Gabarito: A.** Gabarito: A. A maior capacidade de cada caixa corresponde ao MDC(120, 180). Fatorando: 120 = 2³ × 3 × 5 e 180 = 2² × 3² × 5. O MDC é 2² × 3 × 5 = 60 itens por caixa. O total de caixas formadas será: 120 ÷ 60 = 2 caixas de tubos de ensaio e 180 ÷ 60 = 3 caixas de etiquetas adesivas, totalizando 2 + 3 = 5 caixas. Erro da B: 60 é a quantidade de itens por caixa (capacidade), e não a quantidade de caixas formadas; erro da C: 300 é a soma simples dos itens (120 + 180); erro da D: 12 resulta de dividir 60 por 5 ou decomposição incompleta.
+**Gabarito: D.** Gabarito: D. A maior capacidade de cada caixa corresponde ao MDC(120, 180). Fatorando: 120 = 2³ × 3 × 5 e 180 = 2² × 3² × 5. O MDC é 2² × 3 × 5 = 60 itens por caixa. O total de caixas formadas será: 120 ÷ 60 = 2 caixas de tubos de ensaio e 180 ÷ 60 = 3 caixas de etiquetas adesivas, totalizando 2 + 3 = 5 caixas. Erro da A: 60 é a quantidade de itens por caixa (capacidade), e não a quantidade de caixas formadas; erro da B: 300 é a soma simples dos itens (120 + 180); erro da C: 12 resulta de dividir 60 por 5 ou decomposição incompleta.
 
 ### Questão 4
 
 [Autoral] Sabendo que o número natural $N = 2^3 \times 3^1 \times 5^2 = 600$ representa o total de residências cadastradas em determinado setor sanitário, quantos divisores naturais positivos possui o número 600?
 
-- A) 24 divisores naturais positivos.
-- B) 6 divisores naturais positivos.
+- A) 6 divisores naturais positivos.
+- B) 24 divisores naturais positivos.
 - C) 10 divisores naturais positivos.
 - D) 30 divisores naturais positivos.
 
-**Gabarito: A.** Gabarito: A. Pelo teorema do número de divisores de um número natural decomposto em fatores primos N = p₁ᵃ · p₂ᵇ · p₃ᶜ, a quantidade de divisores positivos é D(N) = (a + 1)(b + 1)(c + 1). Para 600 = 2³ × 3¹ × 5², temos: (3 + 1) × (1 + 1) × (2 + 1) = 4 × 2 × 3 = 24 divisores. Erro da B: resulta de multiplicar diretamente os expoentes (3 × 1 × 2 = 6) sem somar 1 a cada um; erro da C: 10 equivale à soma dos fatores primos ou expoentes; erro da D: erro aritmético na multiplicação dos fatores incrementados.
+**Gabarito: B.** Gabarito: B. Pelo teorema do número de divisores de um número natural decomposto em fatores primos N = p₁ᵃ · p₂ᵇ · p₃ᶜ, a quantidade de divisores positivos é D(N) = (a + 1)(b + 1)(c + 1). Para 600 = 2³ × 3¹ × 5², temos: (3 + 1) × (1 + 1) × (2 + 1) = 4 × 2 × 3 = 24 divisores. Erro da A: resulta de multiplicar diretamente os expoentes (3 × 1 × 2 = 6) sem somar 1 a cada um; erro da C: 10 equivale à soma dos fatores primos ou expoentes; erro da D: erro aritmético na multiplicação dos fatores incrementados.
 
 ### Questão 5
 
 [Autoral] Em relação aos conjuntos numéricos e à representação de números decimais, assinale a afirmativa CORRETA:
 
-- A) A dízima periódica composta $1,2444\dots$ é um número racional (pertencente a $\mathbb{Q}$) cuja fração geratriz irredutível é $\frac{56}{45}$.
-- B) O número 1 é classificado como número primo por possuir apenas o divisor 1.
-- C) O valor da expressão numérica $-3^2 + (-3)^2$ é igual a 18.
+- A) O número 1 é classificado como número primo por possuir apenas o divisor 1.
+- B) O valor da expressão numérica $-3^2 + (-3)^2$ é igual a 18.
+- C) A dízima periódica composta $1,2444\dots$ é um número racional (pertencente a $\mathbb{Q}$) cuja fração geratriz irredutível é $\frac{56}{45}$.
 - D) Toda dízima com infinitas casas decimais é obrigatoriamente um número irracional (pertencente a $\mathbb{I}$).
 
-**Gabarito: A.** Gabarito: A. Toda dízima periódica é racional. Para encontrar a fração geratriz de 1,2444...: seja x = 1,2444... Logo, 10x = 12,444... e 100x = 124,444... Subtraindo: 100x - 10x = 124 - 12 => 90x = 112 => x = 112/90 = 56/45. Erro da B: 1 não é primo (números primos exigem exatamente dois divisores positivos distintos); erro da C: -3² = -9 (a base da potência é apenas 3) e (-3)² = +9, logo -9 + 9 = 0 (e não 18); erro da D: dízimas periódicas possuem infinitas casas e são números racionais (pertencem a Q).
+**Gabarito: C.** Gabarito: C. Toda dízima periódica é racional. Para encontrar a fração geratriz de 1,2444...: seja x = 1,2444... Logo, 10x = 12,444... e 100x = 124,444... Subtraindo: 100x - 10x = 124 - 12 => 90x = 112 => x = 112/90 = 56/45. Erro da A: 1 não é primo (números primos exigem exatamente dois divisores positivos distintos); erro da B: -3² = -9 (a base da potência é apenas 3) e (-3)² = +9, logo -9 + 9 = 0 (e não 18); erro da D: dízimas periódicas possuem infinitas casas e são números racionais (pertencem a Q).
 
 ## Flashcards
 

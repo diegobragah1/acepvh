@@ -38,22 +38,17 @@ No controle químico de criadouros de mosquitos vetores (*Aedes aegypti*), o ACE
    $$V = 3,14 \times 1^2 \times 1,5 = 4,71\text{ m}^3 = 4.710\text{ litros}$$
 
 ### 5. DOSAGEM DE LARVICIDAS EM GRAMAS E PARTES POR MILHÃO (PPM)
-A concentração de larvicidas e produtos saneantes é expressa em partes por milhão (ppm):
-- **Equivalência Física**: $1\text{ ppm} = 1\text{ mg de princípio ativo por litro de água} = 1\text{ g/m}^3$.
-- **Cálculo da Massa de Larvicida**:
-  $$\text{Dose em gramas (g)} = \text{Volume útil (m}^3\text{)} \times \text{Concentração exigida (g/m}^3\text{)}$$
-  *Exemplo*: Tratar um reservatório com volume de $3,5\text{ m}^3$ de água na dosagem recomendada pelo Ministério da Saúde de $1\text{ ppm}$ ($1\text{ g/m}^3$):
-  $$\text{Massa} = 3,5\text{ m}^3 \times 1\text{ g/m}^3 = 3,5\text{ gramas de larvicida}$$
+Em exercícios de conversão, 1 mg/L equivale a 1 g/m³. Uma proporção em massa expressa em ppm depende da densidade para ser convertida em massa por volume.
 
 ## Resumo de revisão
 
-Fatores métricos dependem da dimensão (10 em 1D, 100 em 2D, 1000 em 3D). 1 m³ = 1000 L; 1 dm³ = 1 L; 1 cm³ = 1 mL. 1 ppm = 1 mg/L = 1 g/m³. No cilindro, o raio é a metade do diâmetro.
+Fatores métricos dependem da dimensão (10 em 1D, 100 em 2D, 1000 em 3D). 1 m³ = 1000 L; 1 dm³ = 1 L; 1 cm³ = 1 mL. 1 mg/L = 1 g/m³. No cilindro, o raio é a metade do diâmetro.
 
 | Grandeza / Geometria | Fórmula de Volume e Conversão | Exemplo Prático de Campo | Erro Frequente na Prova |
 | --- | --- | --- | --- |
 | **Depósito Retangular (Paralelepípedo)** | $V = c \times l \times h$ (em metros). Capacidade $= V \times 1.000\text{ L}$. | Caixa de $1,2\text{m} \times 0,8\text{m} \times 0,5\text{m} = 0,48\text{m}^3 = 480\text{L}$. | Multiplicar metros por centímetros sem uniformizar a unidade antes. |
 | **Depósito Cilíndrico (Tambor/Cisterna)** | $V = \pi \cdot r^2 \cdot h = \pi \cdot (D/2)^2 \cdot h$. | Diâmetro $2\text{m} \implies r=1\text{m}$; com $h=1,5\text{m} \implies 4,71\text{m}^3 = 4.710\text{L}$. | Usar o diâmetro no lugar do raio, quadruplicando o volume final. |
-| **Dosagem de Larvicida (ppm $\leftrightarrow$ g)** | $1\text{ ppm} = 1\text{ mg/L} = 1\text{ g/m}^3$. $\text{Dose(g)} = V(\text{m}^3) \times \text{ppm}$. | Tratar $3,5\text{m}^3$ a $1\text{ ppm} \implies 3,5\text{ g}$ de produto comercial. | Confundir concentração em mg/L com g/L (erro de fator 1.000). |
+| **Conversão de concentração** | 1 mg/L = 1 g/m³. | Compare as unidades antes de multiplicar uma concentração por um volume. | Não confunda mg/L com g/L. |
 | **Tempo Decimal $\to$ Horas e Minutos** | Multiplicar a parte decimal por 60 minutos. | $3,4\text{ h} = 3\text{ h} + (0,4 \times 60) = \mathbf{3\text{ h } 24\text{ min}}$. | Ler $3,4\text{ horas}$ como *"3 horas e 40 minutos"*. |
 
 ## Exercícios autorais comentados
@@ -62,16 +57,16 @@ Fatores métricos dependem da dimensão (10 em 1D, 100 em 2D, 1000 em 3D). 1 m³
 
 [Autoral] Um Agente de Combate às Endemias inspeciona um depósito retangular (caixa-d'água de alvenaria) com medidas internas de 1,2 metro de comprimento, 80 centímetros de largura e 50 centímetros de altura útil. Qual é a capacidade máxima desse reservatório em litros?
 
-- A) 480 litros.
-- B) 48 litros.
+- A) 48 litros.
+- B) 480 litros.
 - C) 4.800 litros.
 - D) 480.000 litros.
 
-**Gabarito: A.** Gabarito: A. Uniformizando as unidades para metros: comprimento = 1,2 m; largura = 80 cm = 0,8 m; altura = 50 cm = 0,5 m. O volume interno em metros cúbicos é: V = c × l × h = 1,2 × 0,8 × 0,5 = 0,48 m³. Como 1 m³ equivale exatamente a 1.000 litros, a capacidade é 0,48 × 1.000 = 480 litros. Erro da B: erra a conversão multiplicando por 100 em vez de 1.000; erro da C: multiplica por 10.000 por equívoco de casas decimais; erro da D: expressa em centímetros cúbicos ou mililitros (480.000 cm³ = 480 L).
+**Gabarito: B.** Gabarito: B. Uniformizando as unidades para metros: comprimento = 1,2 m; largura = 80 cm = 0,8 m; altura = 50 cm = 0,5 m. O volume interno em metros cúbicos é: V = c × l × h = 1,2 × 0,8 × 0,5 = 0,48 m³. Como 1 m³ equivale exatamente a 1.000 litros, a capacidade é 0,48 × 1.000 = 480 litros. Erro da A: erra a conversão multiplicando por 100 em vez de 1.000; erro da C: multiplica por 10.000 por equívoco de casas decimais; erro da D: expressa em centímetros cúbicos ou mililitros (480.000 cm³ = 480 L).
 
 ### Questão 2
 
-[Autoral] Um tambor metálico cilíndrico vertical (criadouro de Aedes aegypti) possui diâmetro interno de 2 metros e altura de água de 1,5 metro (adote $\pi = 3,14$). Qual é o volume de água contido nesse depósito em metros cúbicos e sua respectiva capacidade em litros?
+[Autoral] Um tambor metálico cilíndrico vertical (criadouro de Aedes aegypti) possui diâmetro interno de 2 metros e altura de água de 1,5 metro (adote $\pi = 3,14$). Qual é o volume de água contido nesse depósito em metros cúbicos e qual é esse mesmo volume em litros?
 
 - A) $4,71\text{ m}^3$ e $4.710\text{ litros}$.
 - B) $9,42\text{ m}^3$ e $9.420\text{ litros}$.
@@ -82,36 +77,36 @@ Fatores métricos dependem da dimensão (10 em 1D, 100 em 2D, 1000 em 3D). 1 m³
 
 ### Questão 3
 
-[Autoral] Um larvicida granulado deve ser aplicado na dosagem recomendada pelo Ministério da Saúde de $1\text{ ppm}$ ($1\text{ parte por milhão} = 1\text{ mg/L} = 1\text{ g/m}^3$) de produto comercial por volume de água tratada. Se um ACE precisa tratar uma cisterna com volume útil de $3,5\text{ m}^3$ de água, qual massa de larvicida em gramas deverá ser dosada?
+[Autoral] Num exercício de conversão, uma solução fictícia contém 1 mg de soluto por litro. Qual é a massa de soluto em 3,5 m³ dessa solução?
 
-- A) $3,5\text{ gramas}$.
-- B) $35\text{ gramas}$.
-- C) $0,35\text{ grama}$.
-- D) $350\text{ gramas}$.
+- A) $35\text{ gramas}$.
+- B) $0,35\text{ grama}$.
+- C) $350\text{ gramas}$.
+- D) $3,5\text{ gramas}$.
 
-**Gabarito: A.** Gabarito: A. Pela equivalência de grandezas físicas: 1 ppm equivale a 1 mg de produto por litro de água, o que corresponde a 1.000 mg por 1.000 litros, isto é, exatamente 1 g por metro cúbico (1 g/m³). Para um volume de 3,5 m³ à concentração de 1 g/m³, a massa necessária de larvicida é: 3,5 m³ × 1 g/m³ = 3,5 gramas. Erro da B: multiplica por 10 por confusão de conversão de unidades; erro da C: divide por 10 indevidamente; erro da D: confunde gramas com decigramas ou aplica fator 100.
+**Gabarito: D.** Gabarito: D. 3,5 m³ são 3.500 L. A 1 mg/L, são 3.500 mg, ou 3,5 g. As demais alternativas usam fatores de conversão incorretos.
 
 ### Questão 4
 
 [Autoral] Em uma missão de campo em comunidade ribeirinha de Porto Velho, um ACE registrou no boletim que a viagem fluvial de ida e volta durou exatas $3,4\text{ horas}$. Ao converter esse tempo decimal para horas e minutos do sistema sexagesimal, obtém-se:
 
-- A) 3 horas e 24 minutos.
-- B) 3 horas e 40 minutos.
+- A) 3 horas e 40 minutos.
+- B) 3 horas e 24 minutos.
 - C) 3 horas e 4 minutos.
 - D) 204 minutos ou 3 horas e 44 minutos.
 
-**Gabarito: A.** Gabarito: A. No sistema sexagesimal, a hora possui 60 minutos. A parte inteira é de 3 horas. A fração decimal de 0,4 hora deve ser multiplicada por 60 para obter os minutos correspondentes: 0,4 × 60 = 24 minutos. Portanto, 3,4 horas = 3 horas e 24 minutos. Erro da B: erro comum de interpretar a casa decimal 0,4 como 40 minutos (confundindo base 10 com base 60); erro da C: lê diretamente o algarismo 4 como 4 minutos; erro da D: 3,4 h equivale a 204 minutos, mas 204 min são 3 h e 24 min, e não 3 h e 44 min.
+**Gabarito: B.** Gabarito: B. No sistema sexagesimal, a hora possui 60 minutos. A parte inteira é de 3 horas. A fração decimal de 0,4 hora deve ser multiplicada por 60 para obter os minutos correspondentes: 0,4 × 60 = 24 minutos. Portanto, 3,4 horas = 3 horas e 24 minutos. Erro da A: erro comum de interpretar a casa decimal 0,4 como 40 minutos (confundindo base 10 com base 60); erro da C: lê diretamente o algarismo 4 como 4 minutos; erro da D: 3,4 h equivale a 204 minutos, mas 204 min são 3 h e 24 min, e não 3 h e 44 min.
 
 ### Questão 5
 
 [Autoral] Em uma planta cartográfica de reconhecimento geográfico do município desenhada na escala $1:2.000$, a distância linear medida entre duas residências é de $3\text{ cm}$. A distância real correspondente no terreno é de:
 
-- A) 60 metros.
-- B) 6 metros.
-- C) 600 metros.
+- A) 6 metros.
+- B) 600 metros.
+- C) 60 metros.
 - D) 6.000 metros.
 
-**Gabarito: A.** Gabarito: A. Pela definição de escala linear E = d / D, onde 1 : 2.000 significa que cada 1 cm no mapa representa 2.000 cm no terreno. Para 3 cm: D = 3 × 2.000 = 6.000 cm. Como 1 metro tem 100 cm, divide-se por 100: 6.000 ÷ 100 = 60 metros. Erro da B: divide por 1.000 por engano; erro da C: divide por 10; erro da D: esquece de converter centímetros em metros, mantendo o valor numérico em centímetros.
+**Gabarito: C.** Gabarito: C. Pela definição de escala linear E = d / D, onde 1 : 2.000 significa que cada 1 cm no mapa representa 2.000 cm no terreno. Para 3 cm: D = 3 × 2.000 = 6.000 cm. Como 1 metro tem 100 cm, divide-se por 100: 6.000 ÷ 100 = 60 metros. Erro da A: divide por 1.000 por engano; erro da B: divide por 10; erro da D: esquece de converter centímetros em metros, mantendo o valor numérico em centímetros.
 
 ## Flashcards
 
@@ -123,9 +118,9 @@ Fatores métricos dependem da dimensão (10 em 1D, 100 em 2D, 1000 em 3D). 1 m³
 
 Calcula-se o raio r = D / 2 e aplica-se a fórmula do volume: V = π · r² · h = π · (D/2)² · h. Multiplica-se o resultado em m³ por 1.000 para obter litros.
 
-**Quanto vale a concentração de 1 ppm de larvicida em gramas por metro cúbico?**
+**Quanto vale 1 mg/L em gramas por metro cúbico?**
 
-1 ppm (uma parte por milhão) equivale a 1 mg por litro, o que corresponde exatamente a 1 g por metro cúbico (1 g/m³).
+1 mg/L equivale a 1.000 mg/m³, ou 1 g/m³.
 
 ## Referências de consulta
 

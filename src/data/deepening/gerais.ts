@@ -2,8 +2,8 @@ import type { DeepeningEntry } from './types';
 
 const ibge = {
   title: 'IBGE — Panorama do Censo 2022 em Porto Velho',
-  url: 'https://cidades.ibge.gov.br/brasil/ro/porto-velho/panorama',
-  section: 'População residente (460.434 hab.), área territorial (34.090,952 km²), densidade e PIB municipal.'
+  url: 'https://www.ibge.gov.br/cidades-e-estados/ro/porto-velho.html',
+  section: 'População residente (460.434 hab.), área territorial (34.090,463 km² (2025)), densidade e PIB municipal.'
 };
 
 export const gerais: DeepeningEntry[] = [
@@ -13,8 +13,8 @@ export const gerais: DeepeningEntry[] = [
     theory: String.raw`### 1. Extremos Hidrológicos Históricos do Rio Madeira: Seca de 2024 vs Cheia de 2014
 O regime hidrológico do Rio Madeira em Porto Velho apresentou nos últimos anos oscilações extremas que entraram para a história climatológica do Brasil:
 - **Cheia Centenária Histórica de 2014**: em abril de 2014, o Rio Madeira atingiu a cota máxima histórica de **19,74 metros** na estação fluviométrica oficial de Porto Velho, provocando inundações severas em bairros ribeirinhos e centrais (Bairro da Balsa, Triângulo, Panair, Cai N'água), submergindo trechos da rodovia federal BR-364 no sentido Acre e exigindo estado de calamidade pública.
-- **Seca Severa de 2023**: em outubro de 2023, o rio registrou a marca histórica de **1,10 metro**, gerando o primeiro grande alerta de colapso de navegabilidade.
-- **Seca Histórica Recorde Absoluta de 2024**: em **23 de setembro de 2024**, o nível do Rio Madeira atingiu a cota mínima absoluta de **25 centímetros** na régua oficial monitorada pela Agência Nacional de Águas (ANA) e pelo Serviço Geológico do Brasil (SGB/CPRM), chegando a um repique de **19 centímetros** em outubro de 2024 — a menor marca registrada em mais de 50 anos de medições oficiais da bacia.
+- **Seca Severa de 2023**: em 5 de novembro de 2023, a estação Porto Velho registrou o mínimo anual de **1,10 metro**, gerando o primeiro grande alerta de colapso de navegabilidade.
+- **Seca de 2024**: em **11 de outubro de 2024**, a estação Porto Velho registrou **19 centímetros**, o mínimo anual segundo o SGB.
 - **Repercussões Socioeconômicas e Sanitárias Imediatas**:
   * Paralisação parcial e interrupção do tráfego de comboios de barcaças de grãos na **Hidrovia do Madeira** (um dos principais eixos do Corredor Logístico do Arco Norte rumo a Itacoatiara/AM e Santarém/PA);
   * Isolamento hidroviário dos distritos ribeirinhos do **Baixo Madeira** (como São Carlos, Nazaré, Calama e Demarcação), com embarcações escolares e de saúde encalhando em bancos de areia;
@@ -34,8 +34,9 @@ A realização da 30ª Conferência das Nações Unidas sobre Mudança do Clima 
 
 ### 4. Reforma Tributária (Emenda Constitucional nº 132/2023) e o Novo Regime Fiscal
 A EC 132/2023 reformulou a tributação sobre o consumo no Brasil com a criação do **IVA Dual**:
-- **CBS (Contribuição sobre Bens e Serviços)**: de competência privativa da União (federal), substituindo o PIS e a Cofins (e incorporando gradualmente o IPI);
-- **IBS (Imposto sobre Bens e Serviços)**: de competência compartilhada entre Estados e Municípios, unificando o ICMS estadual e o ISS municipal;
+- **CBS (Contribuição sobre Bens e Serviços)**: de competência privativa da União (federal), substituindo o PIS e a Cofins;
+- **IBS (Imposto sobre Bens e Serviços)**: de competência compartilhada entre Estados, Distrito Federal e Municípios, unificando o ICMS estadual e o ISS municipal;
+- **IPI na transição**: o ADCT prevê alíquotas zero em 2027, com ressalva para produtos com industrialização incentivada na Zona Franca de Manaus, conforme critérios legais.
 - **Princípio do Destino**: o tributo arrecadado passa a pertencer ao Estado e ao Município onde a mercadoria ou o serviço é efetivamente consumido, acabando com a guerra fiscal entre entes federativos;
 - **Imposto Seletivo (IS)**: tributo federal de caráter extrafiscal ("imposto do pecado"), incidente sobre bens e serviços prejudiciais à saúde humana (cigarros, bebidas alcoólicas) ou ao meio ambiente;
 - **Cesta Básica Nacional de Alimentos**: isenção total (alíquota zero) para itens essenciais da alimentação;
@@ -43,20 +44,20 @@ A EC 132/2023 reformulou a tributação sobre o consumo no Brasil com a criaçã
 
 ### 5. Logística e Dinâmica Econômica de Rondônia
 Porto Velho consolida-se como polo geoeconômico de Rondônia ao integrar a rodovia federal **BR-364** à **Hidrovia do Rio Madeira**, operando como nó central de escoamento da produção agropecuária (soja, milho, carne bovina, café robusta amazônico e piscicultura) em direção aos portos exportadores do Arco Norte.`,
-    summary: String.raw`Rio Madeira: cheia histórica de 2014 (19,74 m) e seca histórica recorde de 2024 (25 cm em set/2024 e 19 cm em out/2024). Queimadas geraram PM2,5 > 300 µg/m³, sobrecarregando a rede da SEMUSA. Mitigação combate as causas do aquecimento; Adaptação ajusta a saúde e as cidades aos impactos. EC 132/2023 criou o IVA Dual (CBS federal e IBS subnacional).
+    summary: String.raw`Rio Madeira: cheia histórica de 2014 (19,74 m) e seca histórica recorde de 2024 (19 cm em 11/10/2024 na estação Porto Velho). Queimadas geraram PM2,5 > 300 µg/m³, sobrecarregando a rede da SEMUSA. Mitigação combate as causas do aquecimento; Adaptação ajusta a saúde e as cidades aos impactos. EC 132/2023 criou o IVA Dual (CBS federal e IBS subnacional).
 
 | Fenômeno / Marco Recente | Dados Oficiais e Parâmetros | Repercussão em Porto Velho / Rondônia | Ponto Crítico para a Banca IBGP |
 | --- | --- | --- | --- |
 | **Cheia Histórica de 2014** | Cota recorde de **19,74 metros** na régua de Porto Velho (abril de 2014). | Alagamento de bairros da orla, interdição da BR-364 sentido Acre e isolamento terrestre. | Contrastar com a seca histórica recorde de 2024. |
-| **Seca Histórica de 2024** | Cota mínima absoluta de **25 cm** em 23/09/2024 (repique de 19 cm em out/2024). | Restrição de barcaças na Hidrovia do Madeira, isolamento fluvial do Baixo Madeira e redução de geração nas UHEs. | A menor marca fluvial em mais de 50 anos de medições oficiais da ANA/SGB. |
+| **Seca Histórica de 2024** | Cota mínima de **19 cm** na estação Porto Velho em 11/10/2024. | Restrição de barcaças na Hidrovia do Madeira, isolamento fluvial do Baixo Madeira e redução de geração nas UHEs. | Mínimo anual na estação Porto Velho, segundo o SGB. |
 | **Crise de Queimadas e $PM_{2,5}$** | Partículas finas ultrapassando **$300\ \mu\text{g/m}^3$** (limite OMS: $15\ \mu\text{g/m}^3$). | Sobrecarga de urgências na SEMUSA (UPAs Sul/Leste/Jaci) por asma e bronquite em crianças/idosos. | O $PM_{2,5}$ tem diâmetro $< 2,5\ \mu\text{m}$, penetrando nos alvéolos pulmonares e corrente sanguínea. |
 | **Mitigação vs Adaptação (COP30)** | Belém/PA sediou a conferência do clima em novembro de 2025. | Estruturação de planos de contingência sanitária do SUS para seca e inundação extrema. | **Mitigação** reduz emissões (causa); **Adaptação** protege a saúde pública dos impactos (efeito). |
-| **Reforma Tributária (EC 132/2023)** | Modelo do **IVA Dual**: **CBS** (União) + **IBS** (Estados e Municípios). | IBS unifica ICMS e ISS com arrecadação destinada ao município consumidor. | O Imposto Seletivo ("pecado") taxa itens prejudiciais à saúde/ambiente. |`,
+| **Reforma Tributária (EC 132/2023)** | Modelo do **IVA Dual**: **CBS** (União) + **IBS** (Estados, Distrito Federal e Municípios). | IBS unifica ICMS e ISS com arrecadação destinada ao município consumidor. | O Imposto Seletivo ("pecado") taxa itens prejudiciais à saúde/ambiente. |`,
     questions: [
       {
         q: '[Autoral] Em relação aos extremos hidrológicos registrados no Rio Madeira no município de Porto Velho nos anos recentes e suas consequências socioeconômicas e sanitárias, assinale a afirmativa CORRETA:',
         options: [
-          'Em setembro de 2024, o Rio Madeira registrou a menor cota de sua série histórica oficial em Porto Velho, marcando 25 cm na régua da estação fluviométrica, o que restringiu o tráfego de comboios na Hidrovia do Madeira e isolou distritos fluviais do Baixo Madeira.',
+          'Em 11 de outubro de 2024, a estação Porto Velho registrou 19 cm, a cota mínima anual do Rio Madeira nesse ponto, conforme o SGB.',
           'O Rio Madeira manteve-se com nível estável e superior a 20 metros em todos os meses de 2023 e 2024, sem impacto sobre a navegação.',
           'A seca histórica do Rio Madeira permitiu o acesso rodoviário pavimentado imediato a distritos exclusivamente fluviais como Calama e Nazaré.',
           'As usinas hidrelétricas de Santo Antônio e Jirau operaram com aumento quádruplo de geração elétrica devido à estiagem prolongada.'
@@ -64,65 +65,65 @@ Porto Velho consolida-se como polo geoeconômico de Rondônia ao integrar a rodo
         ans: 0,
         difficulty: 'Fácil',
         questionType: 'Atualidades Regionais',
-        comment: 'Gabarito: A. Em 23 de setembro de 2024, o Rio Madeira atingiu a cota mínima histórica de 25 cm no porto de Porto Velho (superando o recorde anterior de 1,10 m de outubro de 2023 e atingindo repique de 19 cm em outubro de 2024), paralisando barcaças na hidrovia e isolando comunidades ribeirinhas do Baixo Madeira. Erro da B: a cota de 19,74 m foi registrada na cheia de 2014, enquanto 2023-2024 registraram secas recordes; erro da C: Calama e Nazaré não possuem acesso rodoviário, dependendo da navegação fluvial; erro da D: as usinas a fio d\'água reduziram sua capacidade de geração de energia devido à baixa vazão do rio.'
+        comment: 'Gabarito: A. O relatório do SGB registra o mínimo de 19 cm em 11/10/2024 na estação Porto Velho. Erro da B: a cota de 19,74 m foi registrada na cheia de 2014, enquanto 2023-2024 registraram secas recordes; erro da C: Calama e Nazaré não possuem acesso rodoviário, dependendo da navegação fluvial; erro da D: as usinas a fio d\'água reduziram sua capacidade de geração de energia devido à baixa vazão do rio.'
       },
       {
         q: '[Autoral] Durante o segundo semestre de 2024, Porto Velho enfrentou severa crise de poluição atmosférica decorrente de queimadas florestais na Amazônia. Sobre os impactos desse fenômeno na saúde pública e na rede municipal de saúde (SEMUSA), é CORRETO afirmar:',
         options: [
+          'A recomendação técnica da Secretaria Municipal de Saúde foi a prática intensiva de maratonas ao ar livre ao meio-dia sob fumaça.',
           'A concentração de material particulado fino ($PM_{2,5}$) superou 300 $\\mu\\text{g/m}^3$, provocando sobrecarga nas UPAs e UBSs por crises respiratórias agudas (asma, bronquite e pneumonia), especialmente entre crianças e idosos.',
           'A fumaça florestal atuou como broncodilatador benéfico e reduziu a zero as internações por síndromes respiratórias agudas na capital.',
-          'As partículas $PM_{2,5}$ não penetram nos pulmões por possuírem diâmetro aerodinâmico superior a 50 micrômetros.',
-          'A recomendação técnica da Secretaria Municipal de Saúde foi a prática intensiva de maratonas ao ar livre ao meio-dia sob fumaça.'
+          'As partículas $PM_{2,5}$ não penetram nos pulmões por possuírem diâmetro aerodinâmico superior a 50 micrômetros.'
         ],
-        ans: 0,
+        ans: 1,
         difficulty: 'Intermediário',
         questionType: 'Atualidades e Saúde',
-        comment: 'Gabarito: A. As queimadas de 2024 elevaram os níveis de PM2,5 a patamares dezenas de vezes superiores ao limite diário recomendado pela OMS (15 µg/m³), causando intoxicação e sobrecarga na rede de urgência e emergência da SEMUSA. Erro da B: fumaça é altamente tóxica e agrava patologias respiratórias; erro da C: PM2,5 possui diâmetro inferior a 2,5 micrômetros, penetrando diretamente nos alvéolos pulmonares e na corrente sanguínea; erro da D: a recomendação formal foi suspender exercícios ao ar livre e intensificar hidratação.'
+        comment: 'Gabarito: B. As queimadas de 2024 elevaram os níveis de PM2,5 a patamares dezenas de vezes superiores ao limite diário recomendado pela OMS (15 µg/m³), causando intoxicação e sobrecarga na rede de urgência e emergência da SEMUSA. Erro da C: fumaça é altamente tóxica e agrava patologias respiratórias; erro da D: PM2,5 possui diâmetro inferior a 2,5 micrômetros, penetrando diretamente nos alvéolos pulmonares e na corrente sanguínea; erro da A: a recomendação formal foi suspender exercícios ao ar livre e intensificar hidratação.'
       },
       {
         q: '[Autoral] No âmbito das discussões sobre mudanças climáticas e da realização da COP30 em Belém/PA em novembro de 2025, diferenciam-se os conceitos de mitigação e adaptação. No planejamento da vigilância em saúde ambiental, constitui medida típica de ADAPTAÇÃO climática:',
         options: [
-          'Estruturar planos de contingência locais para garantir água potável e assistência do ACE a comunidades ribeirinhas vulneráveis durante secas e enchentes extremas.',
-          'Substituir combustíveis fósseis por energia solar em indústrias automobilísticas na Europa para diminuir as emissões globais de carbono.',
           'Desativar as estações de monitoramento hidrológico da bacia amazônica para reduzir os gastos públicos com sensores fluviais.',
-          'Negociar créditos de carbono florestais em bolsas de valores internacionais.'
+          'Negociar créditos de carbono florestais em bolsas de valores internacionais.',
+          'Estruturar planos de contingência locais para garantir água potável e assistência do ACE a comunidades ribeirinhas vulneráveis durante secas e enchentes extremas.',
+          'Substituir combustíveis fósseis por energia solar em indústrias automobilísticas na Europa para diminuir as emissões globais de carbono.'
         ],
-        ans: 0,
+        ans: 2,
         difficulty: 'Intermediário',
         questionType: 'Caso Prático ACE',
-        comment: 'Gabarito: A. Adaptação climática consiste em preparar as comunidades, os serviços de saúde e a infraestrutura urbana para resistir e responder aos impactos de eventos climáticos já em curso. Erro da B: reduzir emissões de gases de efeito estufa é a definição de Mitigação; erro da C: desativar monitoramento amplia a vulnerabilidade da população; erro da D: créditos de carbono integram mecanismos econômicos de mitigação de emissões.'
+        comment: 'Gabarito: C. Adaptação climática consiste em preparar as comunidades, os serviços de saúde e a infraestrutura urbana para resistir e responder aos impactos de eventos climáticos já em curso. Erro da D: reduzir emissões de gases de efeito estufa é a definição de Mitigação; erro da A: desativar monitoramento amplia a vulnerabilidade da população; erro da B: créditos de carbono integram mecanismos econômicos de mitigação de emissões.'
       },
       {
-        q: '[Autoral] A Emenda Constitucional nº 132/2023 instituiu a Reforma Tributária do consumo no Brasil, criando o modelo do Imposto sobre Valor Agregado (IVA) Dual. De acordo com o novo texto constitucional, o tributo de competência compartilhada entre Estados e Municípios que substituirá o ICMS e o ISS é denominado:',
+        q: '[Autoral] A Emenda Constitucional nº 132/2023 instituiu a Reforma Tributária do consumo no Brasil, criando o modelo do Imposto sobre Valor Agregado (IVA) Dual. De acordo com o novo texto constitucional, o tributo de competência compartilhada entre Estados, Distrito Federal e Municípios que substituirá o ICMS e o ISS é denominado:',
         options: [
-          'IBS (Imposto sobre Bens e Serviços).',
           'CBS (Contribuição sobre Bens e Serviços).',
           'Imposto Seletivo (IS).',
-          'IPVA Náutico Distrital.'
+          'IPVA Náutico Distrital.',
+          'IBS (Imposto sobre Bens e Serviços).'
         ],
-        ans: 0,
+        ans: 3,
         difficulty: 'Intermediário',
         questionType: 'Legislação e Economia',
-        comment: 'Gabarito: A. No IVA Dual da EC 132/2023, o IBS (Imposto sobre Bens e Serviços) é subnacional (Estados e Municípios), unificando ICMS e ISS com cobrança no destino. A CBS (Contribuição sobre Bens e Serviços) é de competência da União (federal), substituindo PIS e Cofins. O Imposto Seletivo incide sobre bens prejudiciais à saúde ou ao meio ambiente. Erro da B: CBS é federal; erro da C: Imposto Seletivo é tributo federal extrafiscal; erro da D: não é o substituto do ICMS/ISS.'
+        comment: 'Gabarito: D. No IVA Dual da EC 132/2023, o IBS (Imposto sobre Bens e Serviços) é subnacional (Estados, Distrito Federal e Municípios), unificando ICMS e ISS com cobrança no destino. A CBS (Contribuição sobre Bens e Serviços) é de competência da União (federal), substituindo PIS e Cofins. O Imposto Seletivo incide sobre bens prejudiciais à saúde ou ao meio ambiente. Erro da A: CBS é federal; erro da B: Imposto Seletivo é tributo federal extrafiscal; erro da C: não é o substituto do ICMS/ISS.'
       },
       {
         q: '[Autoral] Em relação à economia do Estado de Rondônia e ao papel logístico de Porto Velho no cenário recente dos últimos 5 anos, assinale a afirmativa CORRETA:',
         options: [
+          'O Estado de Rondônia não possui rebanho bovino e importa carne vermelha de outros continentes.',
           'Porto Velho atua como elo logístico estratégico integrando o transporte rodoviário pela BR-364 à Hidrovia do Madeira, escoando safras de grãos de Rondônia e Mato Grosso pelo Corredor do Arco Norte.',
           'Rondônia deixou de produzir café e cacau para dedicar 100% de seu território à extração de carvão mineral subterrâneo.',
-          'O Porto Organizado de Porto Velho opera exclusivamente com submarinos nucleares que navegam até os Andes bolivianos.',
-          'O Estado de Rondônia não possui rebanho bovino e importa carne vermelha de outros continentes.'
+          'O Porto Organizado de Porto Velho opera exclusivamente com submarinos nucleares que navegam até os Andes bolivianos.'
         ],
-        ans: 0,
+        ans: 1,
         difficulty: 'Fácil',
         questionType: 'Geografia Econômica',
-        comment: 'Gabarito: A. Porto Velho articula o modal rodoviário (BR-364) ao hidroviário (Hidrovia do Madeira rumo aos portos de Itacoatiara e Santarém), compondo o Arco Norte de exportação do agronegócio. Erro da B: Rondônia destaca-se na produção de café robusta amazônico e cacau, sem extração de carvão mineral; erro da C: o porto opera comboios de barcaças fluviais; erro da D: Rondônia possui um dos maiores rebanhos bovinos do país com certificação de área livre de febre aftosa.'
+        comment: 'Gabarito: B. Porto Velho articula o modal rodoviário (BR-364) ao hidroviário (Hidrovia do Madeira rumo aos portos de Itacoatiara e Santarém), compondo o Arco Norte de exportação do agronegócio. Erro da C: Rondônia destaca-se na produção de café robusta amazônico e cacau, sem extração de carvão mineral; erro da D: o porto opera comboios de barcaças fluviais; erro da A: Rondônia possui um dos maiores rebanhos bovinos do país com certificação de área livre de febre aftosa.'
       }
     ],
     flashcards: [
       [
         'Quais foram as cotas extremas históricas do Rio Madeira na cheia de 2014 e na seca de 2024?',
-        'Cheia histórica centenária de 2014: 19,74 metros; Seca histórica recorde absoluta de 2024: 25 centímetros em setembro (com repique de 19 centímetros em outubro).'
+        'Cheia histórica centenária de 2014: 19,74 metros; Seca de 2024: cota mínima de 19 centímetros em 11 de outubro, na estação Porto Velho.'
       ],
       [
         'Qual a diferença entre Mitigação e Adaptação Climática no contexto da COP30?',
@@ -130,10 +131,15 @@ Porto Velho consolida-se como polo geoeconômico de Rondônia ao integrar a rodo
       ],
       [
         'Quais são os dois tributos que compõem o modelo de IVA Dual criado pela EC 132/2023?',
-        'A CBS (Contribuição sobre Bens e Serviços), federal, que substitui PIS e Cofins; e o IBS (Imposto sobre Bens e Serviços), compartilhado entre Estados e Municípios, que substitui ICMS e ISS.'
+        'A CBS (Contribuição sobre Bens e Serviços), federal, que substitui PIS e Cofins; e o IBS (Imposto sobre Bens e Serviços), compartilhado entre Estados, Distrito Federal e Municípios, que substitui ICMS e ISS.'
       ]
     ],
     references: [
+      {
+        title: 'SGB — Relatório hidrológico de 2024',
+        url: 'https://rigeo.sgb.gov.br/jspui/bitstream/doc/25496/1/relatorio%20sah%20amazonas%202024.pdf#page=35',
+        section: 'Cota mínima de 19 cm em 11/10/2024 na estação Porto Velho.'
+      },
       {
         title: 'SGB/CPRM & ANA — Sistema de Alerta Hidrológico da Bacia do Rio Madeira',
         url: 'https://www.sgb.gov.br/siah/',
@@ -195,28 +201,28 @@ O município abriga expressiva diversidade étnica e cultural com impacto direto
       {
         q: '[Autoral] A construção da Estrada de Ferro Madeira-Mamoré (EFMM, 1907–1912) foi o marco fundador do núcleo urbano de Porto Velho. Sobre a história e o patrimônio da ferrovia, assinale a afirmativa CORRETA:',
         options: [
-          'A EFMM foi construída para cumprir o Tratado de Petrópolis (1903), ligando Porto Velho a Guajará-Mirim para contornar cachoeiras fluviais, e contou com expressiva mão de obra de barbadianos (afro-caribenhos), além de receber a visita sanitária de Oswaldo Cruz em 1910.',
-          'A ferrovia foi inaugurada no século XVI pelo Barão de Mauá para ligar Porto Velho a Lisboa por via subterrânea.',
           'O Tratado de Petrópolis foi assinado entre Brasil e França para permutar o território do Amapá pelo Rio Madeira.',
-          'A EFMM foi totalmente demolida em 1920 sem deixar nenhum vestígio material ou tombamento patrimonial.'
+          'A EFMM foi totalmente demolida em 1920 sem deixar nenhum vestígio material ou tombamento patrimonial.',
+          'A EFMM foi construída para cumprir o Tratado de Petrópolis (1903), ligando Porto Velho a Guajará-Mirim para contornar cachoeiras fluviais, e contou com expressiva mão de obra de barbadianos (afro-caribenhos), além de receber a visita sanitária de Oswaldo Cruz em 1910.',
+          'A ferrovia foi inaugurada no século XVI pelo Barão de Mauá para ligar Porto Velho a Lisboa por via subterrânea.'
         ],
-        ans: 0,
+        ans: 2,
         difficulty: 'Fácil',
         questionType: 'História Regional',
-        comment: 'Gabarito: A. A ferrovia derivou do Tratado de Petrópolis de 1903 (Brasil e Bolívia), contou com operários barbadianos e outros imigrantes, teve ações sanitárias de Oswaldo Cruz na Candelária em 1910 contra a malária e é tombada pelo IPHAN. Erro da B: inaugurada no início do século XX (1912), não no século XVI; erro da C: Tratado de Petrópolis foi entre Brasil e Bolívia no contexto da questão do Acre; erro da D: a ferrovia operou até 1972 e seu complexo foi tombado pelo IPHAN em 2005 e revitalizado em 2024.'
+        comment: 'Gabarito: C. A ferrovia derivou do Tratado de Petrópolis de 1903 (Brasil e Bolívia), contou com operários barbadianos e outros imigrantes, teve ações sanitárias de Oswaldo Cruz na Candelária em 1910 contra a malária e é tombada pelo IPHAN. Erro da D: inaugurada no início do século XX (1912), não no século XVI; erro da A: Tratado de Petrópolis foi entre Brasil e Bolívia no contexto da questão do Acre; erro da B: a ferrovia operou até 1972 e seu complexo foi tombado pelo IPHAN em 2005 e revitalizado em 2024.'
       },
       {
         q: '[Autoral] As Três Caixas d\'Água, popularmente conhecidas como “As Três Marias”, localizadas no centro histórico de Porto Velho, constituem símbolo oficial do município. Sobre a origem e a função histórica desse monumento, é CORRETO afirmar:',
         options: [
-          'Foram fabricadas nos Estados Unidos pela Chicago Bridge & Iron Works e instaladas entre 1910 e 1912 para abastecer a ferrovia e a população inicial de Porto Velho, figurando no Brasão e na Bandeira do Município.',
           'Foram escavadas em granito natural por missionários jesuítas no século XVII para batismo de indígenas.',
           'Trata-se de silos construídos em 2020 para armazenar café robusta amazônico para exportação.',
-          'Foram doadas pelo governo da Bolívia como indenização pela Guerra do Paraguai.'
+          'Foram doadas pelo governo da Bolívia como indenização pela Guerra do Paraguai.',
+          'Foram fabricadas nos Estados Unidos pela Chicago Bridge & Iron Works e instaladas entre 1910 e 1912 para abastecer a ferrovia e a população inicial de Porto Velho, figurando no Brasão e na Bandeira do Município.'
         ],
-        ans: 0,
+        ans: 3,
         difficulty: 'Fácil',
         questionType: 'Patrimônio e História',
-        comment: 'Gabarito: A. As Três Caixas d\'Água são reservatórios metálicos cilíndricos erguidos entre 1910 e 1912 pela empresa norte-americana Chicago Bridge & Iron Works, símbolo heráldico estampado no brasão e na bandeira de Porto Velho. Erro da B: são estruturas de ferro importadas no início do século XX; erro da C: foram construídas para abastecimento de água no período da EFMM; erro da D: são ligadas à EFMM e ao capital da ferrovia.'
+        comment: 'Gabarito: D. As Três Caixas d\'Água são reservatórios metálicos cilíndricos erguidos entre 1910 e 1912 pela empresa norte-americana Chicago Bridge & Iron Works, símbolo heráldico estampado no brasão e na bandeira de Porto Velho. Erro da A: são estruturas de ferro importadas no início do século XX; erro da B: foram construídas para abastecimento de água no período da EFMM; erro da C: são ligadas à EFMM e ao capital da ferrovia.'
       },
       {
         q: '[Autoral] No município de Costa Marques (RO), às margens do Rio Guaporé, ergue-se uma fortificação militar histórica do século XVIII (iniciada em 1776 no período pombalino), tombada pelo IPHAN e testemunho das disputas coloniais entre Portugal e Espanha na fronteira oeste, denominada:',
@@ -234,28 +240,28 @@ O município abriga expressiva diversidade étnica e cultural com impacto direto
       {
         q: '[Autoral] Considerada a maior festa folclórica e junina de Rondônia e uma das mais expressivas da Região Norte, realizada anualmente no Parque dos Tanques em Porto Velho com disputas de quadrilhas juninas e bois-bumbás desde 1982, trata-se do:',
         options: [
-          'Arraial Flor do Maracujá.',
-          'Festival Folclórico de Parintins.',
           'Bumba Meu Boi de São Luís.',
-          'Círio de Nazaré.'
+          'Círio de Nazaré.',
+          'Arraial Flor do Maracujá.',
+          'Festival Folclórico de Parintins.'
         ],
-        ans: 0,
+        ans: 2,
         difficulty: 'Fácil',
         questionType: 'Cultura Popular',
-        comment: 'Gabarito: A. O Arraial Flor do Maracujá é a festa folclórica símbolo de Porto Velho, com quadrilhas e bois-bumbás no Parque dos Tanques. Erro da B: Parintins ocorre no Amazonas; erro da C: Bumba Meu Boi tradicional ocorre no Maranhão; erro da D: Círio de Nazaré é procissão religiosa em Belém/PA.'
+        comment: 'Gabarito: C. O Arraial Flor do Maracujá é a festa folclórica símbolo de Porto Velho, com quadrilhas e bois-bumbás no Parque dos Tanques. Erro da D: Parintins ocorre no Amazonas; erro da A: Bumba Meu Boi tradicional ocorre no Maranhão; erro da B: Círio de Nazaré é procissão religiosa em Belém/PA.'
       },
       {
         q: '[Autoral] Na composição étnica e sociocultural de Porto Velho e regiões vizinhas, destacam-se povos originários e comunidades tradicionais com atuação relevante para as políticas públicas de saúde intercultural do SUS. Sobre essas populações, assinale a correlação CORRETA:',
         options: [
-          'A Terra Indígena Karipuna situa-se na região de influência de União Bandeirantes, e a RESEX Lago do Cuniã no Baixo Madeira é referência em manejo sustentável de recursos pesqueiros e fauna silvestre.',
           'Todos os povos originários de Rondônia falam a mesma língua e residem em áreas urbanas sem demarcação territorial.',
           'Os povos Karitiana e Kaxarari são originários da Patagônia chilena e migraram para Rondônia após 2020.',
-          'A Reserva Extrativista do Lago do Cuniã é uma mina de exploração de urânio enriquecido proibida para moradores tradicionais.'
+          'A Reserva Extrativista do Lago do Cuniã é uma mina de exploração de urânio enriquecido proibida para moradores tradicionais.',
+          'A Terra Indígena Karipuna situa-se na região de influência de União Bandeirantes, e a RESEX Lago do Cuniã no Baixo Madeira é referência em manejo sustentável de recursos pesqueiros e fauna silvestre.'
         ],
-        ans: 0,
+        ans: 3,
         difficulty: 'Intermediário',
         questionType: 'Diversidade Étnica',
-        comment: 'Gabarito: A. Os Karipuna têm TI no entorno de União Bandeirantes/Nova Mamoré, enquanto a RESEX Lago do Cuniã no Baixo Madeira destaca-se pelo manejo de jacarés e pirarucu. Erro da B: há grande diversidade linguística (troncos Tupi, Macro-Jê, Pano, etc.) e terras indígenas demarcadas; erro da C: Karitiana e Kaxarari são etnias nativas da Amazônia; erro da D: RESEX Cuniã é unidade de conservação de uso sustentável de base comunitária.'
+        comment: 'Gabarito: D. Os Karipuna têm TI no entorno de União Bandeirantes/Nova Mamoré, enquanto a RESEX Lago do Cuniã no Baixo Madeira destaca-se pelo manejo de jacarés e pirarucu. Erro da A: há grande diversidade linguística (troncos Tupi, Macro-Jê, Pano, etc.) e terras indígenas demarcadas; erro da B: Karitiana e Kaxarari são etnias nativas da Amazônia; erro da C: RESEX Cuniã é unidade de conservação de uso sustentável de base comunitária.'
       }
     ],
     flashcards: [
@@ -273,6 +279,11 @@ O município abriga expressiva diversidade étnica e cultural com impacto direto
       ]
     ],
     references: [
+      {
+        title: 'Iphan — Patrimônio ferroviário de Rondônia',
+        url: 'https://www.gov.br/iphan/pt-br/superintendencias/rondonia/patrimonio-ferroviario',
+        section: 'História e extensão da Estrada de Ferro Madeira-Mamoré.'
+      },
       {
         title: 'IPHAN — Patrimônio Ferroviário de Rondônia (Complexo EFMM)',
         url: 'https://www.gov.br/iphan/pt-br/superintendencias/rondonia/patrimonio-ferroviario',
@@ -303,7 +314,7 @@ A história institucional de Porto Velho e de Rondônia é balizada por quatro m
 
 ### 3. Demografia e Geografia de Porto Velho: Dados Definitivos do Censo IBGE 2022
 - **População Residente Oficial**: **460.434 habitantes** no Censo Demográfico do IBGE 2022 (maior população municipal de Rondônia, concentrando ~29% dos habitantes do Estado).
-- **Área Territorial Oficial**: **34.090,952 km²**, consagrando Porto Velho como a **capital brasileira de maior extensão territorial**, superando em área geográfica países como a Bélgica e estados brasileiros como Sergipe e Alagoas.
+- **Área Territorial Oficial**: **34.090,463 km² (2025)**, consagrando Porto Velho como a **capital brasileira de maior extensão territorial**, superando em área geográfica países como a Bélgica e estados brasileiros como Sergipe e Alagoas.
 - **Densidade Demográfica Média**: **13,51 hab/km²**. Trata-se de uma média aritmética espacial que encobre a hiperconcentração de moradores na sede urbana (onde residem mais de 85% da população) em contraste com o vasto vazio demográfico dos distritos florestais e ribeirinhos.
 - **PIB Municipal**: maior Produto Interno Bruto de Rondônia, superando os R$ 20 bilhões de reais, respondendo por mais de 35% de toda a atividade econômica estadual.
 
@@ -313,7 +324,7 @@ Para evitar qualquer divergência entre fontes geográficas e o quadro do concur
 2. **Classificação Logística e Geográfica**:
    - **Eixo da BR-364 / Ponta do Abunã e Entorno Terrestre**: Jaci-Paraná, Mutum-Paraná, Nova Mutum, Abunã, Fortaleza do Abunã, Vista Alegre do Abunã, Extrema, Nova Califórnia, União Bandeirantes, Rio Pardo e Bom Futuro.
    - **Baixo Madeira (Acesso Predominantemente Fluvial)**: São Carlos, Nazaré, Calama e Demarcação.`,
-    summary: String.raw`Criação de PVH: Lei 757/1914 do Amazonas (instalado em 1915). Guaporé em 1943; Território de Rondônia em 1956; Estado em 1981 (instalado em 1982). Censo 2022: 460.434 hab., 34.090,952 km² e 13,51 hab/km². Distritos dividem-se em Eixo Rodoviário (BR-364) e Eixo Fluvial (Baixo Madeira).
+    summary: String.raw`Criação de PVH: Lei 757/1914 do Amazonas (instalado em 1915). Guaporé em 1943; Território de Rondônia em 1956; Estado em 1981 (instalado em 1982). Censo 2022: 460.434 hab. e 13,51 hab/km². Área territorial em 2025: 34.090,463 km². Distritos dividem-se em Eixo Rodoviário (BR-364) e Eixo Fluvial (Baixo Madeira).
 
 | Marco Histórico / Dado Oficial | Data / Número Oficial | Base Legal / Fonte | Significado Crítico para a Banca IBGP |
 | --- | --- | --- | --- |
@@ -321,7 +332,7 @@ Para evitar qualquer divergência entre fontes geográficas e o quadro do concur
 | **Território Federal do Guaporé** | **13/09/1943** (Aluízio Ferreira, 1º Gov.). | Decreto-Lei nº 5.812/1943 (Vargas). | Desmembrado de áreas do Amazonas e Mato Grosso na 2ª Guerra Mundial. |
 | **Território de Rondônia** | **17/02/1956** (homenagem a Rondon). | Lei Federal nº 2.731/1956 (JK). | Homenagem histórica ao Marechal Cândido Mariano da Silva Rondon. |
 | **Criação do Estado de Rondônia** | **22/12/1981** (instalado em 04/01/1982). | Lei Complementar Federal nº 41/1981. | Governador Jorge Teixeira de Oliveira instalou o Estado em 1982. |
-| **Censo Demográfico IBGE 2022** | **460.434 hab.** e **34.090,952 km²**. | IBGE Cidades 2022. | **Maior capital brasileira em extensão**; densidade de 13,51 hab/km². |
+| **População e área de Porto Velho** | **460.434 hab. (2022)** e **34.090,463 km² (2025)**. | IBGE Cidades e Estados. | **Maior capital brasileira em extensão**; densidade de 13,51 hab/km². |
 | **Quadro de Vagas SEMUSA** | 16 códigos (340 urbano + 341–356 distritos). | Edital nº 25/2026 SEMUSA. | Eixo Rodoviário BR-364 versus Eixo Fluvial Baixo Madeira. |`,
     questions: [
       {
@@ -340,15 +351,15 @@ Para evitar qualquer divergência entre fontes geográficas e o quadro do concur
       {
         q: '[Autoral] Segundo os dados consolidados do Censo Demográfico do IBGE 2022, o município de Porto Velho apresenta as seguintes características demográficas e territoriais oficiais:',
         options: [
-          'População residente de 460.434 habitantes, área territorial de 34.090,952 km² (maior capital do país em área territorial) e densidade demográfica média de 13,51 hab/km².',
+          'População de 2 milhões de habitantes recenseados exclusivamente na Praça das Três Caixas d\'Água.',
+          'População residente de 460.434 habitantes, área territorial de 34.090,463 km² (2025) (maior capital do país em área territorial) e densidade demográfica média de 13,51 hab/km².',
           'População residente de 100.000 habitantes e área de 500 km², sendo a menor capital do Brasil.',
-          'Densidade demográfica de 1.500 hab/km² uniforme em todos os distritos da floresta.',
-          'População de 2 milhões de habitantes recenseados exclusivamente na Praça das Três Caixas d\'Água.'
+          'Densidade demográfica de 1.500 hab/km² uniforme em todos os distritos da floresta.'
         ],
-        ans: 0,
+        ans: 1,
         difficulty: 'Fácil',
         questionType: 'Geografia e Demografia',
-        comment: 'Gabarito: A. O Censo IBGE 2022 registrou exatamente 460.434 habitantes em Porto Velho, com vasta extensão territorial de 34.090,952 km² e densidade média de 13,51 hab/km². Erro da B, C e D: números fictícios que destoam da base oficial do IBGE.'
+        comment: 'Gabarito: B. O Censo IBGE 2022 registrou exatamente 460.434 habitantes em Porto Velho, e densidade média de 13,51 hab/km². A área territorial corresponde à edição de 2025. Erro da C, D e A: números fictícios que destoam da base oficial do IBGE.'
       },
       {
         q: '[Autoral] Em relação à Bacia Hidrográfica do Rio Madeira e aos rios que banham o território de Rondônia, assinale a afirmativa CORRETA:',
@@ -366,28 +377,28 @@ Para evitar qualquer divergência entre fontes geográficas e o quadro do concur
       {
         q: '[Autoral] Ao confrontar a divisão administrativa oficial de Porto Velho com o Quadro de Vagas do Edital nº 25/2026 da SEMUSA (16 códigos de lotação de ACE), um candidato aprovado para o Código 342 (Calama) e outro aprovado para o Código 345 (Extrema de Rondônia) estarão alocados, respectivamente, em:',
         options: [
+          'Dois distritos pertencentes administrativamente ao Estado do Amazonas sem vínculo com a SEMUSA.',
           'Um distrito do Baixo Madeira com acesso predominantemente fluvial e um distrito da Ponta do Abunã com acesso rodoviário pavimentado pela BR-364.',
           'Dois bairros urbanos contíguos do centro da cidade de Porto Velho.',
-          'Duas ilhas oceânicas desabitadas no litoral sul de Rondônia.',
-          'Dois distritos pertencentes administrativamente ao Estado do Amazonas sem vínculo com a SEMUSA.'
+          'Duas ilhas oceânicas desabitadas no litoral sul de Rondônia.'
         ],
-        ans: 0,
+        ans: 1,
         difficulty: 'Intermediário',
         questionType: 'Caso Prático ACE',
-        comment: 'Gabarito: A. Calama situa-se no extremo norte fluvial do Baixo Madeira (confluência com o Machado), exigindo transporte hidroviário; Extrema localiza-se na Ponta do Abunã a mais de 300 km da sede, acessível pela BR-364. Erro da B: são distritos distantes da sede urbana; erro da C: Rondônia não possui litoral oceânico; erro da D: ambos integram o Município de Porto Velho e o edital da SEMUSA.'
+        comment: 'Gabarito: B. Calama situa-se no extremo norte fluvial do Baixo Madeira (confluência com o Machado), exigindo transporte hidroviário; Extrema localiza-se na Ponta do Abunã a mais de 300 km da sede, acessível pela BR-364. Erro da C: são distritos distantes da sede urbana; erro da D: Rondônia não possui litoral oceânico; erro da A: ambos integram o Município de Porto Velho e o edital da SEMUSA.'
       },
       {
         q: '[Autoral] A respeito da fundação do município vizinho de Santo Antônio do Rio Madeira e sua relação histórica com Porto Velho, é correto afirmar que:',
         options: [
-          'Santo Antônio do Rio Madeira pertencia originariamente ao Estado de Mato Grosso e foi extinto na década de 1940, sendo seu território incorporado ao município de Porto Velho.',
-          'Santo Antônio do Rio Madeira é a atual capital do Estado do Acre.',
           'Porto Velho foi criado como uma colônia penal militar de Santo Antônio no ano de 2010.',
-          'Santo Antônio do Rio Madeira nunca existiu, tratando-se apenas de lenda folclórica rondoniense.'
+          'Santo Antônio do Rio Madeira nunca existiu, tratando-se apenas de lenda folclórica rondoniense.',
+          'Santo Antônio do Rio Madeira pertencia originariamente ao Estado de Mato Grosso e foi extinto na década de 1940, sendo seu território incorporado ao município de Porto Velho.',
+          'Santo Antônio do Rio Madeira é a atual capital do Estado do Acre.'
         ],
-        ans: 0,
+        ans: 2,
         difficulty: 'Intermediário',
         questionType: 'História Regional',
-        comment: 'Gabarito: A. Santo Antônio pertencia a Mato Grosso (polo inicial das primeiras tentativas da ferrovia no século XIX); Porto Velho surgiu em terras do Amazonas em 1907 como ponto de transbordo e porto mais navegável. Em 1945, Santo Antônio foi anexado a Porto Velho. Erro da B: a capital do Acre é Rio Branco; erro da C: Porto Velho foi criado em 1914; erro da D: foi município histórico real de Mato Grosso.'
+        comment: 'Gabarito: C. Santo Antônio pertencia a Mato Grosso (polo inicial das primeiras tentativas da ferrovia no século XIX); Porto Velho surgiu em terras do Amazonas em 1907 como ponto de transbordo e porto mais navegável. Em 1945, Santo Antônio foi anexado a Porto Velho. Erro da D: a capital do Acre é Rio Branco; erro da A: Porto Velho foi criado em 1914; erro da B: foi município histórico real de Mato Grosso.'
       }
     ],
     flashcards: [
@@ -401,7 +412,7 @@ Para evitar qualquer divergência entre fontes geográficas e o quadro do concur
       ],
       [
         'Quais são os dados oficiais de população e área de Porto Velho segundo o Censo IBGE 2022?',
-        'População residente de 460.434 habitantes e área territorial de 34.090,952 km² (maior capital do Brasil em área territorial), com densidade de 13,51 hab/km².'
+        'População residente de 460.434 habitantes e área territorial de 34.090,463 km² (2025) (maior capital do Brasil em área territorial), com densidade de 13,51 hab/km².'
       ]
     ],
     references: [
@@ -444,77 +455,77 @@ O Art. 13, § 1º da Constituição Federal estabelece taxativamente como os 4 s
 4. O **Selo Nacional**.
 - *Pegadinha crucial da banca IBGP*: a **Língua Portuguesa** é o idioma oficial da República (*caput* do Art. 13), mas **NÃO** integra a lista dos quatro símbolos cívicos nacionais do § 1º.
 
-### 4. Símbolos Oficiais do Estado de Rondônia (Lei Estadual nº 07/1981 e Art. 6º da CE/RO)
-- **Bandeira Estadual**: projetada pelo desenhista e arquiteto **Sílvio Carvalho Feitosa** em 1981, na transição para Estado. Possui faixas inferiores verde e amarela convergindo em V, campo superior em azul celeste e, despontando no centro, uma imponente estrela branca de cinco pontas denominada **Muliphein** (representando o novo Estado no céu brasileiro);
+### 4. Símbolos Oficiais do Estado de Rondônia (Lei Estadual nº 07/1981 e Art. 2º da CE/RO)
+- **Bandeira Estadual**: projetada pelo desenhista e arquiteto **Sílvio Carvajal Feitosa** em 1981, na transição para Estado. Possui faixas inferiores verde e amarela convergindo em V, campo superior em azul celeste e, despontando no centro, uma imponente estrela branca de cinco pontas (representando o novo Estado no céu brasileiro);
 - **Hino de Rondônia**: intitulado *"Céus de Rondônia"*, com letra do poeta **Joaquim Araújo Lima** e música do maestro **José de Mello e Silva**;
-- **Armas e Selo do Estado**: símbolos heráldicos e autenticadores dos atos estaduais.
+- **Brasão do Estado**: integra a lista do art. 2º da Constituição Estadual, junto à bandeira e ao hino. O dispositivo também prevê outros símbolos que a lei estabelecer.
 
 ### 5. Símbolos Oficiais do Município de Porto Velho (Art. 3º da LOM)
 Nos termos do Art. 3º da Lei Orgânica Municipal de Porto Velho, são símbolos do Município:
 1. A **Bandeira Municipal**;
 2. O **Brasão de Armas**;
-3. O **Hino do Município** (*"Canto do Madeira"*), além de outros instituídos por lei municipal.
-- *Iconografia Heráldica*: o Brasão e a Bandeira municipal trazem a representação estilizada das **Três Caixas d'Água** cilíndricas ("As Três Marias") e da locomotiva a vapor da Estrada de Ferro Madeira-Mamoré.`,
-    summary: String.raw`Inviolabilidade do domicílio (Art. 5º, XI CF): entrada diurna com consentimento. Plebiscito é prévio; referendo é posterior. Os 4 símbolos nacionais são Bandeira, Hino, Armas e Selo (língua é idioma, não símbolo). Bandeira de RO: Sílvio Feitosa (estrela Muliphein). Bandeira de PVH: Três Marias e EFMM.
+3. O **Hino do Município** (música e poema de Cláudio Batista Feitosa, conforme a Lei Municipal nº 249/1983), além de outros instituídos por lei municipal.
+- *Iconografia Heráldica*: o Brasão e a Bandeira municipal trazem a representação estilizada das **Três Caixas d'Água** cilíndricas ("As Três Marias").`,
+    summary: String.raw`Inviolabilidade do domicílio (Art. 5º, XI CF): entrada diurna com consentimento. Plebiscito é prévio; referendo é posterior. Os 4 símbolos nacionais são Bandeira, Hino, Armas e Selo (língua é idioma, não símbolo). Bandeira de RO: Sílvio Carvajal Feitosa (estrela de cinco pontas). Bandeira de PVH: Três Caixas d’Água.
 
 | Esfera Federativa | Base Constitucional / Legal | Símbolos Oficiais Previstos | Elementos e Autoria |
 | --- | --- | --- | --- |
 | **Nacional (Brasil)** | Art. 13, § 1º da CF/88 e Lei 5.700/1971. | **Bandeira, Hino, Armas e Selo** nacionais (4 símbolos). | O idioma português é a língua oficial (*caput*), não símbolo do § 1º. |
-| **Estadual (Rondônia)** | Art. 6º da Constituição Estadual e Lei 07/81. | **Bandeira, Hino, Armas e Selo** de Rondônia. | Bandeira de **Sílvio Carvalho Feitosa** (estrela *Muliphein*); Hino *"Céus de Rondônia"*. |
-| **Municipal (Porto Velho)** | Art. 3º da Lei Orgânica Municipal de PVH. | **Bandeira, Brasão e Hino** do Município. | Brasão destaca as **Três Caixas d'Água (Três Marias)** e a EFMM; Hino *"Canto do Madeira"*. |
+| **Estadual (Rondônia)** | Art. 2º da Constituição Estadual e Lei 07/81. | **Bandeira, Hino, Brasão** e outros que a lei estabelecer. | Bandeira de **Sílvio Carvajal Feitosa** (estrela de cinco pontas); Hino *"Céus de Rondônia"*. |
+| **Municipal (Porto Velho)** | Art. 3º da Lei Orgânica Municipal de PVH. | **Bandeira, Brasão e Hino** do Município. | Brasão destaca as **Três Caixas d'Água (Três Marias)**; hino com música e poema de Cláudio Batista Feitosa. |
 | **Soberania Popular (Art. 14)** | Plebiscito, Referendo e Iniciativa Popular. | Voto obrigatório (18 a 70 anos); facultativo (16-17 anos, >70 e analfabetos). | Plebiscito consulta **antes**; referendo consulta **depois** do ato. |`,
     questions: [
       {
         q: '[Autoral] Nos termos do Art. 13, § 1º da Constituição Federal de 1988 e da Lei nº 5.700/1971, são expressamente enumerados como os quatro SÍMBOLOS NACIONAIS do Brasil:',
         options: [
-          'A Bandeira Nacional, o Hino Nacional, as Armas Nacionais e o Selo Nacional.',
           'A Bandeira Nacional, a Língua Portuguesa, o Palácio do Planalto e a Moeda Real.',
           'O Hino Nacional, as Armas Nacionais, a Faixa Presidencial e o Voto Obrigatório.',
-          'O Selo Nacional, o Brasão de Porto Velho, o Código Civil e a Estátua do Cristo Redentor.'
+          'O Selo Nacional, o Brasão de Porto Velho, o Código Civil e a Estátua do Cristo Redentor.',
+          'A Bandeira Nacional, o Hino Nacional, as Armas Nacionais e o Selo Nacional.'
         ],
-        ans: 0,
+        ans: 3,
         difficulty: 'Fácil',
         questionType: 'Legislação Constitucional',
-        comment: 'Gabarito: A. O Art. 13, § 1º da CF/88 estabelece textualmente: "São símbolos da República Federativa do Brasil a bandeira, o hino, as armas e o selo nacionais." A língua portuguesa é o idioma oficial (caput do art. 13), não compondo o rol de símbolos do § 1º. Erro da B: língua portuguesa é idioma oficial e moeda não é símbolo cívico; erro da C e D: incluem elementos estranhos ao texto constitucional.'
+        comment: 'Gabarito: D. O Art. 13, § 1º da CF/88 estabelece textualmente: "São símbolos da República Federativa do Brasil a bandeira, o hino, as armas e o selo nacionais." A língua portuguesa é o idioma oficial (caput do art. 13), não compondo o rol de símbolos do § 1º. Erro da A: língua portuguesa é idioma oficial e moeda não é símbolo cívico; erro da B e C: incluem elementos estranhos ao texto constitucional.'
       },
       {
         q: '[Autoral] A Bandeira do Estado de Rondônia e o Hino Oficial do Estado (“Céus de Rondônia”) possuem como elementos históricos e autores oficiais, respectivamente:',
         options: [
-          'Projeto de Sílvio Carvalho Feitosa (1981), com faixas verde e amarela, campo superior azul e a estrela branca Muliphein ao centro; e letra de Joaquim Araújo Lima com música de José de Mello e Silva.',
+          'Bandeira idêntica à do Estado de São Paulo; e letra de Castro Alves em homenagem à Bahia.',
+          'Projeto de Sílvio Carvajal Feitosa (1981), com faixas verde e amarela, campo superior azul e a estrela branca de cinco pontas ao centro; e letra de Joaquim Araújo Lima com música de José de Mello e Silva.',
           'Desenho de Oscar Niemeyer sem estrelas; e composição lírica de Villa-Lobos cantada em latim.',
-          'Bandeira monocromática preta; e hino sem letra composto por banda militar em 1500.',
-          'Bandeira idêntica à do Estado de São Paulo; e letra de Castro Alves em homenagem à Bahia.'
+          'Bandeira monocromática preta; e hino sem letra composto por banda militar em 1500.'
         ],
-        ans: 0,
+        ans: 1,
         difficulty: 'Intermediário',
         questionType: 'Símbolos Estaduais',
-        comment: 'Gabarito: A. A bandeira de Rondônia foi idealizada por Sílvio Carvalho Feitosa na transição para Estado em 1981, apresentando a estrela Muliphein. O hino "Céus de Rondônia" tem letra de Joaquim Araújo Lima e melodia de José de Mello e Silva. Erro da B, C e D: trazem dados fictícios ou autores estranhos à heráldica rondoniense.'
+        comment: 'Gabarito: B. A bandeira de Rondônia foi idealizada por Sílvio Carvajal Feitosa na transição para Estado em 1981, apresentando a estrela de cinco pontas. O hino "Céus de Rondônia" tem letra de Joaquim Araújo Lima e melodia de José de Mello e Silva. Erro da C, D e A: trazem dados fictícios ou autores estranhos à heráldica rondoniense.'
       },
       {
         q: '[Autoral] Segundo o Art. 3º da Lei Orgânica do Município de Porto Velho, são símbolos oficiais do Município:',
         options: [
-          'A Bandeira, o Brasão e o Hino do Município, figurando no escudo a representação estilizada das Três Caixas d\'Água e da ferrovia.',
-          'Apenas a Moeda Municipal e o Livro de Ouro do Garimpo.',
           'Exclusivamente o Hino Nacional Brasileiro, sendo vedado ao Município possuir brasão ou hino próprio.',
-          'O Brasão do Estado do Amazonas e a Bandeira da República da Bolívia.'
+          'O Brasão do Estado do Amazonas e a Bandeira da República da Bolívia.',
+          'A Bandeira, o Brasão e o Hino do Município, figurando no escudo a representação estilizada das Três Caixas d\'Água e da ferrovia.',
+          'Apenas a Moeda Municipal e o Livro de Ouro do Garimpo.'
         ],
-        ans: 0,
+        ans: 2,
         difficulty: 'Fácil',
         questionType: 'Legislação Municipal',
-        comment: 'Gabarito: A. O Art. 3º da LOM de Porto Velho estabelece expressamente a Bandeira, o Brasão e o Hino como símbolos municipais, destacando as Três Marias e a EFMM. Erro da B: municípios não cunham moeda; erro da C: a CF autoriza símbolos próprios aos municípios (art. 13, § 2º); erro da D: símbolos de outros entes.'
+        comment: 'Gabarito: C. O Art. 3º da LOM de Porto Velho estabelece expressamente a Bandeira, o Brasão e o Hino como símbolos municipais, com as Três Caixas d’Água no brasão e na bandeira, conforme a Lei Municipal nº 249/1983. Erro da D: municípios não cunham moeda; erro da A: a CF autoriza símbolos próprios aos municípios (art. 13, § 2º); erro da B: símbolos de outros entes.'
       },
       {
         q: '[Autoral] Nos termos do Art. 14 da Constituição Federal de 1988, a soberania popular é exercida pelo sufrágio universal e pelo voto direto e secreto, com valor igual para todos, e mediante três mecanismos clássicos de democracia semidireta: plebiscito, referendo e iniciativa popular. Sobre a distinção temporal entre plebiscito e referendo, assinale a afirmativa CORRETA:',
         options: [
-          'O plebiscito é uma consulta popular prévia (convocada com anterioridade ao ato legislativo ou administrativo), enquanto o referendo é uma consulta posterior (para ratificar ou rejeitar ato já produzido).',
           'O plebiscito só pode ser realizado após a lei ter entrado em vigor há mais de 10 anos.',
           'O referendo é convocado antes do projeto ser redigido, e o plebiscito é um tribunal de exceção.',
-          'Plebiscito e referendo são sinônimos perfeitos que designam exclusivamente a eleição de prefeitos.'
+          'Plebiscito e referendo são sinônimos perfeitos que designam exclusivamente a eleição de prefeitos.',
+          'O plebiscito é uma consulta popular prévia (convocada com anterioridade ao ato legislativo ou administrativo), enquanto o referendo é uma consulta posterior (para ratificar ou rejeitar ato já produzido).'
         ],
-        ans: 0,
+        ans: 3,
         difficulty: 'Intermediário',
         questionType: 'Direitos Políticos',
-        comment: 'Gabarito: A. Pelo Art. 14 da CF/88 e Lei 9.709/1998, o plebiscito é convocado previamente à criação do ato legislativo/administrativo; o referendo é convocado posteriormente para ratificar ou rejeitar lei ou ato já editado. Erro da B, C e D: distorcem o momento procedimental ou confundem com eleição ordinária.'
+        comment: 'Gabarito: D. Pelo Art. 14 da CF/88 e Lei 9.709/1998, o plebiscito é convocado previamente à criação do ato legislativo/administrativo; o referendo é convocado posteriormente para ratificar ou rejeitar lei ou ato já editado. Erro da A, B e C: distorcem o momento procedimental ou confundem com eleição ordinária.'
       },
       {
         q: '[Autoral] Em relação à inviolabilidade do domicílio no exercício das funções do Agente de Combate às Endemias (Art. 5º, XI da Constituição Federal de 1988), assinale a conduta constitucionalmente ADEQUADA do agente de campo:',
@@ -541,10 +552,25 @@ Nos termos do Art. 3º da Lei Orgânica Municipal de Porto Velho, são símbolos
       ],
       [
         'Quais são os símbolos oficiais de Porto Velho e qual monumento consta em seu brasão?',
-        'A Bandeira, o Brasão de Armas e o Hino municipal (Art. 3º LOM); seu brasão traz a imagem histórica das Três Caixas d\'Água (Três Marias) e da locomotiva da EFMM.'
+        'A Bandeira, o Brasão de Armas e o Hino municipal (Art. 3º LOM); seu brasão traz a imagem histórica das Três Caixas d\'Água (Três Marias).'
       ]
     ],
     references: [
+      {
+        title: 'Casa Militar — Bandeira do Estado de Rondônia',
+        url: 'https://rondonia.ro.gov.br/casa-militar/institucional/simbolos-oficiais/bandeira-do-estado-de-rondonia/',
+        section: 'Autoria de Sílvio Carvajal Feitosa e descrição oficial da bandeira.'
+      },
+      {
+        title: 'Assembleia Legislativa — Constituição de Rondônia',
+        url: 'https://al.ro.leg.br/downloads/constituicao-do-estado-de-rondonia#page=3',
+        section: 'Art. 2º — símbolos estaduais.'
+      },
+      {
+        title: 'Câmara Municipal — Lei nº 249/1983',
+        url: 'https://sapl.portovelho.ro.leg.br/ta/1649/text',
+        section: 'Arts. 2º, 5º e 6º — símbolos de Porto Velho.'
+      },
       {
         title: 'Presidência da República — Constituição Federal de 1988 (Art. 5º, 13 e 14)',
         url: 'https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm',
@@ -607,28 +633,28 @@ O Reconhecimento Geográfico (RG) é a atividade cartográfica prioritária e co
       {
         q: '[Autoral] No trabalho de Reconhecimento Geográfico (RG) desenvolvido pelo ACE na SEMUSA Porto Velho, utiliza-se a tecnologia GNSS para a coleta de coordenadas espaciais. De acordo com as normas do IBGE, o sistema geodésico de referência oficial do Brasil é o:',
         options: [
-          'SIRGAS 2000 (Sistema de Referência Geocêntrico para as Américas 2000).',
-          'Córrego Alegre de 1920.',
           'Datum de Greenwich de 1884.',
-          'SAD 69 (South American Datum 1969), que substituiu definitivamente o SIRGAS 2000 em 2024.'
+          'SAD 69 (South American Datum 1969), que substituiu definitivamente o SIRGAS 2000 em 2024.',
+          'SIRGAS 2000 (Sistema de Referência Geocêntrico para as Américas 2000).',
+          'Córrego Alegre de 1920.'
         ],
-        ans: 0,
+        ans: 2,
         difficulty: 'Fácil',
         questionType: 'Geotecnologias',
-        comment: 'Gabarito: A. O SIRGAS 2000 é o datum oficial do Brasil desde 2005 (Decreto nº 5.334/2005 e Resolução IBGE nº 1/2005). Erro da B e D: Córrego Alegre e SAD 69 são data legados já descontinuados como padrão oficial; erro da C: meridiano de Greenwich é referência de longitude, não datum geodésico geocêntrico brasileiro.'
+        comment: 'Gabarito: C. O SIRGAS 2000 é o datum oficial do Brasil desde 2005 (Decreto nº 5.334/2005 e Resolução IBGE nº 1/2005). Erro da D e B: Córrego Alegre e SAD 69 são data legados já descontinuados como padrão oficial; erro da A: meridiano de Greenwich é referência de longitude, não datum geodésico geocêntrico brasileiro.'
       },
       {
         q: '[Autoral] Em um Sistema de Informações Geográficas (SIG) utilizado pela vigilância ambiental para mapeamento de vetores, as feições espaciais correspondentes a um foco de mosquito, a uma vala de drenagem urbana e à área total de um quarteirão sanitário são modeladas no formato vetorial, respectivamente, por:',
         options: [
-          'Ponto, linha e polígono.',
           'Polígono, ponto e pixel.',
           'Pixel, matriz e tabela.',
-          'Linha, ponto e voxel.'
+          'Linha, ponto e voxel.',
+          'Ponto, linha e polígono.'
         ],
-        ans: 0,
+        ans: 3,
         difficulty: 'Fácil',
         questionType: 'Caso Prático ACE',
-        comment: 'Gabarito: A. No modelo vetorial de SIG: coordenadas pontuais (focos, ovitrampas, PEs) são Pontos; feições lineares unidimensionais (ruas, valas, rios, rotas) são Linhas; áreas bidimensionais fechadas (quarteirões, bairros, estratos) são Polígonos. Erro da B, C e D: invertem as primitivas ou misturam com o modelo matricial/raster (pixel).'
+        comment: 'Gabarito: D. No modelo vetorial de SIG: coordenadas pontuais (focos, ovitrampas, PEs) são Pontos; feições lineares unidimensionais (ruas, valas, rios, rotas) são Linhas; áreas bidimensionais fechadas (quarteirões, bairros, estratos) são Polígonos. Erro da A, B e C: invertem as primitivas ou misturam com o modelo matricial/raster (pixel).'
       },
       {
         q: '[Autoral] Durante a atualização do croquis de Reconhecimento Geográfico (RG) de uma localidade, as normas técnicas do Ministério da Saúde orientam que a numeração dos quarteirões deve ser iniciada:',
@@ -646,15 +672,15 @@ O Reconhecimento Geográfico (RG) é a atividade cartográfica prioritária e co
       {
         q: '[Autoral] Em relação à inovação biotecnológica do Método Wolbachia aplicada no controle das arboviroses urbanas (Dengue, Zika e Chikungunya), assinale a afirmativa CORRETA:',
         options: [
+          'O método consiste em aplicar antibióticos clorados na água das torneiras domésticas de toda a cidade.',
           'Os mosquitos Aedes aegypti são inoculados com a bactéria intracelular natural Wolbachia pipientis, que reduz a replicação viral no vetor, sendo o método autossustentável por herança materna e não transgênico.',
           'Trata-se de um mosquito transgênico modificado com DNA de peixes árticos para esterilizar fêmeas de abelhas nativas.',
-          'A bactéria Wolbachia é altamente infecciosa e fatal para seres humanos quando transmitida pela picada do mosquito.',
-          'O método consiste em aplicar antibióticos clorados na água das torneiras domésticas de toda a cidade.'
+          'A bactéria Wolbachia é altamente infecciosa e fatal para seres humanos quando transmitida pela picada do mosquito.'
         ],
-        ans: 0,
+        ans: 1,
         difficulty: 'Intermediário',
         questionType: 'Inovações em Saúde',
-        comment: 'Gabarito: A. O Método Wolbachia (Fiocruz/WMP) não envolve transgenia: a bactéria natural Wolbachia impede a replicação dos vírus no Aedes e é transmitida às novas gerações de mosquitos pelas fêmeas, sem risco a humanos. Erro da B: não é transgênico; erro da C: Wolbachia não infecta humanos nem vertebrados; erro da D: não utiliza antibióticos em redes de água.'
+        comment: 'Gabarito: B. O Método Wolbachia (Fiocruz/WMP) não envolve transgenia: a bactéria natural Wolbachia impede a replicação dos vírus no Aedes e é transmitida às novas gerações de mosquitos pelas fêmeas, sem risco a humanos. Erro da C: não é transgênico; erro da D: Wolbachia não infecta humanos nem vertebrados; erro da A: não utiliza antibióticos em redes de água.'
       },
       {
         q: '[Autoral] Sobre a vacina Qdenga (TAK-003) incorporada ao Sistema Único de Saúde (SUS) contra a Dengue, é correto afirmar:',
@@ -686,6 +712,11 @@ O Reconhecimento Geográfico (RG) é a atividade cartográfica prioritária e co
     ],
     references: [
       {
+        title: 'INPE — Monitoramento do desmatamento',
+        url: 'https://www.gov.br/inpe/pt-br/acesso-a-informacao/perguntas-frequentes/principais-produtos-e-servicos-do-inpe/monitoramento-do-territorio-florestas/como-se-monitora-o-desmatamento',
+        section: 'Taxas anuais do PRODES e alertas DETER.'
+      },
+      {
         title: 'Fiocruz / World Mosquito Program — Método Wolbachia',
         url: 'https://portal.fiocruz.br/noticia/metodo-wolbachia-estrategia-inovadora-no-combate-arboviroses',
         section: 'Bactéria Wolbachia, transmissão materna, bloqueio viral e segurança ambiental.'
@@ -704,7 +735,7 @@ O Reconhecimento Geográfico (RG) é a atividade cartográfica prioritária e co
   },
   {
     id: 'atu_6',
-    title: 'Usinas Hidrelétricas do Madeira, Saneamento Básico e Matriz dos 15 Distritos',
+    title: 'Usinas Hidrelétricas do Madeira, Saneamento Básico e Organização Territorial de Porto Velho',
     theory: String.raw`### 1. Complexo Hidrelétrico do Rio Madeira: UHE Santo Antônio e UHE Jirau
 A implantação das duas megausinas hidrelétricas no Rio Madeira em Porto Velho reconfigurou a hidrodinâmica fluvial, a ocupação territorial e o perfil ecoepidemiológico da capital:
 - **Modelo Operacional a Fio d'Água (*Run-of-the-River*)**: as UHEs Santo Antônio e Jirau utilizam turbinas tipo bulbo de eixo horizontal, concebidas para operar com grande volume de vazão e baixa queda d'água. Esse modelo não possui grandes reservatórios de acumulação plurianual, dependendo diretamente da vazão fluvial sazonal do Madeira.
@@ -723,30 +754,13 @@ A implantação das duas megausinas hidrelétricas no Rio Madeira em Porto Velho
   * A falta de água contínua encanada obriga os moradores a armazenarem água potável em tambores, tonéis, camburões e caixas baixas no piso, configurando os **Depósitos do Tipo A2**, que historicamente lideram os índices de criadouros de *Aedes aegypti* na capital;
   * A ausência de rede coletora de esgoto perpetua valas negras a céu aberto e fossas rudimentares, multiplicando pernilongos *Culex quinquefasciatus* e atraindo roedores sinantrópicos (*Rattus norvegicus*), elevando os riscos de contaminação por leptospirose em períodos chuvosos.
 
-### 4. Matriz Territorial Completa dos 15 Distritos Rurais e Ribeirinhos de Porto Velho (Códigos SEMUSA nº 25/2026: 341 a 356)
-A vasta extensão territorial de Porto Velho (34.090,952 km²) organiza-se em três eixos de atuação prioritária do ACE:
+### 4. Distritos, localidades e lotações em Porto Velho
+A Prefeitura informa 14 distritos na divisão territorial municipal. O Geoportal cadastra Terra Caída como localidade de São Carlos. As lotações do concurso seguem o Anexo I Retificado, que associa Nova Califórnia ao código 351 e São Carlos ao 354.
 
-1. **Eixo BR-364 / Ponta do Abunã (Acesso Rodoviário Pavimentado Contínuo)**:
-   - **Jaci-Paraná (Cód. 347/346)**: a ~90 km da sede pela BR-364 sentido Acre; banhado pelo Rio Jaci-Paraná; polo comercial dinâmico; foco de arboviroses urbanas (*Aedes*) e malária na orla fluvial.
-   - **Nova Mutum Paraná (Cód. 351/341)**: a ~110 km da sede pela BR-364; cidade planejada construída pelo consórcio da UHE Jirau para reassentamento; vigilância em bairros ordenados e na margem do reservatório hidrelétrico.
-   - **Abunã (Cód. 347/341)**: a ~215 km da sede pela BR-364; confluência dos rios Abunã e Madeira (Ponte do Abunã inaugurada em 2021); antiga estação ferroviária da EFMM; divisa com a Bolívia e Acre; vigilância de malária ribeirinha e febre amarela.
-   - **Vista Alegre do Abunã (Cód. 356/345)**: a ~260 km da sede (km 1000 da BR-364); rápido crescimento agropecuário e madeireiro; controle intensivo de depósitos A2 em borracharias e oficinas.
-   - **Extrema de Rondônia (Extrema) (Cód. 345/343)**: a ~325 km da sede pela BR-364; principal centro urbano e financeiro da Ponta do Abunã; divisa imediata com o Acre; agências bancárias e comércio forte; risco de surtos epidêmicos de Dengue com múltiplos sorotipos.
-   - **Nova Califórnia (Cód. 351/344)**: a ~360 km da sede no extremo oeste rondoniense (divisa com Acrelândia/AC); referência agroflorestal internacional com o Projeto RECA (agroflorestas); vigilância de malária residual e leishmaniose tegumentar em ramais.
-
-2. **Eixo Rural / Bacia Leiteira e Conflito Ambiental (Acesso Rodoviário Não Pavimentado / Misto)**:
-   - **União Bandeirantes (Cód. 355/342/348)**: a ~160 km da sede (BR-364 até km 90 + rodovia estadual RO-490 em terra batida); distrito gigantesco e polo da bacia leiteira; entorno da TI Karipuna e FLONA Bom Futuro; estradas de difícil tráfego no inverno amazônico; alta incidência de leishmaniose tegumentar americana (LTA) por flebotomíneos e acidentes ofídicos.
-   - **Rio Pardo (Cód. 352/349)**: a ~170 km da sede por estradas vicinais precárias de terra na região da FLONA Bom Futuro; área de forte pressão agropastoril e clareiras de desmatamento; busca ativa de lâminas de malária de clareira e vigilância de zoonoses.
-
-3. **Eixo Fluvial do Baixo Madeira (Acesso Fluvial Predominante / Exclusivo a Jusante)**:
-   - **São Carlos do Jamari (São Carlos) (Cód. 354/350/352)**: a ~1h30 em voadeira rápida ou ~4h em barco de linha descendo o Madeira; foz do Rio Jamari; distrito mais antigo e polo de saúde do Baixo Madeira (Unidade Mista de Saúde); visitas de barco de palafita em palafita e borrifação residual intradomiciliar.
-   - **Nazaré (Cód. 353/350/351)**: a ~2h em voadeira ou ~5h em barco de linha; comunidade tradicional cabocla e afro-amazônica de pescadores e extrativistas de açaí; controle de malária na vazante (poças marginais), instalação de mosquiteiros impregnados (MILDs) e cloração de água potável.
-   - **Calama (Cód. 354/342/352)**: a ~6h a 8h em voadeira rápida ou ~15h em barco de linha recreio; extremo norte de Porto Velho na confluência do Madeira com o Machado (Ji-Paraná), divisa com o Amazonas (Humaitá/Manicoré); polo pesqueiro e comercial secular; malária autóctone contínua e controle sanitário em barcos interestaduais.
-   - **Cujubim Grande (Cód. 344/353)**: a ~35 km da sede; acesso misto (fluvial pelo Madeira ou terrestre em estrada de chão na estiagem); olarias tradicionais com cavas de argila que se transformam em criadouros de mosquitos.
-   - **Terra Caída (Cód. 354)**: a ~3h em voadeira a jusante; comunidade vulnerável ao fenômeno geomorfológico das "terras caídas" (desbarrancamento violento das margens na vazante); realocação contínua de moradias e cloração de água potável.
-   - **Papagaios (Cód. 355)**: a ~3h30 em voadeira rápida; ambiente de ilhas fluviais e várzea do Rio Madeira; agricultura familiar e pesca; busca ativa de febris de malária e prevenção da Febre do Oropouche.
-   - **Demarcação (Cód. 356)**: a ~7h a 9h em voadeira rápida; ponto extremo norte na calha do Rio Machado; área remota atendida por operações conjuntas com a Unidade Básica de Saúde Fluvial (UBSF) da SEMUSA.`,
-    summary: String.raw`UHE Santo Antônio e Jirau operam a fio d'água (turbinas bulbo), gerando remansos com Anopheles e macrófitas com Mansonia (cujas larvas respiram perfurando raízes, resistindo a larvicidas de superfície). Saneamento em PVH tem <10% de esgoto e intermitência de água, criando depósitos A2. Os 15 distritos dividem-se em Ponta do Abunã (BR-364), Bacia Leiteira (RO-490) e Baixo Madeira (fluvial).
+1. **Eixo BR-364 e Ponta do Abunã**: Jaci-Paraná, Abunã, Vista Alegre do Abunã, Extrema e Nova Califórnia exemplificam localidades com deslocamento rodoviário.
+2. **Áreas rurais**: União Bandeirantes e Rio Pardo ilustram territórios com ramais e estradas vicinais. O acesso pode variar ao longo do ano.
+3. **Baixo Madeira**: o deslocamento de São Carlos, Nazaré e Calama está ligado ao Rio Madeira. Em Cujubim Grande, há trajetos terrestres e fluviais, sujeitos às condições locais.`,
+    summary: String.raw`UHE Santo Antônio e Jirau operam a fio d'água (turbinas bulbo), gerando remansos com Anopheles e macrófitas com Mansonia (cujas larvas respiram perfurando raízes, resistindo a larvicidas de superfície). Saneamento em PVH tem <10% de esgoto e intermitência de água, criando depósitos A2. A Prefeitura informa 14 distritos. BR-364, áreas rurais e Baixo Madeira são referências de deslocamento.
 
 | Eixo Territorial / Tema | Distritos / Usinas / Leis | Perfil Operacional e de Acesso | Desafio Entomológico e Sanitário do ACE |
 | --- | --- | --- | --- |
@@ -754,72 +768,72 @@ A vasta extensão territorial de Porto Velho (34.090,952 km²) organiza-se em tr
 | **Saneamento e LIRAa** | Marco Legal (Lei 14.026/2020); <10% de esgoto em Porto Velho. | Abastecimento intermitente de água leva ao acúmulo doméstico. | Multiplicação de **Depósitos Tipo A2** (tambores e tonéis no chão) com larvas de *Aedes aegypti*. |
 | **Eixo BR-364 / Ponta do Abunã** | Jaci-Paraná, Nova Mutum, Abunã, Vista Alegre, Extrema e Nova Califórnia. | Acesso rodoviário pavimentado contínuo (90 km a 360 km da sede). | Arboviroses urbanas (*Aedes*), Leishmaniose Tegumentar em ramais e vigilância em fronteiras. |
 | **Eixo Rural / Bacia Leiteira** | União Bandeirantes e Rio Pardo. | Estradas de terra precárias (lama no inverno amazônico); entorno de TIs e FLONA. | Leishmaniose Tegumentar Americana (flebotomíneos), malária em clareiras e acidentes com animais peçonhentos. |
-| **Eixo Baixo Madeira (Fluvial)** | São Carlos, Nazaré, Calama, Cujubim Grande, Terra Caída, Papagaios e Demarcação. | Acesso fluvial exclusivo a jusante (1h30 a 9h em voadeiras; barcos de linha). | Malária ribeirinha, isolamento em secas extremas, MILDs e atuação com UBS Fluvial. |`,
+| **Eixo Baixo Madeira (Fluvial)** | São Carlos, Nazaré, Calama, Cujubim Grande, Terra Caída, Papagaios e Demarcação. | Acesso predominantemente fluvial, com localidades de acesso misto. | Malária ribeirinha, isolamento em secas extremas, MILDs e atuação com UBS Fluvial. |`,
     questions: [
       {
         q: '[Autoral] As Usinas Hidrelétricas de Santo Antônio e Jirau, instaladas no Rio Madeira em Porto Velho, utilizam o modelo operacional a fio d\'água com turbinas tipo bulbo. Do ponto de vista ambiental e entomológico, a implantação dessas usinas provocou alterações caracterizadas pelo(a):',
         options: [
+          'Desaparecimento completo das águas do Rio Madeira por evaporação atômica nas turbinas.',
           'Aumento de remansos propícios à proliferação do mosquito Anopheles darlingi (malária) e formação de enseadas com macrófitas aquáticas onde se desenvolvem larvas do mosquito Mansonia.',
           'Eliminação definitiva e total de todos os mosquitos e insetos da bacia amazônica.',
-          'Formação de reservatórios com profundidade de 2.000 metros e extinção da vazante fluvial.',
-          'Desaparecimento completo das águas do Rio Madeira por evaporação atômica nas turbinas.'
+          'Formação de reservatórios com profundidade de 2.000 metros e extinção da vazante fluvial.'
         ],
-        ans: 0,
+        ans: 1,
         difficulty: 'Intermediário',
         questionType: 'Ambiente e Vetores',
-        comment: 'Gabarito: A. As UHEs a fio d\'água criam remansos e enseadas que favorecem anofelinos nas margens e mosquitos Mansonia associados a macrófitas aquáticas flutuantes (como o aguapé). Erro da B, C e D: hipóteses absurdas sem respaldo biológico ou hidrológico.'
+        comment: 'Gabarito: B. As UHEs a fio d\'água criam remansos e enseadas que favorecem anofelinos nas margens e mosquitos Mansonia associados a macrófitas aquáticas flutuantes (como o aguapé). Erro da C, D e A: hipóteses absurdas sem respaldo biológico ou hidrológico.'
       },
       {
         q: '[Autoral] Em relação à biologia e ao controle de larvas do mosquito do gênero Mansonia em reservatórios hidrelétricos e represas, assinale a particularidade técnica CORRETA:',
         options: [
-          'As larvas e pupas de Mansonia perfuram as raízes de macrófitas aquáticas para respirar o ar de seus tecidos internos, de modo que larvicidas biológicos de ação superficial são ineficazes, exigindo o manejo físico das plantas aquáticas.',
-          'As larvas de Mansonia respiram exclusivamente na superfície livre da água e morrem com qualquer sabão neutro.',
           'O mosquito Mansonia é o vetor exclusivo da doença de Chagas nas matas ciliares.',
-          'As pupas de Mansonia transformam-se em pequenos peixes predadores de larvas de Aedes.'
+          'As pupas de Mansonia transformam-se em pequenos peixes predadores de larvas de Aedes.',
+          'As larvas e pupas de Mansonia perfuram as raízes de macrófitas aquáticas para respirar o ar de seus tecidos internos, de modo que larvicidas biológicos de ação superficial são ineficazes, exigindo o manejo físico das plantas aquáticas.',
+          'As larvas de Mansonia respiram exclusivamente na superfície livre da água e morrem com qualquer sabão neutro.'
         ],
-        ans: 0,
+        ans: 2,
         difficulty: 'Intermediário',
         questionType: 'Biologia Vetorial',
-        comment: 'Gabarito: A. O sifão respiratório adaptado de larvas e pupas de Mansonia fixa-se nas raízes de plantas aquáticas flutuantes (macrófitas) para extrair oxigênio submerso. Por isso, larvicidas que atuam na película superficial não surtem efeito, demandando a remoção física das macrófitas. Erro da B: não dependem da película superficial; erro da C: doença de Chagas é transmitida por triatomíneos (barbeiros); erro da D: são insetos dípteros, não peixes.'
+        comment: 'Gabarito: C. O sifão respiratório adaptado de larvas e pupas de Mansonia fixa-se nas raízes de plantas aquáticas flutuantes (macrófitas) para extrair oxigênio submerso. Por isso, larvicidas que atuam na película superficial não surtem efeito, demandando a remoção física das macrófitas. Erro da D: não dependem da película superficial; erro da A: doença de Chagas é transmitida por triatomíneos (barbeiros); erro da B: são insetos dípteros, não peixes.'
       },
       {
         q: '[Autoral] O Marco Legal do Saneamento Básico (Lei Federal nº 14.026/2020) estabelece metas de universalização de 99% de água potável e 90% de coleta e tratamento de esgoto até 2033. Em Porto Velho, o déficit histórico de esgotamento sanitário (menos de 10% de cobertura) e a intermitência no fornecimento de água afetam diretamente o trabalho do ACE ao:',
         options: [
-          'Estimular o armazenamento de água doméstica em tambores e caixas baixas no chão (Depósitos do Tipo A2), que concentram criadouros de Aedes aegypti, além de esgoto a céu aberto favorecendo roedores e leptospirose.',
           'Eliminar qualquer risco de dengue ou leptospirose em todo o perímetro urbano.',
           'Substituir a necessidade de visitas do ACE por robôs submarinos municipais.',
-          'Impedir a reprodução de insetos em recipientes artificiais.'
+          'Impedir a reprodução de insetos em recipientes artificiais.',
+          'Estimular o armazenamento de água doméstica em tambores e caixas baixas no chão (Depósitos do Tipo A2), que concentram criadouros de Aedes aegypti, além de esgoto a céu aberto favorecendo roedores e leptospirose.'
         ],
-        ans: 0,
+        ans: 3,
         difficulty: 'Fácil',
         questionType: 'Saneamento e Saúde',
-        comment: 'Gabarito: A. A precariedade do saneamento e abastecimento de água induz as famílias a estocar água em tonéis/tambores (depósitos A2 do LIRAa), principais focos de Aedes na cidade, enquanto esgoto a céu aberto atrai roedores (leptospirose). Erro da B e D: a precariedade sanitária amplifica e não elimina os riscos vetoriais; erro da C: o trabalho do ACE é presencial e essencial.'
+        comment: 'Gabarito: D. A precariedade do saneamento e abastecimento de água induz as famílias a estocar água em tonéis/tambores (depósitos A2 do LIRAa), principais focos de Aedes na cidade, enquanto esgoto a céu aberto atrai roedores (leptospirose). Erro da A e C: a precariedade sanitária amplifica e não elimina os riscos vetoriais; erro da B: o trabalho do ACE é presencial e essencial.'
       },
       {
         q: '[Autoral] Um Agente de Combate às Endemias designado para atuar no distrito de Nova Califórnia (Código 351) e outro designado para São Carlos do Jamari (Código 354) vivenciarão desafios de deslocamento e perfis territoriais distintos. Sobre esses dois distritos de Porto Velho, assinale a afirmativa CORRETA:',
         options: [
+          'Nova Califórnia e São Carlos são bairros centrais a 50 metros da sede da Prefeitura de Porto Velho.',
           'Nova Califórnia situa-se no extremo oeste do Eixo da BR-364 (divisa com o Acre) com acesso rodoviário pavimentado contínuo; enquanto São Carlos localiza-se no Baixo Madeira a jusante da capital, com acesso predominantemente fluvial pelo Rio Madeira.',
           'São Carlos possui linha de metrô de superfície diária e Nova Califórnia só pode ser acessada de canoa a remo.',
-          'Ambos os distritos ficam na orla da Praia de Santos no litoral paulista.',
-          'Nova Califórnia e São Carlos são bairros centrais a 50 metros da sede da Prefeitura de Porto Velho.'
+          'Ambos os distritos ficam na orla da Praia de Santos no litoral paulista.'
         ],
-        ans: 0,
+        ans: 1,
         difficulty: 'Intermediário',
         questionType: 'Distritos de Porto Velho',
-        comment: 'Gabarito: A. Nova Califórnia situa-se a cerca de 360 km da sede na BR-364 sentido Acre (polo agroflorestal do RECA); São Carlos situa-se a jusante no Rio Madeira, acessível por barco/voadeira no Baixo Madeira. Erro da B, C e D: trazem informações geográficas e logísticas incorretas.'
+        comment: 'Gabarito: B. Nova Califórnia situa-se a cerca de 360 km da sede na BR-364 sentido Acre (polo agroflorestal do RECA); São Carlos situa-se a jusante no Rio Madeira, acessível por barco/voadeira no Baixo Madeira. Erro da C, D e A: trazem informações geográficas e logísticas incorretas.'
       },
       {
         q: '[Autoral] No distrito rural de União Bandeirantes (situado a cerca de 160 km de Porto Velho, com acesso pela BR-364 e pela rodovia estadual RO-490 em leito natural de terra batida), as características epidemiológicas e os desafios operacionais do ACE no período chuvoso (“inverno amazônico”) envolvem principalmente:',
         options: [
-          'Extensas linhas e ramais rurais com tráfego prejudicado por lamaçal e atoleiros, com vigilância voltada à leishmaniose tegumentar em áreas de desmatamento/fronteira agrícola, além de malária e acidentes com animais peçonhentos.',
-          'Apenas vistorias em apartamentos de edifícios de 40 andares servidos por helipontos.',
           'Nenhuma necessidade de visita do ACE por ser uma área desprovida de vegetação ou moradias humanas.',
-          'Inexistência de chuvas durante os meses de dezembro a março.'
+          'Inexistência de chuvas durante os meses de dezembro a março.',
+          'Extensas linhas e ramais rurais com tráfego prejudicado por lamaçal e atoleiros, com vigilância voltada à leishmaniose tegumentar em áreas de desmatamento/fronteira agrícola, além de malária e acidentes com animais peçonhentos.',
+          'Apenas vistorias em apartamentos de edifícios de 40 andares servidos por helipontos.'
         ],
-        ans: 0,
+        ans: 2,
         difficulty: 'Intermediário',
         questionType: 'Caso Prático ACE',
-        comment: 'Gabarito: A. União Bandeirantes é polo leiteiro com grande malha de estradas vicinais (linhas e ramais); no inverno amazônico as estradas de terra tornam-se de difícil trafegabilidade; a proximidade com a FLONA Bom Futuro e TI Karipuna exige vigilância intensiva de leishmaniose tegumentar (flebotomíneos), malária e ofidismo. Erro da B: trata-se de distrito rural agropastoril e não de metrópole verticalizada; erro da C e D: possui grande população residente e o inverno amazônico é marcado por chuvas torrenciais.'
+        comment: 'Gabarito: C. União Bandeirantes é polo leiteiro com grande malha de estradas vicinais (linhas e ramais); no inverno amazônico as estradas de terra tornam-se de difícil trafegabilidade; a proximidade com a FLONA Bom Futuro e TI Karipuna exige vigilância intensiva de leishmaniose tegumentar (flebotomíneos), malária e ofidismo. Erro da D: trata-se de distrito rural agropastoril e não de metrópole verticalizada; erro da A e B: possui grande população residente e o inverno amazônico é marcado por chuvas torrenciais.'
       }
     ],
     flashcards: [
@@ -832,11 +846,26 @@ A vasta extensão territorial de Porto Velho (34.090,952 km²) organiza-se em tr
         'Porque as larvas e pupas de Mansonia não sobem à superfície para respirar; possuem sifão modificado que perfura as raízes submersas de macrófitas aquáticas (como o aguapé), absorvendo o oxigênio interno da planta.'
       ],
       [
-        'Quais são os 3 grandes eixos de deslocamento dos 15 distritos rurais e ribeirinhos de Porto Velho?',
-        '1) Eixo BR-364 / Ponta do Abunã (rodoviário pavimentado); 2) Eixo Rural / Bacia Leiteira (RO-490 em terra batida / ramais); 3) Eixo Baixo Madeira (transporte fluvial exclusivo pelo Rio Madeira a jusante).'
+        'Quais são três referências de deslocamento no território de Porto Velho?',
+        '1) Eixo BR-364 / Ponta do Abunã (rodoviário pavimentado); 2) Eixo Rural / Bacia Leiteira (RO-490 em terra batida / ramais); 3) Eixo Baixo Madeira (deslocamento predominantemente fluvial, com localidades de acesso misto).'
       ]
     ],
     references: [
+      {
+        title: 'Prefeitura de Porto Velho — Divisão territorial',
+        url: 'https://www.portovelho.ro.gov.br/artigo/51804',
+        section: 'Divisão municipal em 14 distritos.'
+      },
+      {
+        title: 'Geoportal — São Carlos',
+        url: 'https://geoportal.portovelho.ro.gov.br/distritos/sao_carlos.html',
+        section: 'Terra Caída na relação de localidades de São Carlos.'
+      },
+      {
+        title: 'IBGP — Edital 25/2026, Anexo I Retif. 1',
+        url: 'https://novo.ibgpconcursos.com.br/rest/concurso/download/edital/24358?file=site%2Fanexos%2F790%2F01+-+ANEXO+I+-+REQUISITOS_Retif+1.pdf#page=14',
+        section: 'Códigos de lotação Nova Califórnia 351 e São Carlos 354.'
+      },
       {
         title: 'Instituto Trata Brasil — Ranking do Saneamento Básico nas 100 Maiores Cidades',
         url: 'https://tratabrasil.org.br/ranking-do-saneamento-2024/',

@@ -53,23 +53,23 @@ SIRGAS 2000 é o datum oficial do Brasil (IBGE). Modelo Vetorial: Ponto (foco), 
 
 [Autoral] No trabalho de Reconhecimento Geográfico (RG) desenvolvido pelo ACE na SEMUSA Porto Velho, utiliza-se a tecnologia GNSS para a coleta de coordenadas espaciais. De acordo com as normas do IBGE, o sistema geodésico de referência oficial do Brasil é o:
 
-- A) SIRGAS 2000 (Sistema de Referência Geocêntrico para as Américas 2000).
-- B) Córrego Alegre de 1920.
-- C) Datum de Greenwich de 1884.
-- D) SAD 69 (South American Datum 1969), que substituiu definitivamente o SIRGAS 2000 em 2024.
+- A) Datum de Greenwich de 1884.
+- B) SAD 69 (South American Datum 1969), que substituiu definitivamente o SIRGAS 2000 em 2024.
+- C) SIRGAS 2000 (Sistema de Referência Geocêntrico para as Américas 2000).
+- D) Córrego Alegre de 1920.
 
-**Gabarito: A.** Gabarito: A. O SIRGAS 2000 é o datum oficial do Brasil desde 2005 (Decreto nº 5.334/2005 e Resolução IBGE nº 1/2005). Erro da B e D: Córrego Alegre e SAD 69 são data legados já descontinuados como padrão oficial; erro da C: meridiano de Greenwich é referência de longitude, não datum geodésico geocêntrico brasileiro.
+**Gabarito: C.** Gabarito: C. O SIRGAS 2000 é o datum oficial do Brasil desde 2005 (Decreto nº 5.334/2005 e Resolução IBGE nº 1/2005). Erro da D e B: Córrego Alegre e SAD 69 são data legados já descontinuados como padrão oficial; erro da A: meridiano de Greenwich é referência de longitude, não datum geodésico geocêntrico brasileiro.
 
 ### Questão 2
 
 [Autoral] Em um Sistema de Informações Geográficas (SIG) utilizado pela vigilância ambiental para mapeamento de vetores, as feições espaciais correspondentes a um foco de mosquito, a uma vala de drenagem urbana e à área total de um quarteirão sanitário são modeladas no formato vetorial, respectivamente, por:
 
-- A) Ponto, linha e polígono.
-- B) Polígono, ponto e pixel.
-- C) Pixel, matriz e tabela.
-- D) Linha, ponto e voxel.
+- A) Polígono, ponto e pixel.
+- B) Pixel, matriz e tabela.
+- C) Linha, ponto e voxel.
+- D) Ponto, linha e polígono.
 
-**Gabarito: A.** Gabarito: A. No modelo vetorial de SIG: coordenadas pontuais (focos, ovitrampas, PEs) são Pontos; feições lineares unidimensionais (ruas, valas, rios, rotas) são Linhas; áreas bidimensionais fechadas (quarteirões, bairros, estratos) são Polígonos. Erro da B, C e D: invertem as primitivas ou misturam com o modelo matricial/raster (pixel).
+**Gabarito: D.** Gabarito: D. No modelo vetorial de SIG: coordenadas pontuais (focos, ovitrampas, PEs) são Pontos; feições lineares unidimensionais (ruas, valas, rios, rotas) são Linhas; áreas bidimensionais fechadas (quarteirões, bairros, estratos) são Polígonos. Erro da A, B e C: invertem as primitivas ou misturam com o modelo matricial/raster (pixel).
 
 ### Questão 3
 
@@ -86,12 +86,12 @@ SIRGAS 2000 é o datum oficial do Brasil (IBGE). Modelo Vetorial: Ponto (foco), 
 
 [Autoral] Em relação à inovação biotecnológica do Método Wolbachia aplicada no controle das arboviroses urbanas (Dengue, Zika e Chikungunya), assinale a afirmativa CORRETA:
 
-- A) Os mosquitos Aedes aegypti são inoculados com a bactéria intracelular natural Wolbachia pipientis, que reduz a replicação viral no vetor, sendo o método autossustentável por herança materna e não transgênico.
-- B) Trata-se de um mosquito transgênico modificado com DNA de peixes árticos para esterilizar fêmeas de abelhas nativas.
-- C) A bactéria Wolbachia é altamente infecciosa e fatal para seres humanos quando transmitida pela picada do mosquito.
-- D) O método consiste em aplicar antibióticos clorados na água das torneiras domésticas de toda a cidade.
+- A) O método consiste em aplicar antibióticos clorados na água das torneiras domésticas de toda a cidade.
+- B) Os mosquitos Aedes aegypti são inoculados com a bactéria intracelular natural Wolbachia pipientis, que reduz a replicação viral no vetor, sendo o método autossustentável por herança materna e não transgênico.
+- C) Trata-se de um mosquito transgênico modificado com DNA de peixes árticos para esterilizar fêmeas de abelhas nativas.
+- D) A bactéria Wolbachia é altamente infecciosa e fatal para seres humanos quando transmitida pela picada do mosquito.
 
-**Gabarito: A.** Gabarito: A. O Método Wolbachia (Fiocruz/WMP) não envolve transgenia: a bactéria natural Wolbachia impede a replicação dos vírus no Aedes e é transmitida às novas gerações de mosquitos pelas fêmeas, sem risco a humanos. Erro da B: não é transgênico; erro da C: Wolbachia não infecta humanos nem vertebrados; erro da D: não utiliza antibióticos em redes de água.
+**Gabarito: B.** Gabarito: B. O Método Wolbachia (Fiocruz/WMP) não envolve transgenia: a bactéria natural Wolbachia impede a replicação dos vírus no Aedes e é transmitida às novas gerações de mosquitos pelas fêmeas, sem risco a humanos. Erro da C: não é transgênico; erro da D: Wolbachia não infecta humanos nem vertebrados; erro da A: não utiliza antibióticos em redes de água.
 
 ### Questão 5
 
@@ -120,6 +120,7 @@ Esquema de 2 doses com intervalo de 3 meses (90 dias) por via subcutânea; é co
 
 ## Referências de consulta
 
+- [INPE — Monitoramento do desmatamento](https://www.gov.br/inpe/pt-br/acesso-a-informacao/perguntas-frequentes/principais-produtos-e-servicos-do-inpe/monitoramento-do-territorio-florestas/como-se-monitora-o-desmatamento) — Taxas anuais do PRODES e alertas DETER.
 - [Fiocruz / World Mosquito Program — Método Wolbachia](https://portal.fiocruz.br/noticia/metodo-wolbachia-estrategia-inovadora-no-combate-arboviroses) — Bactéria Wolbachia, transmissão materna, bloqueio viral e segurança ambiental.
 - [Ministério da Saúde / CONITEC — Incorporação da Vacina Qdenga no SUS](https://www.gov.br/saude/pt-br/assuntos/noticias/2023/dezembro/ministerio-da-saude-incorpora-vacina-contra-a-dengue-ao-sus) — Esquema vacinal de 2 doses com intervalo de 3 meses e contraindicações.
 - [INPE — Monitoramento de Desmatamento na Amazônia (PRODES e DETER)](https://www.gov.br/inpe/pt-br/acesso-a-informacao/perguntas-frequentes/principais-produtos-e-servicos-do-inpe/monitoramento-do-territorio-florestas/como-se-monitora-o-desmatamento) — Diferenças metodológicas entre taxa anual consolidada (PRODES) e alertas (DETER).

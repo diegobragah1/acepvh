@@ -60,36 +60,36 @@ Ordem importa = Arranjo (cargos, senhas); Ordem não importa = Combinação (com
 
 ### Questão 2
 
-[Autoral] Em uma unidade de vigilância, 6 agentes precisam ser distribuídos para ocupar duas funções específicas e distintas: 1 Coordenador de Campo e 1 Operador de Termonebulizador (fumacê). De quantas maneiras diferentes essas duas funções podem ser preenchidas?
+[Autoral] Em uma unidade de vigilância, 6 agentes precisam ser distribuídos para ocupar duas funções específicas e distintas: 1 Coordenador de Campo e 1 Operador de Termonebulizador (fumacê). Cada função deve ser ocupada por um agente diferente. De quantas maneiras essas duas funções podem ser preenchidas?
 
-- A) 30 maneiras distintas.
-- B) 15 maneiras distintas.
-- C) 36 maneiras distintas.
-- D) 12 maneiras distintas.
+- A) 15 maneiras distintas.
+- B) 36 maneiras distintas.
+- C) 12 maneiras distintas.
+- D) 30 maneiras distintas.
 
-**Gabarito: A.** Gabarito: A. Como as duas funções são distintas e hierarquizadas (Coordenador ≠ Operador), a ordem de escolha altera o resultado. Trata-se de um Arranjo Simples de 6 elementos tomados 2 a 2: A(6, 2) = 6 × 5 = 30 maneiras (pelo PFC: 6 opções para o 1º cargo × 5 para o 2º cargo). Erro da B: 15 resulta de dividir por 2! (Combinação Simples), que só seria aplicável se as funções fossem idênticas; erro da C: admite a mesma pessoa ocupando os dois cargos (6 × 6); erro da D: soma 6 + 6.
+**Gabarito: D.** Gabarito: D. Como as duas funções são distintas (Coordenador ≠ Operador), a ordem de escolha altera o resultado. Trata-se de um Arranjo Simples de 6 elementos tomados 2 a 2: A(6, 2) = 6 × 5 = 30 maneiras (pelo PFC: 6 opções para o 1º cargo × 5 para o 2º cargo). Erro da A: 15 resulta de dividir por 2! (Combinação Simples), que só seria aplicável se as funções fossem idênticas; erro da B: admite a mesma pessoa ocupando os dois cargos (6 × 6); erro da C: soma 6 + 6.
 
 ### Questão 3
 
 [Autoral] Quantos anagramas distintos podem ser formados com todas as letras da palavra DENGUE (que possui 6 letras com a repetição da letra E)?
 
-- A) 360 anagramas.
-- B) 720 anagramas.
+- A) 720 anagramas.
+- B) 360 anagramas.
 - C) 120 anagramas.
 - D) 36 anagramas.
 
-**Gabarito: A.** Gabarito: A. A palavra DENGUE possui 6 letras no total (D, E, N, G, U, E), com a letra E repetida 2 vezes. Aplica-se a fórmula da Permutação com Repetição: P₆^(2) = 6! ÷ 2! = (6 × 5 × 4 × 3 × 2 × 1) ÷ 2 = 720 ÷ 2 = 360 anagramas distintos. Erro da B: calcula 6! = 720 (Permutação Simples), sem descontar a repetição da letra E; erro da C: 120 é 5!; erro da D: calcula 6² = 36.
+**Gabarito: B.** Gabarito: B. A palavra DENGUE possui 6 letras no total (D, E, N, G, U, E), com a letra E repetida 2 vezes. Aplica-se a fórmula da Permutação com Repetição: P₆^(2) = 6! ÷ 2! = (6 × 5 × 4 × 3 × 2 × 1) ÷ 2 = 720 ÷ 2 = 360 anagramas distintos. Erro da A: calcula 6! = 720 (Permutação Simples), sem descontar a repetição da letra E; erro da C: 120 é 5!; erro da D: calcula 6² = 36.
 
 ### Questão 4
 
 [Autoral] Uma equipe sanitária é composta por 4 agentes veteranos e 3 agentes novatos. Deseja-se formar uma comissão de 3 agentes para vistoriar um ponto estratégico, exigindo-se que haja PELO MENOS 1 agente veterano na comissão. Quantas comissões distintas podem ser formadas?
 
-- A) 34 comissões distintas.
-- B) 35 comissões distintas.
-- C) 12 comissões distintas.
+- A) 35 comissões distintas.
+- B) 12 comissões distintas.
+- C) 34 comissões distintas.
 - D) 30 comissões distintas.
 
-**Gabarito: A.** Gabarito: A. Pelo método do complementar: Total geral de comissões possíveis com 3 agentes escolhidos entre os 7 (4 veteranos + 3 novatos): C(7, 3) = (7 × 6 × 5) ÷ (3 × 2 × 1) = 35 comissões. O único caso proibido pela restrição ("ao menos 1 veterano") é a comissão formada exclusivamente por novatos (0 veteranos), ou seja, escolher os 3 novatos entre os 3 existentes: C(3, 3) = 1 comissão. Subtraindo o caso proibido do total: 35 - 1 = 34 comissões válidas. Erro da B: 35 inclui a comissão formada apenas por novatos; erro da C: multiplica 4 × 3; erro da D: contagem parcial incompleta.
+**Gabarito: C.** Gabarito: C. Pelo método do complementar: Total geral de comissões possíveis com 3 agentes escolhidos entre os 7 (4 veteranos + 3 novatos): C(7, 3) = (7 × 6 × 5) ÷ (3 × 2 × 1) = 35 comissões. O único caso proibido pela restrição ("ao menos 1 veterano") é a comissão formada exclusivamente por novatos (0 veteranos), ou seja, escolher os 3 novatos entre os 3 existentes: C(3, 3) = 1 comissão. Subtraindo o caso proibido do total: 35 - 1 = 34 comissões válidas. Erro da A: 35 inclui a comissão formada apenas por novatos; erro da B: multiplica 4 × 3; erro da D: contagem parcial incompleta.
 
 ### Questão 5
 

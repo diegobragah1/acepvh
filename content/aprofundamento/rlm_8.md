@@ -59,56 +59,56 @@ Espaço amostral equiprovável permite usar casos favoráveis / possíveis. Sem 
 
 [Autoral] Em uma caixa de transporte térmico do laboratório de entomologia há 3 frascos com amostras de Aedes aegypti e 2 frascos com amostras de Culex quinquefasciatus. Se o agente retirar sucessivamente dois frascos ao acaso e SEM REPOSIÇÃO, qual é a probabilidade de ambos os frascos retirados serem de Aedes aegypti?
 
-- A) 3/10 (ou 30%).
-- B) 9/25 (ou 36%).
-- C) 2/5 (ou 40%).
+- A) 9/25 (ou 36%).
+- B) 2/5 (ou 40%).
+- C) 3/10 (ou 30%).
 - D) 1/2 (ou 50%).
 
-**Gabarito: A.** Gabarito: A. Na primeira retirada, há 3 frascos favoráveis entre 5 no total: P(1ª ser Aedes) = 3/5. Como não há reposição, restam 4 frascos na caixa, sendo 2 de Aedes: P(2ª ser Aedes | 1ª foi Aedes) = 2/4 = 1/2. Pela regra da multiplicação: P(ambas Aedes) = (3/5) × (2/4) = 6/20 = 3/10 = 30%. Erro da B: 9/25 = (3/5) × (3/5) é a probabilidade caso houvesse reposição do frasco; erro da C: 2/5 considera apenas o evento simples de Culex; erro da D: 1/2 é a probabilidade isolada da segunda retirada.
+**Gabarito: C.** Gabarito: C. Na primeira retirada, há 3 frascos favoráveis entre 5 no total: P(1ª ser Aedes) = 3/5. Como não há reposição, restam 4 frascos na caixa, sendo 2 de Aedes: P(2ª ser Aedes | 1ª foi Aedes) = 2/4 = 1/2. Pela regra da multiplicação: P(ambas Aedes) = (3/5) × (2/4) = 6/20 = 3/10 = 30%. Erro da A: 9/25 = (3/5) × (3/5) é a probabilidade caso houvesse reposição do frasco; erro da B: 2/5 considera apenas o evento simples de Culex; erro da D: 1/2 é a probabilidade isolada da segunda retirada.
 
 ### Questão 2
 
 [Autoral] No calendário de plantões da SEMUSA, sabe-se que o dia 1º de março de determinado ano não bissexto caiu em uma segunda-feira. Em qual dia da semana cairá o dia 31 de março desse mesmo mês?
 
-- A) Quarta-feira.
-- B) Segunda-feira.
+- A) Segunda-feira.
+- B) Quarta-feira.
 - C) Terça-feira.
 - D) Quinta-feira.
 
-**Gabarito: A.** Gabarito: A. Entre o dia 1º e o dia 31 transcorrem exatamente 31 - 1 = 30 dias. Como os dias da semana possuem periodicidade cíclica de 7 dias, divide-se o deslocamento por 7: 30 = 7 × 4 + 2 (isto é, 4 semanas completas e resto de 2 dias). Avançando 2 dias a partir de segunda-feira: 1 dia = terça-feira; 2 dias = quarta-feira. Erro da B: seria segunda-feira se o resto fosse zero (ex.: após 28 dias); erro da C: terça-feira seria resto 1 (29 dias de transcurso); erro da D: quinta-feira seria resto 3 (31 dias de transcurso).
+**Gabarito: B.** Gabarito: B. Entre o dia 1º e o dia 31 transcorrem exatamente 31 - 1 = 30 dias. Como os dias da semana possuem periodicidade cíclica de 7 dias, divide-se o deslocamento por 7: 30 = 7 × 4 + 2 (isto é, 4 semanas completas e resto de 2 dias). Avançando 2 dias a partir de segunda-feira: 1 dia = terça-feira; 2 dias = quarta-feira. Erro da A: seria segunda-feira se o resto fosse zero (ex.: após 28 dias); erro da C: terça-feira seria resto 1 (29 dias de transcurso); erro da D: quinta-feira seria resto 3 (31 dias de transcurso).
 
 ### Questão 3
 
 [Autoral] Em um lote de 20 lâminas analisadas pela equipe de malária da SEMUSA em Porto Velho, 12 vieram do distrito de Calama (das quais 4 foram positivas) e 8 vieram do distrito de Nazaré (das quais 2 foram positivas). Selecionando-se aleatoriamente uma lâmina desse lote e sabendo-se que ela é oriunda de Calama, qual é a probabilidade condicional de ela ser positiva?
 
-- A) 1/3 (ou 4/12).
-- B) 3/10 (ou 6/20).
-- C) 1/4 (ou 2/8).
-- D) 3/5 (ou 12/20).
+- A) 3/10 (ou 6/20).
+- B) 1/4 (ou 2/8).
+- C) 3/5 (ou 12/20).
+- D) 1/3 (ou 4/12).
 
-**Gabarito: A.** Gabarito: A. A informação condicional ("sabendo-se que veio de Calama") reduz o espaço amostral relevante exclusivamente às 12 lâminas provenientes de Calama (denominador = 12). Dentre essas 12 lâminas, exatamente 4 são positivas (numerador = 4). Portanto, P(Positiva | Calama) = 4/12 = 1/3. Erro da B: 6/20 = 3/10 é a probabilidade incondicional de encontrar uma lâmina positiva no lote todo; erro da C: 2/8 = 1/4 refere-se à taxa de Nazaré; erro da D: 12/20 = 3/5 é a proporção de lâminas de Calama no lote.
+**Gabarito: D.** Gabarito: D. A informação condicional ("sabendo-se que veio de Calama") reduz o espaço amostral relevante exclusivamente às 12 lâminas provenientes de Calama (denominador = 12). Dentre essas 12 lâminas, exatamente 4 são positivas (numerador = 4). Portanto, P(Positiva | Calama) = 4/12 = 1/3. Erro da A: 6/20 = 3/10 é a probabilidade incondicional de encontrar uma lâmina positiva no lote todo; erro da B: 2/8 = 1/4 refere-se à taxa de Nazaré; erro da C: 12/20 = 3/5 é a proporção de lâminas de Calama no lote.
 
 ### Questão 4
 
-[Autoral] Em uma gaveta do laboratório de campo há 4 frascos lacrados de larvicida líquido, 5 frascos de inseticida concentrado e 3 frascos de repelente térmico, todos com frascos idênticos ao tato. Quantos frascos no MÍNIMO o ACE deve retirar da gaveta no escuro (às cegas) para ter a CERTEZA MATEMÁTICA ABSOLUTA de retirar pelo menos 2 frascos de inseticida concentrado?
+[Autoral] Em uma gaveta do laboratório de campo há 4 frascos lacrados de larvicida líquido, 5 frascos de inseticida concentrado e 3 frascos de repelente térmico, todos com frascos idênticos ao tato. Quantos frascos no MÍNIMO o ACE deve retirar da gaveta sem olhar e sem reposição para ter a CERTEZA MATEMÁTICA ABSOLUTA de retirar pelo menos 2 frascos de inseticida concentrado?
 
 - A) 9 frascos.
 - B) 2 frascos.
 - C) 7 frascos.
 - D) 11 frascos.
 
-**Gabarito: A.** Gabarito: A. Pelo Princípio das Gavetas de Dirichlet (pior caso possível): o agente retira primeiro todos os frascos que NÃO são inseticida (todos os 4 de larvicida + todos os 3 de repelente = 7 frascos). Nesse ponto mais desfavorável, todos os frascos restantes na gaveta são obrigatoriamente de inseticida concentrado. Para garantir 2 frascos desse tipo, basta retirar mais 2 frascos: 7 + 2 = 9 frascos. Erro da B: 2 é a melhor hipótese possível (sorte), não garantia; erro da C: 7 frascos no pior caso poderiam ser todos os larvicidas e repelentes, sem nenhum inseticida; erro da D: 11 frascos é excessivo (sobraria apenas 1 na gaveta).
+**Gabarito: A.** Gabarito: A. Pelo Princípio das Gavetas de Dirichlet (pior caso possível): o agente retira primeiro todos os frascos que NÃO são inseticida (todos os 4 de larvicida + todos os 3 de repelente = 7 frascos). Nesse ponto mais desfavorável, todos os frascos restantes na gaveta são obrigatoriamente de inseticida concentrado. Após 8 retiradas, ainda é possível ter 7 de outras categorias e apenas 1 da categoria-alvo. Na 9ª retirada, restam somente frascos da categoria-alvo, então 9 é o mínimo. Erro da B: 2 é a melhor hipótese possível (sorte), não garantia; erro da C: 7 frascos no pior caso poderiam ser todos os larvicidas e repelentes, sem nenhum inseticida; erro da D: 11 frascos é excessivo (sobraria apenas 1 na gaveta).
 
 ### Questão 5
 
-[Autoral] Uma equipe de agentes em treinamento sobe uma escadaria de acesso a reservatórios elevados. Em cada etapa do exercício, o agente sobe 4 degraus e, em seguida, desce 1 degrau. Sabendo que a escadaria possui 31 degraus no total e que o exercício se encerra assim que o agente pisa no 31º degrau (não havendo recuo ao atingir o topo), em quantas etapas de subida o agente alcançará pela primeira vez o topo da escadaria?
+[Autoral] Uma equipe de agentes em treinamento sobe uma escadaria de acesso a reservatórios elevados. Partindo do piso, antes do primeiro degrau, em cada etapa do exercício o agente sobe 4 degraus e, em seguida, desce 1 degrau. Sabendo que a escadaria possui 31 degraus no total e que o exercício se encerra assim que o agente pisa no 31º degrau (não havendo recuo ao atingir o topo), em quantas etapas de subida o agente alcançará pela primeira vez o topo da escadaria?
 
-- A) 10 etapas de subida.
-- B) 11 etapas de subida.
+- A) 11 etapas de subida.
+- B) 10 etapas de subida.
 - C) 9 etapas de subida.
 - D) 31 etapas de subida.
 
-**Gabarito: A.** Gabarito: A. Em cada etapa completa com recuo, o avanço líquido é de 4 - 1 = 3 degraus. No entanto, na etapa final de subida o agente sobe 4 degraus e atinge o topo de 31 degraus sem recuar. Portanto, antes da etapa final ele precisa atingir pelo menos 31 - 4 = 27 degraus. Com avanço líquido de 3 degraus por etapa: 27 ÷ 3 = 9 etapas completas (ao fim da 9ª etapa ele está no degrau 9 × 3 = 27). Na 10ª etapa, ele sobe 4 degraus: 27 + 4 = 31 degraus, atingindo o topo. Erro da B: divide 31 ÷ 3 ≈ 10,33 e arredonda para 11 sem deduzir o avanço final sem recuo; erro da C: na 9ª etapa ele está no degrau 27; erro da D: considera avanço de apenas 1 degrau por etapa.
+**Gabarito: B.** Gabarito: B. Em cada etapa completa com recuo, o avanço líquido é de 4 - 1 = 3 degraus. No entanto, na etapa final de subida o agente sobe 4 degraus e atinge o topo de 31 degraus sem recuar. Portanto, antes da etapa final ele precisa atingir pelo menos 31 - 4 = 27 degraus. Com avanço líquido de 3 degraus por etapa: 27 ÷ 3 = 9 etapas completas (ao fim da 9ª etapa ele está no degrau 9 × 3 = 27). Na 10ª etapa, ele sobe 4 degraus: 27 + 4 = 31 degraus, atingindo o topo. Erro da A: divide 31 ÷ 3 ≈ 10,33 e arredonda para 11 sem deduzir o avanço final sem recuo; erro da C: na 9ª etapa ele está no degrau 27; erro da D: considera avanço de apenas 1 degrau por etapa.
 
 ## Flashcards
 

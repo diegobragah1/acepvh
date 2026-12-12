@@ -6,7 +6,7 @@ Uma razão expressa a divisão entre duas grandezas $a$ e $b$ ($b \neq 0$). Uma 
 - **Grandezas Inversamente Proporcionais**: quando a multiplicação de uma grandeza por $k$ divide a outra por $k$, mantendo constante o produto ($x \cdot y = k \implies y = \frac{k}{x}$).
 - **Divisão Proporcional**:
   * Em partes diretamente proporcionais a $p_1, p_2$: somam-se as partes e estabelece-se a constante $k = \frac{\text{Total}}{p_1 + p_2}$;
-  * Em partes inversamente proporcionais a $q_1, q_2$: divide-se em partes diretamente proporcionais aos inversos $\frac{1}{q_1}, \frac{1}{q_2}$ (multiplicando-se pelo MMC dos denominadores).
+  * Com critérios estritamente positivos, em partes inversamente proporcionais a $q_1, q_2$: divide-se em partes diretamente proporcionais aos inversos $\frac{1}{q_1}, \frac{1}{q_2}$ (multiplicando-se pelo MMC dos denominadores).
 
 ### 2. Método do Processo/Produto para Regra de Três Composta
 O método tradicional de setas para cima e para baixo gera frequentes ambiguidades em problemas com 4 ou mais grandezas. O método analítico do **Processo/Produto** (Causa e Efeito) segrega os fatores com base na função que desempenham:
@@ -53,12 +53,12 @@ Grandezas proporcionais obedecem a uma taxa unitária constante. O método Proce
 
 [Autoral] Em uma ação de controle vetorial da SEMUSA, 4 agentes de endemias, trabalhando 6 horas por dia durante 3 dias, inspecionam 360 imóveis em condições normais de terreno. Mantendo o mesmo ritmo de trabalho e a mesma produtividade individual, quantos imóveis serão inspecionados por 6 agentes trabalhando 5 horas por dia durante 4 dias?
 
-- A) 600 imóveis.
-- B) 300 imóveis.
-- C) 480 imóveis.
-- D) 720 imóveis.
+- A) 300 imóveis.
+- B) 480 imóveis.
+- C) 720 imóveis.
+- D) 600 imóveis.
 
-**Gabarito: A.** Gabarito: A. Pelo método Processo/Produto: Processo 1 = 4 agentes × 6 h/dia × 3 dias = 72 agente-horas; Produto 1 = 360 imóveis. Taxa de produtividade = 360 ÷ 72 = 5 imóveis por agente-hora. No novo cenário: Processo 2 = 6 agentes × 5 h/dia × 4 dias = 120 agente-horas. Produto 2 = 120 × 5 = 600 imóveis. Erro da B: 300 subestima o esforço da equipe ampliada; erro da C: 480 calcula incorretamente a relação de horas; erro da D: 720 duplica erroneamente os 360 imóveis.
+**Gabarito: D.** Gabarito: D. Pelo método Processo/Produto: Processo 1 = 4 agentes × 6 h/dia × 3 dias = 72 agente-horas; Produto 1 = 360 imóveis. Taxa de produtividade = 360 ÷ 72 = 5 imóveis por agente-hora. No novo cenário: Processo 2 = 6 agentes × 5 h/dia × 4 dias = 120 agente-horas. Produto 2 = 120 × 5 = 600 imóveis. Erro da A: 300 subestima o esforço da equipe ampliada; erro da B: 480 calcula incorretamente a relação de horas; erro da C: 720 duplica erroneamente os 360 imóveis.
 
 ### Questão 2
 
@@ -75,34 +75,34 @@ Grandezas proporcionais obedecem a uma taxa unitária constante. O método Proce
 
 [Autoral] O número de criadouros positivos registrados em um bairro aumentou 20% do primeiro para o segundo mês do ano. Após uma intensa ação de bloqueio da equipe de ACE, o número de focos caiu 25% do segundo para o terceiro mês. Em relação à quantidade inicial do primeiro mês, a quantidade de focos no terceiro mês apresentou:
 
-- A) Redução acumulada de 10%.
-- B) Redução acumulada de 5%.
+- A) Redução acumulada de 5%.
+- B) Redução acumulada de 10%.
 - C) Aumento acumulado de 5%.
 - D) Estabilidade absoluta (0% de variação).
 
-**Gabarito: A.** Gabarito: A. Aplicando os fatores de variação sucessivos sobre a base inicial 1,00: aumento de 20% gera o fator (1 + 0,20) = 1,20; redução subsequente de 25% gera o fator (1 - 0,25) = 0,75. Fator acumulado final: 1,20 × 0,75 = 0,90 (ou 90% do valor inicial). Logo, houve uma redução líquida de 1,00 - 0,90 = 0,10 = 10%. Erro da B: soma ingenuamente as taxas (+20% - 25% = -5%), ignorando que a queda de 25% incide sobre a base ampliada de 120%; erro da C e D: desconsideram o efeito composto de variações percentuais sucessivas.
+**Gabarito: B.** Gabarito: B. Aplicando os fatores de variação sucessivos sobre a base inicial 1,00: aumento de 20% gera o fator (1 + 0,20) = 1,20; redução subsequente de 25% gera o fator (1 - 0,25) = 0,75. Fator acumulado final: 1,20 × 0,75 = 0,90 (ou 90% do valor inicial). Logo, houve uma redução líquida de 1,00 - 0,90 = 0,10 = 10%. Erro da A: soma ingenuamente as taxas (+20% - 25% = -5%), ignorando que a queda de 25% incide sobre a base ampliada de 120%; erro da C e D: desconsideram o efeito composto de variações percentuais sucessivas.
 
 ### Questão 4
 
 [Autoral] Um lote de 220 caixas de larvicida será distribuído entre duas equipes distritais em partes inversamente proporcionais ao número de veículos avariados de cada uma durante o mês, que foram de 2 e 3 veículos, respectivamente. Quantas caixas de larvicida receberá a equipe que teve MENOS veículos avariados?
 
-- A) 132 caixas de larvicida.
-- B) 88 caixas de larvicida.
-- C) 110 caixas de larvicida.
-- D) 150 caixas de larvicida.
+- A) 88 caixas de larvicida.
+- B) 110 caixas de larvicida.
+- C) 150 caixas de larvicida.
+- D) 132 caixas de larvicida.
 
-**Gabarito: A.** Gabarito: A. Dividir inversamente a 2 e 3 equivale a dividir diretamente pelos inversos 1/2 e 1/3. Multiplicando ambos pelo MMC(2,3) = 6, obtemos os pesos proporcionais 3 e 2. Montando a constante de proporcionalidade k: 3k + 2k = 220 => 5k = 220 => k = 44. A equipe que teve MENOS veículos avariados (2 avarias) tem direito à MAIOR cota (peso 3): 3 × 44 = 132 caixas. Erro da B: 88 caixas (2 × 44) é a cota da equipe com 3 avarias; erro da C: 110 caixas seria uma divisão igualitária (220 ÷ 2); erro da D: cálculo arbitrário.
+**Gabarito: D.** Gabarito: D. Dividir inversamente a 2 e 3 equivale a dividir diretamente pelos inversos 1/2 e 1/3. Multiplicando ambos pelo MMC(2,3) = 6, obtemos os pesos proporcionais 3 e 2. Montando a constante de proporcionalidade k: 3k + 2k = 220 => 5k = 220 => k = 44. A equipe que teve MENOS veículos avariados (2 avarias) tem direito à MAIOR cota (peso 3): 3 × 44 = 132 caixas. Erro da A: 88 caixas (2 × 44) é a cota da equipe com 3 avarias; erro da B: 110 caixas seria uma divisão igualitária (220 ÷ 2); erro da C: cálculo arbitrário.
 
 ### Questão 5
 
 [Autoral] Em uma campanha de LIRAa realizada em determinado bairro de Porto Velho, foram inspecionados 800 imóveis, dos quais 32 apresentavam larvas de Aedes aegypti em pelo menos um recipiente, totalizando 48 depósitos positivos com larvas. Com base nas diretrizes do Ministério da Saúde, o Índice de Infestação Predial (IIP) e o Índice de Breteau (IB) desse bairro são, respectivamente:
 
-- A) IIP = 4,0% (Risco de Surto) e IB = 6,0.
-- B) IIP = 6,0% (Risco de Surto) e IB = 4,0.
-- C) IIP = 2,5% (Alerta) e IB = 3,2.
+- A) IIP = 6,0% (Risco de Surto) e IB = 4,0.
+- B) IIP = 2,5% (Alerta) e IB = 3,2.
+- C) IIP = 4,0% (Risco de Surto) e IB = 6,0.
 - D) IIP = 0,4% (Satisfatório) e IB = 0,6.
 
-**Gabarito: A.** Gabarito: A. O IIP mede o percentual de imóveis com larvas: (32 ÷ 800) × 100% = 0,04 × 100% = 4,0% (pelo Ministério da Saúde, IIP ≥ 4,0% classifica o estrato em Alto Risco / Risco de Surto). O Índice de Breteau (IB) mede a relação entre depósitos positivos e total de imóveis inspecionados por 100: (48 ÷ 800) × 100 = 6,0. Erro da B: inverte os dois índices; erro da C: calcula frações incorretas; erro da D: erro de uma casa decimal (esquece de multiplicar por 100).
+**Gabarito: C.** Gabarito: C. O IIP mede o percentual de imóveis com larvas: (32 ÷ 800) × 100% = 0,04 × 100% = 4,0% (pelo Ministério da Saúde, IIP ≥ 4,0% classifica o estrato em Alto Risco / Risco de Surto). O Índice de Breteau (IB) mede a relação entre depósitos positivos e total de imóveis inspecionados por 100: (48 ÷ 800) × 100 = 6,0. Erro da A: inverte os dois índices; erro da B: calcula frações incorretas; erro da D: erro de uma casa decimal (esquece de multiplicar por 100).
 
 ## Flashcards
 

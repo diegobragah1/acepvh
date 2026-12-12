@@ -378,13 +378,13 @@ Panorama atualizado dos principais acontecimentos de 2024 a 2026 no Brasil, na A
   - **Ponte Binacional Brasil–Bolívia (Guajará-Mirim / Guayaramerín) e Integração Sul-Americana:** Avanço do processo licitatório federal para construção da ponte internacional sobre o Rio Mamoré em Rondônia, cumprindo compromisso histórico remanescente do Tratado de Petrópolis (1903) e do Tratado de Roboré (1958).
 - **4. Notícias e Ações Institucionais da Prefeitura de Porto Velho e SEMUSA (2025–2026):**
 
-  - **Gestão Municipal 2025–2028 e Concurso Público Unificado SEMUSA (Edital nº 25/2026):** Lançamento do grande concurso público da Prefeitura de Porto Velho / SEMUSA para fortalecimento do quadro efetivo da atenção primária, especializada, urgência/emergência e vigilância em saúde, com oferta de **140 vagas para Agente de Combate às Endemias (ACE)** contemplando tanto a Zona Urbana (Cód. 340) quanto os 15 Distritos Rurais e Ribeirinhos (Códs. 341 a 356).
+  - **Gestão Municipal 2025–2028 e Concurso Público Unificado SEMUSA (Edital nº 25/2026):** Lançamento do grande concurso público da Prefeitura de Porto Velho / SEMUSA para fortalecimento do quadro efetivo da atenção primária, especializada, urgência/emergência e vigilância em saúde, com oferta de **140 vagas para Agente de Combate às Endemias (ACE)** contemplando tanto a Zona Urbana (Cód. 340) quanto os 15 lotações rurais e ribeirinhas (Códs. 341 a 356).
   - **Modernização da Vigilância em Saúde em Porto Velho:** Informatização das equipes de ACE/ACS com tablets, mutirões integrados de limpeza e manejo ambiental nos bairros de maior IIP no LIRAa, ampliação da cobertura da Estratégia Saúde da Família (ESF), unidades fluviais/atendimento às comunidades do Baixo Madeira e inauguração/ampliação de unidades de saúde e maternidade municipal.
 
 #### 3. Contextualização e Exemplos Práticos (Aplicações Reais na Prova IBGP e na Rotina da SEMUSA Porto Velho)
 
 **Fatos Recentes (2024–2026) em Porto Velho e na Amazônia com Altíssima Probabilidade de Cobrança pela Banca IBGP:**
-• **Crise Hidrológica Extrema no Rio Madeira (Secas Históricas de 2023/2024 vs. Cheias):** Em setembro/outubro de 2023 e 2024, o Rio Madeira atingiu em Porto Velho as **menores cotas históricas já registradas** desde o início do monitoramento da ANA/CPRM (chegando abaixo de 25 cm na régua de Porto Velho em 2024!), isolando comunidades do Baixo Madeira e exigindo operações emergenciais da SEMUSA e da Defesa Civil (entrega de hipoclorito de sódio a 2,5% pelo Vigiagua, envio de filtros e atendimento por ambulanchas e aeronaves).
+• **Crise Hidrológica Extrema no Rio Madeira (Secas Históricas de 2023/2024 vs. Cheias):** Em setembro/outubro de 2023 e 2024, o Rio Madeira atingiu em Porto Velho as **menores cotas históricas já registradas** desde o início do monitoramento da ANA/CPRM (com mínimo anual de 19 cm em 11/10/2024 na estação Porto Velho, segundo o SGB), isolando comunidades do Baixo Madeira e exigindo operações emergenciais da SEMUSA e da Defesa Civil (entrega de hipoclorito de sódio a 2,5% pelo Vigiagua, envio de filtros e atendimento por ambulanchas e aeronaves).
 • **COP30 na Amazônia Brasileira (Belém/PA) e Transição Energética:** A realização da 30ª Conferência das Nações Unidas sobre Mudanças Climáticas na Amazônia colocou no centro das provas de atualidades o financiamento climático, o mercado regulado de carbono no Brasil (Lei Federal nº 15.042/2024), a bioeconomia amazônica e o combate às queimadas e fumaça que afetaram severamente a qualidade do ar em Porto Velho.
 
 #### 4. Material Complementar e Aprofundamento (Pesquisa Acadêmica, Jurisprudência e Atualizações Normativas)
@@ -392,6 +392,8 @@ Panorama atualizado dos principais acontecimentos de 2024 a 2026 no Brasil, na A
 **Inovações Tecnológicas e Ações Recentes da Prefeitura de Porto Velho e da SEMUSA no Combate às Endemias:**
 • **Incorporação da Vacina Tetravalente contra a Dengue no SUS (Qdenga / TAK-003 e Vacina do Instituto Butantan):** O Ministério da Saúde incorporou ao PNI a vacina tetravalente atenuada Qdenga (esquema de 2 doses com intervalo de 3 meses, iniciando por crianças e adolescentes de 10 a 14 anos em municípios prioritários), além do avanço da vacina brasileira de dose única do Instituto Butantan.
 • **Estações Disseminadoras de Larvicida (EDLs — Tecnologia Fiocruz Amazônia adotada pela SEMUSA):** Armadilhas plásticas com água e tecido impregnado com larvicida regulador de crescimento (piriproxifeno micronizado) instaladas pelos ACEs em Porto Velho: a fêmea do *Aedes* pousa no tecido, contamina suas patas com micropartículas de piriproxifeno e as transporta para outros criadouros inacessíveis num raio de até 400 metros!
+
+[SGB — relatório hidrológico de 2024](https://rigeo.sgb.gov.br/jspui/bitstream/doc/25496/1/relatorio%20sah%20amazonas%202024.pdf#page=35).
 
 ### Resumo Estratégico
 

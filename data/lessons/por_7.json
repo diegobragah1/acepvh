@@ -276,7 +276,7 @@
         },
         {
           "auditId": "por_7-autoral-2",
-          "q": "(Autoral — Cadeia Referencial e Progressão Textual) Leia: \"O municípios de Rondônia enfrentam desafios logísticos na estação chuvosa. Essa realidade exige planejamento prévio das equipes.\" O sintagma \"Essa realidade\" realiza coesão por meio de:",
+          "q": "(Autoral — Cadeia Referencial e Progressão Textual) Leia: \"Os municípios de Rondônia enfrentam desafios logísticos na estação chuvosa. Essa realidade exige planejamento prévio das equipes.\" O sintagma \"Essa realidade\" realiza coesão por meio de:",
           "options": [
             "encapsulamento anafórico (expressão nominal que resume e rotula a ideia da oração anterior, fazendo o texto progredir).",
             "catáfora puramente fonética sem relação com o período anterior.",
@@ -286,7 +286,8 @@
           "ans": 0,
           "comment": "Gabarito: A. “Essa realidade” rotula e resume todo o conteúdo proposicional da oração precedente (encapsulamento anafórico), unindo coesão e progressão. Erro da B: catáfora aponta para termo seguinte; erro da C: nenhum verbo foi suprimido; erro da D: não há dêixis de 1ª pessoa.",
           "difficulty": "Intermediário",
-          "questionType": "Gramática e Texto"
+          "questionType": "Gramática e Texto",
+          "revision": "202612-coesao"
         }
       ],
       "flashcards": [

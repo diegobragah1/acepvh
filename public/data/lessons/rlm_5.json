@@ -465,13 +465,13 @@
           "q": "(Questão Autoral Inédita — Perfil IBGP) Assinale a alternativa que apresenta a negação lógica CORRETA da proposição encadeada: \"Se chove em Porto Velho, então o índice de pendência sobe e o cronograma atrasa\".",
           "options": [
             "A) Se não chove em Porto Velho, então o índice de pendência não sobe ou o cronograma não atrasa.",
-            "B) Chove em Porto Velho e o índice de pendência não sobe ou o cronograma não atrasa.",
+            "B) Chove em Porto Velho e ocorre pelo menos uma destas situações: o índice de pendência não sobe ou o cronograma não atrasa.",
             "C) Não chove em Porto Velho ou o índice de pendência sobe e o cronograma atrasa.",
             "D) Se chove em Porto Velho, então o índice de pendência não sobe e o cronograma não atrasa."
           ],
           "ans": 1,
-          "comment": "Gabarito: B. Pela regra \"MANÉ\" (MAntém a primeira E NEga a segunda), a negação de P → (Q ∧ R) é P ∧ ~(Q ∧ R). Aplicando De Morgan em ~(Q ∧ R), obtém-se (~Q ∨ ~R): \"Chove em Porto Velho E o índice de pendência NÃO sobe OU o cronograma NÃO atrasa\". Erro da A: aplica negação nos dois lados mantendo o conectivo se-então; erro da C: trata-se da equivalência \"NEYMAR\" (~P ∨ (Q ∧ R)), não da negação; erro da D: mantém o \"se... então\" e erra De Morgan.",
-          "revision": "20261111",
+          "comment": "Gabarito: B. A negação de P → (Q ∧ R) é P ∧ ¬(Q ∧ R). Por De Morgan, isso equivale a P ∧ (¬Q ∨ ¬R). Portanto, chove em Porto Velho e pelo menos uma destas situações ocorre: o índice não sobe ou o cronograma não atrasa. A alternativa A mantém uma condicional e troca o antecedente por sua negação. A alternativa C equivale à condicional original. A alternativa D mantém o conectivo condicional e usa uma conjunção indevida.",
+          "revision": "20261211",
           "difficulty": "Intermediário",
           "questionType": "Lógica e Raciocínio"
         }

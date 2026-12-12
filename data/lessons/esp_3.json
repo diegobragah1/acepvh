@@ -229,7 +229,7 @@
       "modoB": "<div class=\"space-y-2.5 text-xs sm:text-sm text-slate-800 leading-relaxed\"><p>Art. 4º: atividades típicas e assistidas; art. 4º-A: integração. Suspeita não é diagnóstico. A assistência profissional exigida por lei não pode ser omitida.</p></div>\n<div data-phase4=\"phase4-esp3-b2\">\n<div class=\"space-y-1.5 text-[15px] sm:text-base text-slate-800 leading-[1.7]\"><p><strong>Mapa Rápido das Atribuições do ACE (Art. 4º da Lei nº 11.350/2006 alt. Lei 13.595/2018):</strong></p><ul class=\"list-disc pl-5 space-y-1\"><li><strong>Atividades Típicas de Campo:</strong> Vistoria de imóveis, pontos estratégicos e áreas de risco; pesquisa entomológica, larvária e coleta de espécimes; aplicação de larvicidas e manejo ambiental; educação em saúde com moradores.</li><li><strong>Atividades Assistidas (com supervisão de nível superior):</strong> Ações de vigilância em saúde mais complexas, planejamento de bloqueios de transmissão e levantamentos epidemiológicos integrados.</li><li><strong>Integração com a Atenção Básica:</strong> O ACE atua de forma integrada às Equipes de Saúde da Família (eSF) e aos ACS no mesmo território adscrito, preservando a especificidade da vigilância epidemiológica, ambiental e controle de vetores.</li></ul></div>\n</div>",
       "questions": [
         {
-          "q": "(Questão de Concurso — Lei 11.350 — 2026) Sobre a avaliação de desempenho e progressão funcional dos Agentes Comunitários de Saúde e dos Agentes de Combate às Endemias, prevista no art. 9º-G da Lei Federal nº 11.350/2006, analise as afirmativas:\nI. Deve ser realizada com paridade de critérios entre a gestão e os agentes.\nII. Deve observar a transparência do processo de avaliação, assegurando-se recurso administrativo.\nIII. Deve observar a adequação aos conteúdos ocupacionais e às condições reais de trabalho, de forma que eventuais condições precárias ou adversas de trabalho prejudiquem a nota final da avaliação.\nIV. Deve considerar a carga horária cumprida e a formação técnica.\nEstão CORRETAS:",
+          "q": "(Questão de estudo — origem não autenticada) Sobre a avaliação de desempenho e progressão funcional dos Agentes Comunitários de Saúde e dos Agentes de Combate às Endemias, prevista no art. 9º-G da Lei Federal nº 11.350/2006, analise as afirmativas:\nI. Deve ser realizada com paridade de critérios entre a gestão e os agentes.\nII. Deve observar a transparência do processo de avaliação, assegurando-se recurso administrativo.\nIII. Deve observar a adequação aos conteúdos ocupacionais e às condições reais de trabalho, de forma que eventuais condições precárias ou adversas de trabalho prejudiquem a nota final da avaliação.\nIV. Deve considerar a carga horária cumprida e a formação técnica.\nEstão CORRETAS:",
           "options": [
             "A) Apenas I e III.",
             "B) Apenas as afirmativas I, II e IV estão corretas.",
@@ -238,7 +238,7 @@
           ],
           "ans": 1,
           "comment": "Gabarito: B. O art. 9º-G, inciso IV, estabelece exatamente o oposto do item III: a avaliação observará a adequação às condições reais de trabalho, de forma que eventuais condições precárias ou adversas de trabalho NÃO prejudiquem a avaliação.",
-          "revision": "20261111",
+          "revision": "202612-origem-nao-autenticada",
           "difficulty": "Difícil",
           "questionType": "Cálculo ACE"
         },

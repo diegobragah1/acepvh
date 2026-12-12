@@ -131,7 +131,7 @@ Item 4 de Conhecimentos Gerais — Parte 2: Símbolos Nacionais, Estaduais e Mun
   Conforme o **Art. 13, § 1º da Constituição Federal de 1988**, são símbolos da República Federativa do Brasil: **(1) a Bandeira Nacional; (2) o Hino Nacional; (3) as Armas Nacionais (Brasão da República); e (4) o Selo Nacional** (mnemônico: **BA-HI-AR-SE**):
 
   
-    - **1. Bandeira Nacional:** Instituída pelo Decreto nº 4, de **19 de novembro de 1889** (Dia da Bandeira), com projeto de **Raimundo Teixeira Mendes e Miguel Lemos** e desenho de **Décio Villares**. Possui retângulo verde, losango amarelo, círculo azul-celeste com a faixa branca (lema positivista *"Ordem e Progresso"*, inspirado em Augusto Comte) e **27 estrelas brancas** (representando os 26 Estados e o Distrito Federal). A única estrela posicionada **acima da faixa branca** é ***Spica* (Alfa da Virgem), que representa o Estado do Pará**; a estrela **Muliphen (Gama do Cão Maior) representa o Estado de Rondônia**!
+    - **1. Bandeira Nacional:** Instituída pelo Decreto nº 4, de **19 de novembro de 1889** (Dia da Bandeira), com projeto de **Raimundo Teixeira Mendes e Miguel Lemos** e desenho de **Décio Villares**. Possui retângulo verde, losango amarelo, círculo azul-celeste com a faixa branca (lema positivista *"Ordem e Progresso"*, inspirado em Augusto Comte) e **27 estrelas brancas** (representando os 26 Estados e o Distrito Federal). A única estrela posicionada **acima da faixa branca** é ***Spica* (Alfa da Virgem), que representa o Estado do Pará**; a estrela **de cinco pontas (Gama do Cão Maior) representa o Estado de Rondônia**!
 
     - **2. Hino Nacional Brasileiro:** Música composta por **Francisco Manuel da Silva** (1831) e letra (poema) escrita por **Joaquim Osório Duque-Estrada** (1909, oficializada em 1922).
 
@@ -156,8 +156,8 @@ Item 4 de Conhecimentos Gerais — Parte 2: Símbolos Nacionais, Estaduais e Mun
       
         
           Bandeira do Estado de Rondônia
-          Criada por **Sílvio Rolim de Carvalho** (Decreto-Lei nº 7, de 31/12/1981).
-          Possui 4 cores (verde, amarelo, azul e branco): metade superior em **azul** (céu), faixa inferior em **verde** (florestas), duas faixas em **amarelo** (riquezas minerais) que convergem para o centro imitando o traçado de uma rodovia (**BR-364**) rumo ao horizonte, e ao centro uma **grande estrela branca de 5 pontas (Muliphen)** elevando-se no céu azul (o novo estado nascendo).
+          Criada por **Sílvio Carvajal Feitosa** (Decreto-Lei nº 7, de 31/12/1981).
+          Possui 4 cores (verde, amarelo, azul e branco): metade superior em **azul** (céu), faixa inferior em **verde** (florestas), duas faixas em **amarelo** (riquezas minerais) que convergem para o centro imitando o traçado de uma rodovia (**BR-364**) rumo ao horizonte, e ao centro uma **grande estrela branca de 5 pontas (de cinco pontas)** elevando-se no céu azul (o novo estado nascendo).
         
 
         
@@ -193,13 +193,15 @@ Item 4 de Conhecimentos Gerais — Parte 2: Símbolos Nacionais, Estaduais e Mun
 
   Em resumo para prova: os **símbolos nacionais** (CF/88, art. 13, § 1º; Lei nº 5.700/1971) são 4 — Bandeira, Hino, Armas e Selo Nacionais; os **símbolos estaduais** de Rondônia (Constituição Estadual, art. 2º) são 3 — Bandeira, Hino (*Céus de Rondônia*) e Brasão de Armas; e os **símbolos municipais** de Porto Velho (Lei Orgânica Municipal, art. 3º; Lei Municipal nº 249/1983) são igualmente 3 — Bandeira, Hino e Brasão, somados ao reconhecimento do boto do Rio Madeira como patrimônio natural exclusivo (LOM, art. 5º, VII).
 
+Casa Militar de Rondônia — bandeira estadual.
+
 ### Resumo Estratégico
 
-- **4 Símbolos Nacionais (Art. 13, § 1º CF/88 — BA-HI-AR-SE):** Bandeira, Hino, Armas e Selo. Estrela de Rondônia na Bandeira Nacional: **Muliphen** (Gama do Cão Maior).
+- **4 Símbolos Nacionais (Art. 13, § 1º CF/88 — BA-HI-AR-SE):** Bandeira, Hino, Armas e Selo. Estrela de Rondônia na Bandeira Nacional: **de cinco pontas** (Gama do Cão Maior).
 
-  - **Símbolos de Rondônia:** Bandeira criada por **Sílvio Carvalho** (faixas amarelas = BR-364 e riquezas; verde = mata; azul = céu; estrela branca = novo Estado). Hino *"Céus de Rondônia"*: letra de **Joaquim Araújo Lima** e música de **José de Mello e Silva**.
+  - **Símbolos de Rondônia:** Bandeira criada por **Sílvio Carvajal Feitosa** (faixas amarelas = BR-364 e riquezas; verde = mata; azul = céu; estrela branca = novo Estado). Hino *"Céus de Rondônia"*: letra de **Joaquim Araújo Lima** e música de **José de Mello e Silva**.
 
-  - **Símbolos de Porto Velho (Art. 3º LOM):** Bandeira (azul e amarela com a Caixa d’Água ao centro), Brasão (Três Caixas d’Água, locomotiva da EFMM e seringueira) e Hino.
+  - **Símbolos de Porto Velho (Art. 3º LOM):** Bandeira (azul e amarela com a Caixa d’Água ao centro), Brasão (Três Caixas d’Água) e Hino.
 
 ### Questões (4)
 
@@ -211,7 +213,7 @@ Item 4 de Conhecimentos Gerais — Parte 2: Símbolos Nacionais, Estaduais e Mun
    - **Gabarito:** A
 
 2. **** [Intermediário]
-   - A) A) A Bandeira de Rondônia, projetada por Sílvio Carvalho em 1981, apresenta o céu azul, a floresta verde, faixas amarelas que remetem às riquezas minerais e à rodovia BR-364 convergindo para o centro, onde desponta uma estrela branca de cinco pontas.
+   - A) A) A Bandeira de Rondônia, projetada por Sílvio Carvajal Feitosa em 1981, apresenta o céu azul, a floresta verde, faixas amarelas que remetem às riquezas minerais e à rodovia BR-364 convergindo para o centro, onde desponta uma estrela branca de cinco pontas.
    - B) B) O Hino de Rondônia foi composto por Dom Pedro I em 1822 durante viagem ao Rio Madeira.
    - C) C) O Brasão de Rondônia proíbe qualquer referência ao Forte Príncipe da Beira ou ao antigo Território Federal do Guaporé.
    - D) D) Na Bandeira Nacional, o Estado de Rondônia não é representado por nenhuma estrela.
@@ -225,7 +227,7 @@ Item 4 de Conhecimentos Gerais — Parte 2: Símbolos Nacionais, Estaduais e Mun
    - **Gabarito:** A
 
 4. **** [Intermediário]
-   - A) A) Muliphen (Gama da constelação do Cão Maior).
+   - A) A) de cinco pontas (Gama da constelação do Cão Maior).
    - B) B) Estrela Polar do Norte.
    - C) C) Sol da Meia-Noite.
    - D) D) Alfa Centauri.
@@ -238,7 +240,7 @@ Item 4 de Conhecimentos Gerais — Parte 2: Símbolos Nacionais, Estaduais e Mun
 - **Card 3:**  -> 
 - **Card 4:**  -> 
 
-## Bloco 3: Bloco 4.3 — Raio-X Geográfico dos 12 Distritos de Porto Velho (Eixo BR-364 vs. Baixo/Médio Madeira), Censo IBGE 2022 e Símbolos Oficiais
+## Bloco 3: Bloco 4.3 — Raio-X Geográfico dos 14 Distritos de Porto Velho (Eixo BR-364 vs. Baixo/Médio Madeira), Censo IBGE 2022 e Símbolos Oficiais
 
 ### Teoria Base
 
@@ -251,14 +253,16 @@ Para evitar qualquer divergência entre fontes geográficas e o quadro do concur
 
 ### Nota Técnica de Precisão Territorial: Distritos Administrativos vs. Localidades do Quadro de Vagas do Edital ACE nº 25/2026
 Para evitar qualquer divergência entre fontes geográficas e o quadro do concurso, distinga sempre dois recortes:
-1. **No Edital nº 25/2026 — SEMUSA Porto Velho (Retificação nº 01)**: As **140 vagas totais de ACE** estão distribuídas em **16 códigos de lotação (`340 a 356`, sendo o código 340 para Porto Velho — Zona Urbana com 96 vagas e 15 códigos distritais/rurais com 44 vagas)**: Jaci-Paraná (341), União Bandeirantes (342), Extrema (343), Nova Califórnia (344), Vista Alegre do Abunã (345), Fortaleza do Abunã (346), Abunã (347), Mutum-Paraná (348), Rio Pardo (349), Bom Futuro (350), Nova Mutum (351), São Carlos (352), Nazaré (353), Calama (354) e Demarcação (356).
+1. **No Edital nº 25/2026 — SEMUSA Porto Velho (Retificação nº 01)**: As **140 vagas totais de ACE** estão distribuídas em **16 códigos de lotação (`340 a 356`, sendo o código 340 para Porto Velho — Zona Urbana com 96 vagas e 15 códigos distritais/rurais com 44 vagas)**: Abunã (341), Calama (342), Cujubim Grande (344), Extrema (345), Fortaleza do Abunã (346), Jaci-Paraná (347), Joana D’Arc (348), Lago Cuniã (349), Nazaré (350), Nova Califórnia (351), Rio Pardo (352), Santa Rita (353), São Carlos (354), União Bandeirantes (355) e Vista Alegre (356).
 2. **Classificação Logística e Geográfica**:
    - **Eixo da BR-364 / Ponta do Abunã e Entorno Terrestre**: Jaci-Paraná, Mutum-Paraná, Nova Mutum, Abunã, Fortaleza do Abunã, Vista Alegre do Abunã, Extrema, Nova Califórnia, União Bandeirantes, Rio Pardo e Bom Futuro.
    - **Baixo Madeira (Acesso Predominantemente Fluvial)**: São Carlos, Nazaré, Calama e Demarcação.
 
+A Prefeitura informa 14 distritos administrativos. O Anexo I retificado do concurso usa 15 códigos de lotação fora da sede, com a seguinte relação: Abunã (341), Calama (342), Cujubim Grande (344), Extrema (345), Fortaleza do Abunã (346), Jaci-Paraná (347), Joana D’Arc (348), Lago Cuniã (349), Nazaré (350), Nova Califórnia (351), Rio Pardo (352), Santa Rita (353), São Carlos (354), União Bandeirantes (355) e Vista Alegre (356). [Prefeitura](https://www.portovelho.ro.gov.br/artigo/51804), [Anexo I retificado](https://novo.ibgpconcursos.com.br/rest/concurso/download/edital/24358?file=site%2Fanexos%2F790%2F01+-+ANEXO+I+-+REQUISITOS_Retif+1.pdf#page=14), [IBGE](https://www.ibge.gov.br/cidades-e-estados/ro/porto-velho) e [Lei dos símbolos municipais](https://sapl.portovelho.ro.leg.br/ta/1649/text).
+
 ### Resumo Estratégico
 
-- **Porto Velho = Maior capital do Brasil em área territorial (34.090,9 km²)** e município mais populoso de RO (460.434 hab. no Censo 2022).
+- **Porto Velho = Maior capital do Brasil em área territorial (34.090,463 km² (2025))** e município mais populoso de RO (460.434 hab. no Censo 2022).
 
 - **Distritos do Baixo Madeira (Fluviais):** São Carlos, Nazaré e Calama.
 

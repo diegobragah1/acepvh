@@ -62,8 +62,8 @@ Fonte primária: [Acordo Ortográfico — Câmara](https://www.camara.leg.br/int
 <!-- phase4-por16-b0 -->
 #### Resumo Prático do Hífen — Os 4 Grupos Principais sem Decoreba
 
-1. **Vogais ou Consoantes IGUAIS no encontro prefixo + palavra:** **SEPARAM com hífen** (*anti-inflamatório, micro-ondas, sub-bibliotecário, inter-regional*).
-2. **Vogais ou Consoantes DIFERENTES no encontro:** **JUNTAM sem hífen** (*autoestrada, infraestrutura, extraescolar, semiárido*). Se a 2ª palavra começar por **R** ou **S** após vogal, **dobra** a consoante (*antissocial, microrregião, ultrassom*).
+1. **Vogais IGUAIS no encontro prefixo + palavra:** **SEPARAM com hífen** (*anti-inflamatório, micro-ondas*).
+2. **Vogais DIFERENTES no encontro:** **JUNTAM sem hífen** (*autoestrada, infraestrutura, extraescolar, semiárido*). Se a 2ª palavra começar por **R** ou **S** após vogal, **dobra** a consoante (*antissocial, microrregião, ultrassom*).
 3. **Antes de H (regra geral):** **SEMPRE com hífen** (*anti-higiênico, super-homem, pré-história*). Exceção clássica: **subumano** (admite *sub-humano* ou *subumano*) e prefixos **des- / in-** (*desumano, inábil*).
 4. **Prefixos Especiais e Fixos:**
    - **CO- e RE-:** tendem a juntar até com vogal igual (*cooperar, coordenar, reescrever, reeleger*) e suprimem H (*coabitar, coerdeiro*).
@@ -72,7 +72,7 @@ Fonte primária: [Acordo Ortográfico — Câmara](https://www.camara.leg.br/int
 ### Resumo Estratégico
 
 ### ⚡ Resumo Visual para Revisão de 1 Minuto (Hífen + Porquês)
-- **Regra geral de vogais iguais (ressalvas: coorganizar e reeleição):** *anti-inflamatório, micro-ondas, inter-regional*.
+- **Regra geral de vogais iguais (ressalvas: coorganizar e reeleição):** *anti-inflamatório, micro-ondas*.
 - **Regra geral de vogais diferentes (ressalva: prefixos tônicos pós-, pré-, pró-):** *autoavaliação, infraestrutura, antiaéreo*.
 - **Vogal + R/S -> Dobra:** *antisséptico, ultrassom, autorretrato, contrarregra*.
 - **Mal ≠ Bem** | **Mau ≠ Bom** | **Há = Tempo decorrido/Existir** | **A = Futuro/Distância**.

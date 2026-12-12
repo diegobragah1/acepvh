@@ -85,7 +85,7 @@ A **Lei Federal nº 13.146, de 6 de julho de 2015 (Lei Brasileira de Inclusão d
    - **Gabarito:** A
 
 2. **** [Intermediário]
-   - A) A) A visão monocular (Lei nº 14.126/2021) e a limitação auditiva de longo prazo unilateral total ou bilateral parcial ou total de 41 dB ou mais (Lei nº 14.768/2023) são reconhecidas legalmente como deficiências sensorial visual e auditiva, respectivamente; e o cordão de fita com desenhos de girassóis (Art. 2º-A, Lei nº 14.624/2023) é o símbolo nacional opcional de identificação de pessoas com deficiências ocultas.
+   - A) A) A Lei nº 14.126/2021 classifica a visão monocular como deficiência sensorial visual. A Lei nº 14.768/2023 define a deficiência auditiva como limitação de longo prazo unilateral total ou bilateral parcial ou total, com média de 41 dB ou mais como valor referencial em audiograma. O uso do cordão de girassóis é opcional.
    - B) B) O uso do cordão de fita com desenhos de girassóis é obrigatório para todas as pessoas com deficiência e dispensa a apresentação de qualquer documento comprobatório.
    - C) C) As barreiras existentes exclusivamente no interior dos edifícios públicos e privados são classificadas pela LBI como barreiras tecnológicas.
    - D) D) A avaliação da deficiência no Brasil é exclusivamente biomédica e realizada por um único perito sem participação multiprofissional.
@@ -317,7 +317,7 @@ Atividade Prática de Fixação — Administração Pública (Arts. 37 a 41), Mu
 
 Orientações de Execução Passo a Passo e Gabarito de Conferência:
 
-1. **Passo 1 (Acumulação Constitucional de Cargos pelo ACE — Art. 37, XVI, 'c' c/c Lei 14.536/2023):** Verifique as 3 hipóteses constitucionais de acumulação remunerada (havendo compatibilidade de horários e respeito ao teto remuneratório do Art. 37, XI): (a) dois cargos de professor; (b) um cargo de professor com outro técnico ou científico; (c) dois cargos ou empregos privativos de profissionais de saúde, com profissões regulamentadas. Como a Lei nº 14.536/2023 regulamentou expressamente o ACE e o ACS como profissionais de saúde para fins do Art. 37, XVI, 'c', a acumulação é CONSTITUCIONAL desde que haja compatibilidade de horários!
+1. **Passo 1 (Acumulação Constitucional de Cargos pelo ACE — Art. 37, XVI, 'c' c/c Lei 14.536/2023):** Verifique as 3 hipóteses constitucionais de acumulação remunerada (havendo compatibilidade de horários e respeito ao teto remuneratório do Art. 37, XI): (a) dois cargos de professor; (b) um cargo de professor com outro de qualquer natureza; (c) dois cargos ou empregos privativos de profissionais de saúde, com profissões regulamentadas. Como a Lei nº 14.536/2023 regulamentou expressamente o ACE e o ACS como profissionais de saúde para fins do Art. 37, XVI, 'c', a acumulação é CONSTITUCIONAL desde que haja compatibilidade de horários!
 2. **Passo 2 (Conceitos e 6 Barreiras da LBI — Lei 13.146/2015, Arts. 2º e 3º):** Confirme que a avaliação da deficiência, quando necessária, é BIOPSICOSSOCIAL, realizada por equipe multiprofissional e interdisciplinar (Art. 2º, § 1º), que a pessoa com deficiência tem capacidade civil plena (inclusive para casar, exercer direitos sexuais/reprodutivos e ser curadora — Art. 6º) e diferencie as 6 espécies de barreiras do Art. 3º, IV: Urbanísticas, Arquitetônicas, nos Transportes, nas Comunicações e na Informação, Atitudinais e Tecnológicas.
 3. **Passo 3 (Percentuais de Reserva Legal na LBI):** Memorize os percentuais exatos da Lei 13.146/2015: 2% das vagas em estacionamentos públicos/privados de uso coletivo (mínimo de 1 vaga — Art. 47); 3% das unidades habitacionais em programas públicos (Art. 32); 10% dos dormitórios acessíveis em hotéis/pousadas (mínimo de 1 — Art. 45); 10% das frotas de táxi (Art. 51); e 1 veículo adaptado a cada 20 veículos (5%) nas locadoras de automóveis (Art. 52).
 
@@ -353,7 +353,7 @@ Pergunta de Fixação #7: Qual é o quórum exigido na Câmara Municipal para qu
 
 Pergunta de Fixação #8: Quais são as três hipóteses constitucionais de acumulação remunerada lícita de cargos públicos (Art. 37, XVI)?
 
-**Gabarito / Conferência Imediata:** Havendo compatibilidade de horários e respeito ao teto: (a) a de dois cargos de professor; (b) a de um cargo de professor com outro técnico ou científico; (c) a de dois cargos ou empregos privativos de profissionais de saúde, com profissões regulamentadas.
+**Gabarito / Conferência Imediata:** Havendo compatibilidade de horários e respeito ao teto: (a) a de dois cargos de professor; (b) a de um cargo de professor com outro de qualquer natureza; (c) a de dois cargos ou empregos privativos de profissionais de saúde, com profissões regulamentadas.
 
 Checklist de Domínio Obrigatório antes de avançar para a próxima Aula:
 

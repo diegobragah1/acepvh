@@ -254,7 +254,7 @@ Ao entrar em exercício, o servidor nomeado para cargo de provimento efetivo cum
 
 1.2.3Direitos, Vantagens, Férias, Licenças, Regime Disciplinar e Penalidades (PAD) LC Municipal nº 385/2010 [Complementação Técnica]
 
-Além do vencimento, poderão ser pagas ao servidor as seguintes vantagens: I - indenizações (diárias, ajuda de custo, transporte — NÃO se incorporam ao vencimento ou provento para qualquer efeito!); II - gratificações e adicionais (adicional de férias de 1/3, gratificação natalina, adicional por tempo de serviço, adicional de insalubridade/periculosidade e adicional noturno). São penalidades disciplinares na LC 385/2010: I - Advertência (por escrito); II - Suspensão (até 90 dias); III - Demissão; IV - Cassação de aposentadoria ou disponibilidade; V - Destituição de cargo em comissão; e VI - Destituição de função de confiança. Prazos de prescrição da ação disciplinar: 5 anos para infrações puníveis com demissão/cassação/destituição; 2 anos para suspensão; e 180 dias para advertência.
+Além do vencimento, poderão ser pagas ao servidor as seguintes vantagens: I - indenizações (diárias, ajuda de custo, transporte — NÃO se incorporam ao vencimento ou provento para qualquer efeito!); II - gratificações e adicionais (adicional de férias de 1/3, gratificação natalina, adicional por tempo de serviço, adicional de insalubridade/periculosidade e adicional noturno). São penalidades disciplinares na LC 385/2010: I - Advertência (por escrito); II - Suspensão (até 90 dias); III - Demissão; IV - Cassação de aposentadoria ou disponibilidade; V - Destituição de cargo em comissão; e VI - Destituição de função de confiança. Prazos de prescrição da ação disciplinar: 5 anos para demissão ou cassação; 3 anos para suspensão superior a 30 dias; 1 ano para suspensão de até 30 dias; e 180 dias para repreensão (art. 160).
 
 ##### Esquema Completo do Estatuto dos Servidores de Porto Velho (LC nº 385/2010)
 
@@ -442,7 +442,7 @@ Quadro Resumo: As 7 Formas de Provimento e Prazos do Regime Disciplinar (LC 385/
 
 4. **** [Difícil]
    - A) A) Da sindicância administrativa poderá resultar a aplicação de penalidade de advertência, suspensão de até 90 dias ou demissão sumária.
-   - B) B) A penalidade de suspensão não poderá exceder de 90 dias e, quando houver conveniência para o serviço, poderá ser convertida em multa na base de 50% por dia de vencimento ou remuneração, ficando o servidor obrigado a permanecer em serviço.
+   - B) B) A suspensão não poderá exceder 90 dias. Quando houver conveniência para o serviço, poderá ser convertida em multa de 50% por dia da remuneração, com permanência obrigatória em serviço.
    - C) C) A ação disciplinar prescreve em 1 ano para advertência, 3 anos para suspensão e 10 anos para demissão.
    - D) D) Configura abandono de cargo a falta injustificada ao serviço por 60 dias interpolados durante o período de 12 meses.
    - **Gabarito:** A
@@ -717,7 +717,7 @@ Quadro Resumo: As 7 Formas de Provimento e Prazos do Regime Disciplinar (LC 385/
 ### Questões (3)
 
 1. **** [Intermediário]
-   - A) A) Às pessoas portadoras de deficiência é assegurado o percentual mínimo de 10% (dez por cento) das vagas oferecidas no concurso público; a posse ocorrerá no prazo de 30 dias (prorrogável por mais 30 dias) e o prazo para entrar em exercício é de 15 dias contados da posse (prorrogável por mais 15 dias).
+   - A) A) A regra geral reserva às pessoas com deficiência 10% das vagas do respectivo cargo. A posse tem prazo de 30 dias, prorrogável por mais 30 a requerimento, e o exercício tem prazo de 15 dias contados da posse.
    - B) B) Caso o candidato nomeado não tome posse no prazo legal de 30 dias, ele será demitido a bem do serviço público.
    - C) C) O servidor empossado que não entrar em exercício no prazo legal terá o seu ato de nomeação tornado sem efeito.
    - D) D) A posse não admite procuração em nenhuma hipótese, mesmo em caso de doença comprovada.
@@ -747,6 +747,8 @@ Quadro Resumo: As 7 Formas de Provimento e Prazos do Regime Disciplinar (LC 385/
 ## Bloco 5: Bloco 2.5 — Texto Integral Consolidado da LC nº 385/2010 (Parte 2): Título III Completo — Dos Direitos e Vantagens (Vencimento, Remuneração, Indenizações, Auxílios, Gratificações, Adicionais, Férias, Licenças, Afastamentos, Concessões, Tempo de Serviço e Petição — Arts. 44 a 132)
 
 ### Teoria Base
+
+Atualização de 28/10/2026 (LC nº 1.091/2026). O estatuto municipal passou a calcular a insalubridade geral (10%, 20% ou 40%) sobre o valor de referência de R$ 1.621,00. Para periculosidade, prevê 30% sobre o vencimento básico. O laudo técnico fundamenta o enquadramento. Para ACS e ACE, consulte também a regra específica do art. 9º-A, § 3º, da Lei Federal nº 11.350/2006.
 
 ### 🎯 Guia Didático Destrinchado — LC nº 385/2010 de Porto Velho (Título III: Arts. 53 a 146 — Direitos, Vantagens, Férias, Licenças e Concessões)
 > **Tabela de Ouro dos Direitos, Adicionais, Férias e Licenças em Porto Velho:** A banca IBGP adora cobrar os percentuais dos adicionais (noturno, hora extra, insalubridade, férias) e os prazos das concessões do **Art. 129**. Estude esta tabela antes dos artigos integrais:
@@ -983,10 +985,10 @@ Quadro Resumo: As 7 Formas de Provimento e Prazos do Regime Disciplinar (LC 385/
 - **§ 2º** Para os efeitos deste artigo, suspensão é a cassação temporária da contagem do tempo, sobrestando-a a contar do início de determinado ato administrativo, reiniciando sua contagem a partir da cessação do mesmo. *(Inclusão feita pelo Art. 1º. - Lei Complementar nº 681, de 16 de outubro de 2017.)*
 
 ##### Subseção V — DOS ADICIONAIS DE INSALUBRIDADE E DE PERICULOSIDADE
-- **Art. 81.** Os servidores que trabalhem com habitualidade em locais, atividades ou condições insalubres, ou em contato permanente com substâncias tóxicas ou radioativas, fazem jus a um adicional sobre o vencimento básico do cargo efetivo.
+- **Art. 81.** O servidor que esteja exposto habitual ou permanentemente a condições insalubres ou perigosas pode fazer jus ao adicional correspondente, observados os requisitos legais e regulamentares.
 - **§ 1º** O servidor que fizer jus aos adicionais de insalubridade e de periculosidade deverá optar por um deles.
 - **§ 2º** O direito ao adicional de insalubridade ou de periculosidade cessa com a eliminação das condições ou dos riscos que deram causa a sua concessão.
-- **Art. 82.** O adicional de insalubridade corresponde aos percentuais de 10% (dez), 20% (vinte) e 40% (quarenta) por cento sobre o vencimento básico, de acordo com os graus mínimo, médio e máximo, respectivamente, estabelecidos no laudo pericial expedido por dois profissionais habilitados perante o Ministério do Trabalho e Emprego.
+- **Art. 82.** O adicional de insalubridade é de 10%, 20% ou 40% sobre R$ 1.621,00, conforme o grau. O enquadramento depende de laudo de médico do trabalho ou engenheiro de segurança do trabalho, observadas as normas aplicáveis.
 - **Art. 83.** São consideradas atividades ou operações perigosas àquelas que, por sua natureza ou método de trabalho, impliquem o contato permanente com inflamáveis, explosivos ou energia elétrica em condições de risco acentuado, bem como a exposição permanente do servidor a roubos ou outras espécies de violência física na atividade de vigilância do patrimônio público municipal, na forma prevista em regulamento. *(Alteração feita pelo Art. 1º. - Lei Complementar nº 637, de 22 de novembro de 2016.)*
 - **Parágrafo único** O adicional de periculosidade corresponde ao percentual de 40% (quarenta por cento), calculado sobre o vencimento básico do cargo efetivo
 - **Art. 84.** Haverá permanente controle da atividade de servidores em operações ou locais considerados insalubres ou perigosos.
@@ -1318,7 +1320,7 @@ Quadro Resumo: As 7 Formas de Provimento e Prazos do Regime Disciplinar (LC 385/
 | **6 Penalidades Disciplinares** | Art. 165 | **1.** Advertência; **2.** Suspensão (até **90 dias**); **3.** Demissão; **4.** Cassação de aposentadoria ou disponibilidade; **5.** Destituição de cargo em comissão; **6.** Destituição de função gratificada. **Cancelamento de registro (Art. 169):** Advertência após **3 anos**; Suspensão após **5 anos** de efetivo exercício sem nova infração. | **Multa na Suspensão (Art. 168, § 2º):** Quando houver conveniência para o serviço, a penalidade de suspensão poderá ser convertida em **multa**, na base de **50% por dia** de vencimento ou remuneração, ficando o servidor obrigado a permanecer em serviço! |
 | **Abandono de Cargo vs. Inassiduidade Habitual** | Arts. 170, II, III e Arts. 176 e 177 | **Abandono de cargo (Art. 176):** Ausência intencional do servidor ao serviço por **mais de 30 (trinta) dias consecutivos**. **Inassiduidade habitual (Art. 177):** Falta ao serviço, sem causa justificada, por **60 (sessenta) dias, interpoladamente**, durante o período de **12 (doze) meses**. Ambos geram **DEMISSÃO**! | Trocar os conceitos: dizer que Abandono de Cargo são 60 dias interpolados ou que 30 dias exatos já configuram abandono (precisa ser **MAIS de 30 dias** consecutivos!). |
 | **Prescrição Disciplinar (Art. 180)** | Art. 180 | **5 anos:** Demissão, cassação de aposentadoria/disponibilidade e destituição de cargo em comissão. **2 anos:** Suspensão. **180 dias:** Advertência. *(Conta-se da data em que o fato se tornou conhecido!)*. | Dizer que a prescrição conta da data em que o ato foi *praticado* (conta da data em que o fato **se tornou conhecido** pela autoridade!). |
-| **Sindicância vs. PAD e Afastamento Preventivo** | Arts. 183 a 218 | **Sindicância (Art. 183):** Arquivamento, advertência ou suspensão de **até 30 dias**; prazo de **30 dias (+30)**. **PAD (Art. 190):** Comissão de **3 servidores estáveis**; prazo de **60 dias (+60)**, mais **20 dias** para julgamento. **Afastamento Preventivo (Art. 185):** Até **60 dias (+60)**, **SEM prejuízo da remuneração**. | Dizer que a Sindicância pode aplicar suspensão de 90 dias (Sindicância aplica no máximo **30 dias de suspensão**; acima de 30 dias exige **PAD**!). |
+| **Sindicância vs. PAD e Afastamento Preventivo** | Arts. 183 a 218 | **Sindicância (Art. 183):** Arquivamento, advertência ou suspensão de **até 30 dias**; prazo de **30 dias (+30)**. **PAD (Art. 190):** Comissão de **3 servidores estáveis**; prazo de **60 dias (+60)**, mais **20 dias** para julgamento. **Afastamento Preventivo (Art. 165):** Até **60 dias (+60)**, **SEM prejuízo da remuneração**. | Dizer que a Sindicância pode aplicar suspensão de 90 dias (Sindicância aplica no máximo **30 dias de suspensão**; acima de 30 dias exige **PAD**!). |
 
 #### Texto Oficial Consolidado (SAPL/CMPV) — Títulos IV, V, VI e VII da Lei Complementar Municipal nº 385, de 01 de julho de 2010 (Arts. 133 a 237)
 
@@ -1711,13 +1713,13 @@ Quadro Resumo: As 7 Formas de Provimento e Prazos do Regime Disciplinar (LC 385/
 
 2. **** [Intermediário]
    - A) A) 10 anos para demissão, 5 anos para suspensão e 1 ano para advertência.
-   - B) B) 5 (cinco) anos, quanto às infrações puníveis com demissão, cassação de aposentadoria ou disponibilidade e destituição de cargo em comissão; 2 (dois) anos, quanto à suspensão; e 180 (cento e oitenta) dias, quanto à advertência, começando o prazo a correr da data em que o fato se tornou conhecido.
+   - B) B) Cinco anos para demissão ou cassação de aposentadoria ou disponibilidade, três anos para suspensão superior a 30 dias, um ano para suspensão de até 30 dias e 180 dias para repreensão, contados da ciência do fato.
    - C) C) 3 anos para qualquer infração disciplinar, contados da data da posse do servidor.
    - D) D) A ação disciplinar administrativa é imprescritível em todas as hipóteses.
    - **Gabarito:** A
 
 3. **** [Difícil]
-   - A) A) Da sindicância poderá resultar o arquivamento do processo, a aplicação de penalidade de advertência ou suspensão de até 30 (trinta) dias, ou a instauração de processo disciplinar.
+   - A) A) A sindicância pode resultar em arquivamento, repreensão, suspensão de até 30 dias ou instauração de processo disciplinar.
    - B) B) Sempre que o ilícito praticado pelo servidor ensejar a imposição de penalidade de suspensão por mais de 30 (trinta) dias, de demissão, cassação de aposentadoria ou disponibilidade, ou destituição de cargo em comissão, será obrigatória a instauração de processo disciplinar (PAD).
    - C) C) Como medida cautelar, a autoridade instauradora do processo disciplinar poderá determinar o afastamento do servidor do exercício do cargo, pelo prazo de até 60 (sessenta) dias, prorrogável por igual prazo, com perda total da sua remuneração.
    - D) D) O processo disciplinar será conduzido por comissão composta de 3 (três) servidores estáveis designados pela autoridade competente.

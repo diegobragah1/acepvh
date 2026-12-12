@@ -159,6 +159,8 @@ Os **Sistemas de Informação em Saúde (SIS)** subsidiam a tomada de decisão e
 • **SINASC (Sistema de Informações sobre Nascidos Vivos — criado em 1990):** Alimentado pela **Declaração de Nascido Vivo (DNV)** em 3 vias (preenchida por médico, enfermeiro ou parteira tradicional reconhecida). Essencial como denominador oficial da Taxa de Mortalidade Infantil e Razão de Mortalidade Materna.
 • **SINAN (Sistema de Informação de Agravos de Notificação):** Alimentado pelas Fichas de Notificação Individual (FNI) e Fichas de Investigação. Qualquer cidadão pode comunicar a suspeita, e todos os profissionais de saúde têm dever legal de notificar (Lei nº 6.259/1975).
 
+A Lista Nacional do Anexo 1 do Anexo V da Portaria de Consolidação GM/MS nº 4/2017 recebe atualizações. Para resolver questões do concurso, use a data e a edição determinadas pelo edital ou pelo enunciado. Para estudar a redação vigente em dezembro de 2026, confira a Portaria GM/MS nº 11.211/2026, de maio, e a nº 12.508/2026, de novembro. A edição de novembro incluiu a brucelose humana e atualizou nomenclaturas. Consulte o anexo oficial para periodicidade e esfera de notificação de cada agravo. [Portaria de maio](https://bvsms.saude.gov.br/bvs/saudelegis/gm/2026/prt11211_14_05_2026.html) e [Portaria de novembro](https://www.in.gov.br/web/dou/-/portaria-gm/ms-n-12.508-de-16-de-novembro-de-2026-744731818).
+
 ### Resumo Estratégico
 
 **SISTEMA vs. DOCUMENTO-BASE:**

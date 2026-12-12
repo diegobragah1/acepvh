@@ -18,7 +18,7 @@ Para resolver uma questão, não classifique pelo conectivo isolado. Primeiro de
 
 ## Complemento nominal versus adjunto adnominal
 Termos iniciados pela preposição **de** ligados a um substantivo frequentemente geram dúvida entre **complemento nominal (CN)** e **adjunto adnominal (AA)**:
-- Se o termo se liga a um **adjetivo** ou **advérbio**, é sempre **complemento nominal** (“fiel *ao regulamento*”, “longe *do foco*”).
+- Se o termo é regido por um **adjetivo** ou **advérbio** e completa seu sentido, funciona como **complemento nominal** (“fiel *ao regulamento*”, “favorável *à revisão*”, “independentemente *do resultado*”).
 - Se o termo se liga a um **substantivo abstrato** e tem valor **paciente** (sofre a ação nominal), é **complemento nominal** (“a inspeção *do galpão*” → o galpão foi inspecionado).
 - Se o termo tem valor **agente** ou indica **posse/especificação** de substantivo concreto ou abstrato, é **adjunto adnominal** (“a inspeção *do agente*” → o agente inspecionou; “as fichas *da equipe*”).
 
@@ -55,7 +55,7 @@ A retirada das vírgulas de uma oração adjetiva explicativa pode:
 - C) Eliminar obrigatoriamente todos os verbos.
 - D) Converter qualquer frase em pergunta.
 
-**Gabarito: B.** Gabarito: B. Com vírgulas, a oração adjetiva explicativa se refere à totalidade do antecedente; sem vírgulas, torna-se restritiva, especificando apenas parte do conjunto. Erro da A: altera diretamente a extensão referencial do enunciado; erro da C: mantém os verbos originais; erro da D: pontuação restritiva não transforma frase declarativa em interrogativa.
+**Gabarito: B.** Gabarito: B. Com vírgulas, a oração adjetiva explicativa se refere à totalidade do antecedente; sem vírgulas, torna-se restritiva, selecionando os referentes que satisfazem a condição, sem afirmar que outros ficam de fora. Erro da A: altera diretamente a extensão referencial do enunciado; erro da C: mantém os verbos originais; erro da D: pontuação restritiva não transforma frase declarativa em interrogativa.
 
 ### Questão 3
 

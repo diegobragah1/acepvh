@@ -893,6 +893,8 @@ Checklist de Domínio Obrigatório antes de avançar para a próxima Aula:
 - ✓ Compreendi que o mosquito-palha (Lutzomyia) se reproduz no solo úmido com matéria orgânica e diferenciei LTA (silvestre, úlcera indolor) de LV (reservatório urbano: cão doméstico).
 - ✓ Dominei o ciclo da Esquistossomose (Ovo → Miracídio → Caramujo Biomphalaria → Cercária penetra na pele).
 
+Ressalva sobre raiva: a indicação de soro/imunoglobulina e o esquema vacinal dependem do histórico de profilaxia e da condição imunológica. Em pessoa com esquema prévio documentado, aplicar as regras de reexposição; não generalizar soro + quatro doses para todos os acidentes com morcegos (Nota Técnica Conjunta MS nº 35/2026). A avaliação e prescrição cabem ao serviço de saúde.
+
 ### Resumo Estratégico
 
 1. Definições Essenciais de Bolso:
@@ -1098,7 +1100,7 @@ Objetivos Claros de Aprendizagem da Aula 9:
 - Dominar individualmente e em profundidade as 5 últimas doenças do conteúdo programático oficial: Leptospirose, Raiva, Febre Maculosa Brasileira, Influenza e COVID-19.
 - Compreender a ecologia das 3 espécies de roedores sinantrópicos (Rattus norvegicus, Rattus rattus e Mus musculus), a transmissão da Leptospirose em enchentes, a Síndrome de Weil e as medidas de antirratização ('4 As') e desratização executadas pelo ACE.
 - Dominar os 4 ciclos da Raiva (urbano, rural, silvestre terrestre e aéreo), a regra de observação de 10 dias exclusiva para cães e gatos, o manejo de morcegos caídos e a profilaxia pós-exposição.
-- Compreender a transmissão da Febre Maculosa pelo carrapato-estrela (Amblyomma sculptum, fixação ≥ 4–6h, capivaras/equinos como amplificadores), bem como diferenciar Síndrome Gripal (SG) e Síndrome Respiratória Aguda Grave (SRAG) na Influenza e na COVID-19.
+- Compreender a transmissão da Febre Maculosa pelo carrapato-estrela (Amblyomma sculptum, fixação ≥ 4–6h, capivaras como amplificadoras e equinos como hospedeiros de carrapatos/sentinelas), bem como diferenciar Síndrome Gripal (SG) e Síndrome Respiratória Aguda Grave (SRAG) na Influenza e na COVID-19.
 
 #### 2. Explicação Detalhada (Conteúdo Integral — Nível Livro Didático)
 
@@ -1132,6 +1134,8 @@ A **Esquistossomose Mansônica ("Barriga d'água", Doença dos Caramujos ou Xist
 • **Vacina Raiva Humana (Inativada — cultivo celular):** Pré-exposição (profissionais de risco, como médicos veterinários e agentes que manejam quirópteros): 2 doses (dias 0 e 7). Pós-exposição em acidentes graves: **4 doses (dias 0, 3, 7 e 14)** associadas ao Soro Antirrábico (SAR) ou Imunoglobulina (IGHAR) infiltrados na lesão.
 • **Vacinas Influenza (Trivalente/Tetravalente inativada) e COVID-19 (RNAm / Monovalente atualizada):** Integram o calendário infantil (a partir de 6 meses de idade) e campanhas para idosos, gestantes, puérperas, indígenas, ribeirinhos, pessoas com comorbidades e **trabalhadores da saúde (incluindo todos os ACE e ACS!)**.
 
+Ressalva sobre raiva: a indicação de soro/imunoglobulina e o esquema vacinal dependem do histórico de profilaxia e da condição imunológica. Em pessoa com esquema prévio documentado, aplicar as regras de reexposição; não generalizar soro + quatro doses para todos os acidentes com morcegos (Nota Técnica Conjunta MS nº 35/2026). A avaliação e prescrição cabem ao serviço de saúde.
+
 ### Resumo Estratégico
 
 **MNEMÔNICO DO CICLO DA ESQUISTOSSOMOSE — "O-MI-BI-CER-HO":**
@@ -1139,6 +1143,8 @@ A **Esquistossomose Mansônica ("Barriga d'água", Doença dos Caramujos ou Xist
 **O**vo (nas fezes) → **MI**racídio (entra no caramujo) → **BI**omphalaria (caramujo intermediário) → **CER**cária (sai na água entre 10h e 16h e penetra na pele) → **HO**mem (hospedeiro definitivo).
 
 **REGRAS ABSOLUTAS DA RAIVA:** 1) Observação de **10 dias** = **SOMENTE CÃO e GATO**; 2) Acidente com **MORCEGO** = sempre **GRAVE** (Soro + 4 doses de Vacina: D0, D3, D7, D14); 3) Aves e répteis nunca transmitem raiva; 4) Roedores urbanos (ratazana, camundongo) e coelhos têm baixíssimo risco e não indicam profilaxia de rotina.
+
+Ressalva sobre raiva: a indicação de soro/imunoglobulina e o esquema vacinal dependem do histórico de profilaxia e da condição imunológica. Em pessoa com esquema prévio documentado, aplicar as regras de reexposição; não generalizar soro + quatro doses para todos os acidentes com morcegos (Nota Técnica Conjunta MS nº 35/2026). A avaliação e prescrição cabem ao serviço de saúde.
 
 ### Questões (2)
 
@@ -1253,7 +1259,7 @@ Completando todo o conteúdo programático de Conhecimentos Específicos do Edit
   - ***Amblyomma sculptum*** (integrante do complexo *Amblyomma cajennense*): principal vetor no Sudeste, Centro-Oeste e áreas de transição/pastagens;
   - ***Amblyomma aureolatum*** (carrapato-amarelo-do-cão) e ***Amblyomma ovale*** (associado à *R. parkeri*).
   - *Importante:* O próprio carrapato funciona como **vetor E reservatório** na natureza, pois há **transmissão transovariana** (a fêmea passa a bactéria aos ovos) e **transestadial** (permanece da larva para a ninfa e o adulto).
-- **Hospedeiros Amplificadores Vertebrados:** **Capivaras (*Hydrochoerus hydrochaeris*)**, **equídeos (cavalos)**, antas, gambás e cães que circulam em matas ciliares e pastagens.
+- **Hospedeiro amplificador de destaque:** capivara (*Hydrochoerus hydrochaeris*). Equídeos são hospedeiros importantes de carrapatos e animais sentinelas; não devem ser generalizados como amplificadores bacterianos.
 - **Modo de Transmissão e Período de Incubação:** Transmitida ao ser humano pela **picada do carrapato infectado**, sendo necessário que o carrapato permaneça **fixado à pele por pelo menos 4 a 6 horas** para reativar a virulência da *Rickettsia*. **Não há transmissão direta de pessoa a pessoa!** O período de incubação varia de **2 a 14 dias** (média de 7 dias).
 - **Sinais e Sintomas, Tratamento e Notificação:**
 
@@ -1281,14 +1287,14 @@ Completando todo o conteúdo programático de Conhecimentos Específicos do Edit
 
 • **Agente:** Bactéria *Rickettsia rickettsii* (+ letal) e *R. parkeri* | **Vetor:** Carrapato-estrela (*Amblyomma sculptum / cajennense* e *A. aureolatum*).
 
-• **Hospedeiros amplificadores:** **Capivaras** e **Cavalos**. | **Tempo mínimo de fixação do carrapato na pele:** **4 a 6 horas**.
+• **Capivaras:** hospedeiros amplificadores. **Cavalos:** hospedeiros de carrapatos e sentinelas. | **Tempo mínimo de fixação do carrapato na pele:** **4 a 6 horas**.
 
 • **Exantema característico:** Atinge **palmas das mãos e plantas dos pés** | **Antibiótico:** Doxiciclina imediata | **Notificação:** **IMEDIATA (24h)**.
 
 ### Questões (1)
 
 1. **** [Intermediário]
-   - A) A) É uma doença bacteriana aguda causada por bactérias do gênero Rickettsia (especialmente Rickettsia rickettsii), transmitida pela picada de carrapatos do gênero Amblyomma (carrapato-estrela), tendo as capivaras e os equídeos como importantes hospedeiros amplificadores, sendo de notificação compulsória imediata (em até 24 horas).
+   - A) A) É uma doença bacteriana aguda causada por bactérias do gênero Rickettsia (especialmente Rickettsia rickettsii), transmitida pela picada de carrapatos do gênero Amblyomma (carrapato-estrela), tendo as capivaras como hospedeiros amplificadores e os equídeos como hospedeiros de carrapatos e sentinelas, sendo de notificação compulsória imediata (em até 24 horas).
    - B) B) É causada por um vírus respiratório transmitido pelo espirro de pessoa para pessoa em ambientes fechados.
    - C) C) Para retirar um carrapato fixado na pele, o ACE deve esmagá-lo com as unhas ou queimá-lo com ponta de cigarro para facilitar a soltura.
    - D) D) O período de incubação da febre maculosa é de 10 anos e não existe tratamento com antibióticos.
@@ -1313,7 +1319,7 @@ Objetivos Específicos de Aprendizagem desta Aula:
 - Dominar individualmente e em profundidade as 5 últimas doenças do conteúdo programático oficial: Leptospirose, Raiva, Febre Maculosa Brasileira, Influenza e COVID-19.
 - Compreender a ecologia das 3 espécies de roedores sinantrópicos (Rattus norvegicus, Rattus rattus e Mus musculus), a transmissão da Leptospirose em enchentes, a Síndrome de Weil e as medidas de antirratização ('4 As') e desratização executadas pelo ACE.
 - Dominar os 4 ciclos da Raiva (urbano, rural, silvestre terrestre e aéreo), a regra de observação de 10 dias exclusiva para cães e gatos, o manejo de morcegos caídos e a profilaxia pós-exposição.
-- Compreender a transmissão da Febre Maculosa pelo carrapato-estrela (Amblyomma sculptum, fixação ≥ 4–6h, capivaras/equinos como amplificadores), bem como diferenciar Síndrome Gripal (SG) e Síndrome Respiratória Aguda Grave (SRAG) na Influenza e na COVID-19.
+- Compreender a transmissão da Febre Maculosa pelo carrapato-estrela (Amblyomma sculptum, fixação ≥ 4–6h, capivaras como amplificadoras e equinos como hospedeiros de carrapatos/sentinelas), bem como diferenciar Síndrome Gripal (SG) e Síndrome Respiratória Aguda Grave (SRAG) na Influenza e na COVID-19.
 
 #### 2. Conteúdo Teórico e Técnico Aprofundado (Explicações Passo a Passo, Sem Atalhos — Nível Livro Didático)
 
@@ -1346,7 +1352,7 @@ Helmintíase causada pelo verme platelminto trematódeo ***Schistosoma mansoni**
 
 #### 4. Febre Maculosa Brasileira
 
-Zoonose bacteriana aguda grave, de alta letalidade e **notificação compulsória imediata (24h)**, causada pela bactéria intracelular obrigatória ***Rickettsia rickettsii***. É transmitida pela picada de carrapatos do gênero ***Amblyomma***, principalmente o ***Amblyomma sculptum* (antigo *A. cajennense* — "carrapato-estrela" ou "micuim")** e o *Amblyomma aureolatum*. Os principais hospedeiros amplificadores são as **capivaras** e os **equinos (cavalos)**. Para transmitir a bactéria, o carrapato precisa ficar fixado à pele por pelo menos **4 a 6 horas**. Causa febre alta, cefaleia e exantema maculopapular que atinge inclusive a **palma das mãos e a planta dos pés**! O tratamento com antibiótico (**Doxiciclina**) deve ser iniciado imediatamente na suspeita clínica.
+Zoonose bacteriana aguda grave, de alta letalidade e **notificação compulsória imediata (24h)**, causada pela bactéria intracelular obrigatória ***Rickettsia rickettsii***. É transmitida pela picada de carrapatos do gênero ***Amblyomma***, principalmente o ***Amblyomma sculptum* (antigo *A. cajennense* — "carrapato-estrela" ou "micuim")** e o *Amblyomma aureolatum*. As **capivaras** são hospedeiros amplificadores; os **equinos (cavalos)** são hospedeiros de carrapatos e sentinelas. Para transmitir a bactéria, o carrapato precisa ficar fixado à pele por pelo menos **4 a 6 horas**. Causa febre alta, cefaleia e exantema maculopapular que atinge inclusive a **palma das mãos e a planta dos pés**! O tratamento com antibiótico (**Doxiciclina**) deve ser iniciado imediatamente na suspeita clínica.
 
 #### 5. Vírus Respiratórios: Influenza e COVID-19 (Guia de Vigilância Integrada MS)
 
@@ -1373,7 +1379,7 @@ A vigilância de vírus respiratórios (**Influenza A e B**, **SARS-CoV-2 / COVI
 
 ##### DOENÇA 12 DE 14 — FEBRE MACULOSA BRASILEIRA / FMB (CID-10: A77.0)
 
-- **Agente Etiológico, Vetor (Carrapato-Estrela) e Hospedeiros Amplificadores:** Doença infecciosa febril aguda de elevada gravidade e alta letalidade (pode ultrapassar 50% se não tratada precocemente!), causada pela bactéria intracelular obrigatória ***Rickettsia rickettsii*** (e forma mais branda por *Rickettsia parkeri*). • **Vetor e Reservatório:** Carrapatos ixodídeos do gênero ***Amblyomma***, conhecidos como **carrapato-estrela, micuim (larvas) ou vermelhinho (ninfas)**, principalmente as espécies ***Amblyomma sculptum*** (complexo *Amblyomma cajennense*) e ***Amblyomma aureolatum***. Como há transmissão transovariana e transestadial no carrapato, o próprio carrapato é também o reservatório da bactéria! • **Principais Hospedeiros Amplificadores Vertebrados:** **CAPIVARAS (*Hydrochoerus hydrochaeris*)**, **equinos (cavalos)**, antas e cães que circulam em matas ciliares e pastagens.
+- **Agente Etiológico, Vetor (Carrapato-Estrela) e Hospedeiros Amplificadores:** Doença infecciosa febril aguda de elevada gravidade e alta letalidade (pode ultrapassar 50% se não tratada precocemente!), causada pela bactéria intracelular obrigatória ***Rickettsia rickettsii*** (e forma mais branda por *Rickettsia parkeri*). • **Vetor e Reservatório:** Carrapatos ixodídeos do gênero ***Amblyomma***, conhecidos como **carrapato-estrela, micuim (larvas) ou vermelhinho (ninfas)**, principalmente as espécies ***Amblyomma sculptum*** (complexo *Amblyomma cajennense*) e ***Amblyomma aureolatum***. Como há transmissão transovariana e transestadial no carrapato, o próprio carrapato é também o reservatório da bactéria! • **Capivaras:** hospedeiros amplificadores de destaque. **Equinos:** hospedeiros de carrapatos e sentinelas da circulação de riquétsias.
 - **Regra das 4 a 6 Horas de Fixação, Quadro Clínico e Tratamento Imediato:** Para que a *Rickettsia rickettsii* seja transmitida ao ser humano, o carrapato infectado precisa permanecer **fixado à pele sugando sangue por pelo menos 4 a 6 horas** (tempo necessário para a reativação da virulência bacteriana pela temperatura e sangue do hospedeiro!). Além disso, esmagar o carrapato com as unhas pode transmitir a bactéria por microfissuras na pele. • **Manifestações Clínicas:** Incubação de 2 a 14 dias (média de 7 dias). Febre alta de início súbito, cefaleia intensa, mialgia e, entre o 2º e o 5º dia, surgimento de **exantema maculopapular róseo de evolução centrípeta que começa nos punhos e tornozelos e ATINGE A PALMA DAS MÃOS E A PLANTA DOS PÉS** (achado semiológico clássico de prova!), evoluindo para petéquias, equimoses, necrose de extremidades, choque e falência múltipla de órgãos. • **Tratamento de Escolha e Notificação:** Diante da simples suspeita clínica + vínculo epidemiológico (contato com carrapatos ou áreas de capivaras/mata nos últimos 14 dias), deve-se iniciar **IMEDIATAMENTE o antibiótico de escolha: DOXICICLINA** (inclusive em crianças, pois salva a vida do paciente!), sem esperar o resultado laboratorial (RIFI / PCR), e realizar a **Notificação Compulsória IMEDIATA (em até 24h)**. • **Papel do ACE:** Vigilância acarológica ambiental, sinalização de áreas de risco com presença de capivaras e carrapatos, orientação sobre o uso de roupas claras de mangas compridas com a barra da calça presa dentro da bota em áreas de vegetação, inspeção corporal a cada 3 horas e retirada correta do carrapato com pinça pela base do capítulo (sem esmagá-lo e sem usar fogo ou produtos químicos que fazem o carrapato regurgitar saliva infectada!).
 
 ##### DOENÇA 13 DE 14 — INFLUENZA (GRIPE SAZONAL, H1N1, H3N2 E AVIÁRIA — CID-10: J09 a J11)
@@ -1391,7 +1397,7 @@ A vigilância de vírus respiratórios (**Influenza A e B**, **SARS-CoV-2 / COVI
 
 4.3.1Raiva (Lyssavirus) e Febre Maculosa (Rickettsia rickettsii / Carrapato-Estrela) 12. Doenças Transmissíveis II.pdf + 14. Epidemiologia.pdf
 
-1) RAIVA: antropozoonose viral aguda causada pelo vírus do gênero Lyssavirus (família Rhabdoviridae), que acomete mamíferos e provoca encefalite aguda progressiva com letalidade próxima de 100%! Ciclos epidemiológicos: Urbano (cães e gatos), Rural (herbívoros: bovinos, equinos), Silvestre terrestre (raposas, cachorro-do-mato, saguis) e Aéreo (morcegos hematófagos Desmodus rotundus e não hematófagos). Transmissão: inoculação do vírus presente na SALIVA do animal infectado por mordedura, arranhadura ou lambedura de mucosa. Sintomas: parestesia no local da mordida, excitação, aerofobia, hidrofobia, sialorreia (espuma pela boca) e paralisia. Controle: vacinação anual de cães e gatos, observação de cão/gato agressor sadio por 10 DIAS, lavagem imediata do ferimento com água corrente e sabão e profilaxia pós-exposição (vacina e/ou soro antirrábico). 2) FEBRE MACULOSA BRASILEIRA: doença bacteriana grave causada pela bactéria intracelular obrigatória Rickettsia rickettsii, transmitida pela picada de carrapatos do gênero Amblyomma (principalmente o Amblyomma sculptum, conhecido como 'carrapato-estrela', cujos hospedeiros amplificadores principais são as CAPIVARAS e os equinos). Para transmitir a bactéria, o carrapato precisa ficar aderido à pele por pelo menos 4 a 6 horas. Sintomas: febre alta súbita, cefaleia, mialgia e exantema maculopapular que atinge inclusive a palma das mãos e a planta dos pés! Tratamento imediato na suspeita: Doxiciclina.
+1) RAIVA: antropozoonose viral aguda causada pelo vírus do gênero Lyssavirus (família Rhabdoviridae), que acomete mamíferos e provoca encefalite aguda progressiva com letalidade próxima de 100%! Ciclos epidemiológicos: Urbano (cães e gatos), Rural (herbívoros: bovinos, equinos), Silvestre terrestre (raposas, cachorro-do-mato, saguis) e Aéreo (morcegos hematófagos Desmodus rotundus e não hematófagos). Transmissão: inoculação do vírus presente na SALIVA do animal infectado por mordedura, arranhadura ou lambedura de mucosa. Sintomas: parestesia no local da mordida, excitação, aerofobia, hidrofobia, sialorreia (espuma pela boca) e paralisia. Controle: vacinação anual de cães e gatos, observação de cão/gato agressor sadio por 10 DIAS, lavagem imediata do ferimento com água corrente e sabão e profilaxia pós-exposição (vacina e/ou soro antirrábico). 2) FEBRE MACULOSA BRASILEIRA: doença bacteriana grave causada pela bactéria intracelular obrigatória Rickettsia rickettsii, transmitida pela picada de carrapatos do gênero Amblyomma (principalmente o Amblyomma sculptum, conhecido como 'carrapato-estrela', para o qual as CAPIVARAS são amplificadoras bacterianas e os equinos atuam como hospedeiros de carrapatos e sentinelas). Para transmitir a bactéria, o carrapato precisa ficar aderido à pele por pelo menos 4 a 6 horas. Sintomas: febre alta súbita, cefaleia, mialgia e exantema maculopapular que atinge inclusive a palma das mãos e a planta dos pés! Tratamento imediato na suspeita: Doxiciclina.
 
 4.3.2Leptospirose (Leptospira interrogans / Roedores Sinantrópicos) e os 4 'As' da Antirratização 12. Doenças Transmissíveis II.pdf (83.456 tokens)
 
@@ -1409,7 +1415,7 @@ No Guia de Vigilância Integrada do MS e nas apostilas de Doenças Transmissíve
 
 1. **Etapa 1:** 1. LEPTOSPIROSE (Leptospira interrogans — Espiroqueta) → Eliminada viva na URINA de roedores (Principal urbano: Rattus norvegicus / Ratazana de esgoto) → Penetra na pele lesada/mucosas ou pele íntegra imersa em água de enchente → Dor nas panturrilhas + Síndrome de Weil (Icterícia rubínica + Insuficiência Renal + Hemorragia pulmonar). Controle ACE: Antirratização (4 As) > Desratização.
 2. **Etapa 2:** 2. RAIVA (Lyssavirus — Letalidade ~100%) → Saliva (mordedura/arranhadura/lambedura de mucosa) → 4 Ciclos: Urbano (cão/gato), Rural (herbívoros), Silvestre (raposa/sagui) e Aéreo (morcegos hematófagos Desmodus rotundus e não hematófagos). REGRA DE OURO: Observação por 10 dias é EXCLUSIVA para cão e gato! Acidente com morcego = SEMPRE GRAVE (Soro + Vacina).
-3. **Etapa 3:** 3. FEBRE MACULOSA (Rickettsia rickettsii — Bactéria intracelular) → Vetor: Carrapato-estrela (Amblyomma sculptum / cajennense) + Hospedeiros amplificadores: Capivaras e Equinos → Exige fixação do carrapato por ≥ 4 a 6 horas → Febre + Exantema centrípeto nas palmas das mãos e plantas dos pés → Tratamento imediato na suspeita: DOXICICLINA.
+3. **Etapa 3:** 3. FEBRE MACULOSA (Rickettsia rickettsii — Bactéria intracelular) → Vetor: Carrapato-estrela (Amblyomma sculptum / cajennense) + Capivaras: amplificadoras; equinos: hospedeiros de carrapatos e sentinelas → Exige fixação do carrapato por ≥ 4 a 6 horas → Febre + Exantema centrípeto nas palmas das mãos e plantas dos pés → Tratamento imediato na suspeita: DOXICICLINA.
 4. **Etapa 4:** 4. INFLUENZA (Orthomyxoviridae — A, B e C) vs. COVID-19 (Coronaviridae — SARS-CoV-2) → Influenza A (subtipos H e N, ex: H1N1, H3N2, H5N1) sofre Drift (mutação sazonal) e Shift (rearranjo pandêmico); tratamento com Oseltamivir em até 48h | COVID-19 (Proteína Spike + Receptor ACE2): RT-PCR (padrão-ouro 1º-8ºd) e TR-Antígeno (1º-7ºd) | Em ambas: SRAG (dispneia ou SpO2 < 95%) = Notificação Imediata!
 
 **Conexão Transversal no Edital nº 25/2026:** Completa o estudo individualizado das 14 doenças exigidas no Anexo IV do Edital nº 25/2026 (somadas às 4 arboviroses da Aula esp_7 e às 5 endemias parasitárias da Aula esp_8), articulando-se com o Calendário Nacional de Imunização e a Vigilância em Saúde.
@@ -1473,7 +1479,7 @@ Estudo de Caso Resolvido #2: Identificação da Espécie de Roedor Sinantrópico
 
 **Comentário Tático do Professor (Banca IBGP):** E lembre-se do oposto: acidentes com roedores urbanos (ratos, camundongos), hamsters e coelhos são de baixo risco e em regra NÃO exigem profilaxia antirrábica!
 
-• Regra Técnica #3: Febre Maculosa Brasileira (FMB): Causada pela bactéria Rickettsia rickettsii, transmitida pelo carrapato-estrela (Amblyomma sculptum/cajennense), tendo capivaras e cavalos como hospedeiros amplificadores; exige 4 a 6 horas de fixação do carrapato na pele e o antibiótico de escolha imediato é a DOXICICLINA.
+• Regra Técnica #3: Febre Maculosa Brasileira (FMB): Causada pela bactéria Rickettsia rickettsii, transmitida pelo carrapato-estrela (Amblyomma sculptum/cajennense), tendo capivaras como hospedeiros amplificadores e cavalos como hospedeiros de carrapatos e sentinelas; exige 4 a 6 horas de fixação do carrapato na pele e o antibiótico de escolha imediato é a DOXICICLINA.
 
 **Comentário Tático do Professor (Banca IBGP):** Cuidado para não confundir: a Febre Maculosa é causada por uma BACTÉRIA (Rickettsia rickettsii), e não por um vírus!
 
@@ -1519,7 +1525,7 @@ Pergunta de Fixação #2: Para quais animais agressores é permitido o período 
 
 Pergunta de Fixação #3: Qual é o agente etiológico, o vetor, o principal hospedeiro amplificador silvestre e o antibiótico de escolha da Febre Maculosa Brasileira?
 
-**Gabarito / Conferência Imediata:** Agente: bactéria Rickettsia rickettsii; Vetor: carrapato-estrela (Amblyomma sculptum / A. cajennense); Amplificadores: capivaras e equinos; Antibiótico de escolha: Doxiciclina.
+**Gabarito / Conferência Imediata:** Agente: bactéria Rickettsia rickettsii; Vetor: carrapato-estrela (Amblyomma sculptum / A. cajennense); Amplificadores: capivaras; equinos: hospedeiros de carrapatos/sentinelas; Antibiótico de escolha: Doxiciclina.
 
 Pergunta de Fixação #4: Quais são os dois exames indicados na primeira semana (1º ao 7º dia) de sintomas para confirmar COVID-19 aguda?
 
@@ -1532,6 +1538,8 @@ Checklist de Domínio Obrigatório antes de avançar para a próxima Aula:
 - ✓ Fixei a cadeia da Febre Maculosa (bactéria Rickettsia rickettsii, carrapato Amblyomma sculptum, capivaras/equinos, fixação ≥ 4–6h, exantema palma/planta e Doxiciclina).
 - ✓ Compreendi a diferença entre Influenza A, B e C, Drift vs. Shift, e Síndrome Gripal (SG) vs. SRAG.
 - ✓ Dominei o mecanismo do SARS-CoV-2 (Spike/ACE2) e a janela diagnóstica da COVID-19 (RT-PCR e Antígeno nos primeiros 7 dias vs. Sorologia tardia).
+
+Ressalva sobre raiva: a indicação de soro/imunoglobulina e o esquema vacinal dependem do histórico de profilaxia e da condição imunológica. Em pessoa com esquema prévio documentado, aplicar as regras de reexposição; não generalizar soro + quatro doses para todos os acidentes com morcegos (Nota Técnica Conjunta MS nº 35/2026). A avaliação e prescrição cabem ao serviço de saúde.
 
 ### Resumo Estratégico
 
@@ -1555,7 +1563,7 @@ Quadro Resumo Comparativo: Leptospirose, Raiva, Febre Maculosa, Influenza e COVI
 | :--- | :--- | :--- | :--- |
 | Leptospirose | Bactéria espiroqueta Leptospira interrogans | Roedores sinantrópicos (principal: Rattus norvegicus — urina) | Dor intensa nas panturrilhas e Síndrome de Weil; antirratização (4 As) e desratização. |
 | Raiva | Vírus RNA Lyssavirus (Rhabdoviridae) | Urbano: cão/gato \| Aéreo: morcegos (Desmodus rotundus e outros) \| Silvestre: raposa/sagui | Letalidade ~100%; lavar com água e sabão; observar 10 dias só cão/gato; morcego = sempre grave (Soro + Vacina). |
-| Febre Maculosa | Bactéria intracelular Rickettsia rickettsii | Vetor/Reservatório: Carrapato-estrela (Amblyomma sculptum) \| Amplificadores: Capivaras e Equinos | Carrapato fixado ≥ 4-6h; exantema maculopapular em palmas e plantas; tratar imediato com Doxiciclina. |
+| Febre Maculosa | Bactéria intracelular Rickettsia rickettsii | Vetor/Reservatório: Carrapato-estrela (Amblyomma sculptum) \| Amplificadores: capivaras; equinos: hospedeiros de carrapatos/sentinelas | Carrapato fixado ≥ 4-6h; exantema maculopapular em palmas e plantas; tratar imediato com Doxiciclina. |
 | Influenza | Vírus RNA Influenza A, B e C (Orthomyxoviridae) | Humanos, aves e suínos (transmissão por gotículas e fômites) | Influenza A sofre Drift e Shift; SG vs. SRAG (dispneia/SpO2 <95%); Oseltamivir nas primeiras 48h. |
 | COVID-19 | Vírus RNA SARS-CoV-2 (Coronaviridae) | Humanos (transmissão por aerossóis, gotículas e contato) | Ligação Spike-ACE2; RT-PCR (padrão-ouro) e TR-Antígeno (1º-7ºd); SRAG e Condições Pós-COVID. |
 
@@ -1563,9 +1571,11 @@ Quadro Resumo Comparativo: Leptospirose, Raiva, Febre Maculosa, Influenza e COVI
 
 1. Leptospirose = bactéria Leptospira na urina de ratos (ratazana = Rattus norvegicus); dor na panturrilha + Síndrome de Weil; Antirratização (4 As) > Desratização.
 2. Raiva = vírus Lyssavirus; observação de 10 dias vale SÓ para cão e gato; morcego = sempre grave (Soro + Vacina); ratos/coelhos = não indicam profilaxia antirrábica.
-3. Febre Maculosa = bactéria Rickettsia rickettsii; vetor carrapato-estrela (Amblyomma sculptum); amplificadores = capivaras e cavalos; fixação ≥ 4-6h; tratamento = Doxiciclina.
+3. Febre Maculosa = bactéria Rickettsia rickettsii; vetor carrapato-estrela (Amblyomma sculptum); amplificadores = capivaras; cavalos = hospedeiros de carrapatos/sentinelas; fixação ≥ 4-6h; tratamento = Doxiciclina.
 4. Influenza A = proteínas Hemaglutinina (H) e Neuraminidase (N); Drift (mutação sazonal) vs. Shift (rearranjo pandêmico); tratamento = Oseltamivir.
 5. COVID-19 = SARS-CoV-2 (Spike + ACE2); RT-PCR (padrão-ouro) e Teste de Antígeno na 1ª semana; SRAG (SpO2 < 95% ou dispneia) = notificação imediata.
+
+Ressalva sobre raiva: a indicação de soro/imunoglobulina e o esquema vacinal dependem do histórico de profilaxia e da condição imunológica. Em pessoa com esquema prévio documentado, aplicar as regras de reexposição; não generalizar soro + quatro doses para todos os acidentes com morcegos (Nota Técnica Conjunta MS nº 35/2026). A avaliação e prescrição cabem ao serviço de saúde.
 
 ### Questões (4)
 
@@ -1683,6 +1693,13 @@ Quadro Clínico ClássicoFebre + **dor intensa nas panturrilhas (batata da perna
           • ***Tityus serrulatus* (escorpião-amarelo):** Principal causador de acidentes graves e óbitos em crianças no Brasil; reproduz-se por **partenogênese** (fêmeas geram filhotes sem macho!).
 • ***Tityus obscurus* (escorpião-preto da Amazônia):** Muito comum no Norte; causa manifestações neurológicas peculiares ("sensação de choque elétrico" e mioclonias).
           **REGRA DE OUro DO CONTROLE DE ESCORPIÕES (MS):** É **CONTRAINDICADO o controle químico (desinsetização/veneno)** na rotina contra escorpiões, pois os inseticidas desalojam os escorpiões de seus esconderijos sem matá-los (eles fecham os estigmas pulmonares), aumentando o risco de picadas, além de matarem as baratas e fazerem os escorpiões subirem para dentro das residências! O controle é **mecânico e ambiental** (vedar ralos, eliminar entulhos e controlar baratas).
+        
+
+      
+    
+  
+
+Ressalva sobre raiva: a indicação de soro/imunoglobulina e o esquema vacinal dependem do histórico de profilaxia e da condição imunológica. Em pessoa com esquema prévio documentado, aplicar as regras de reexposição; não generalizar soro + quatro doses para todos os acidentes com morcegos (Nota Técnica Conjunta MS nº 35/2026). A avaliação e prescrição cabem ao serviço de saúde.
 
 ### Resumo Estratégico
 
@@ -1693,6 +1710,8 @@ Quadro Clínico ClássicoFebre + **dor intensa nas panturrilhas (batata da perna
 - **Leptospirose (Síndrome de Weil):** Tríade grave = **Icterícia rubínica (alaranjada) + Insuficiência Renal Aguda + Hemorragia (especialmente pulmonar)**, precedida por mialgia intensa nas panturrilhas após enchente.
 
 - **Hantavirose:** Transmitida por **inalação de aerossóis** de excretas de roedores silvestres; nunca varrer galpão/paiol a seco (sempre umedecer com água sanitária antes!).
+
+Ressalva sobre raiva: a indicação de soro/imunoglobulina e o esquema vacinal dependem do histórico de profilaxia e da condição imunológica. Em pessoa com esquema prévio documentado, aplicar as regras de reexposição; não generalizar soro + quatro doses para todos os acidentes com morcegos (Nota Técnica Conjunta MS nº 35/2026). A avaliação e prescrição cabem ao serviço de saúde.
 
 ### Questões (2)
 

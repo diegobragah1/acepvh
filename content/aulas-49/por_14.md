@@ -156,7 +156,7 @@ Adjetiva Explicativa (COM vírgula)Iniciada por pronome relativo **isolada por v
         
           Orações Subordinadas ADJETIVAS (Restritiva vs. Explicativa)
           Introduzidas por **Pronome Relativo ("que, quem, o qual, cujo, onde")**. **Macete:** Substitua o "QUE" por **"O QUAL / A QUAL / OS QUAIS / AS QUAIS"**.
-          • **Restritiva (SEM vírgulas):** Restringe/limita o sentido a uma parte do conjunto. Ex.: "Os imóveis *que estavam fechados* foram revisitados" (apenas uma parte estava fechada).
+          • **Restritiva (SEM vírgulas):** Delimita os referentes segundo a condição indicada pela relativa. Ex.: "Os imóveis *que estavam fechados* foram revisitados" (a frase seleciona os imóveis fechados, sem afirmar a existência de imóveis abertos).
 • **Explicativa (ISOLADA POR VÍRGULAS):** Generaliza a característica para a totalidade do conjunto. Ex.: "Os imóveis, *que estavam fechados*, foram revisitados" (todos os imóveis estavam fechados!). **A retirada das vírgulas MANTÉM a correção gramatical, mas ALTERA o sentido!**
         
 
@@ -178,7 +178,7 @@ Adjetiva Explicativa (COM vírgula)Iniciada por pronome relativo **isolada por v
 
 1. **** [Difícil]
    - A) A) Não há nenhuma alteração de sentido entre os dois períodos.
-   - B) B) Em (I), a ausência de vírgulas caracteriza oração subordinada adjetiva restritiva (indicando que apenas uma parte dos imóveis estava fechada); em (II), o emprego das vírgulas transforma a oração em adjetiva explicativa (pressupondo que a totalidade dos imóveis referidos estava fechada).
+   - B) B) Em I, a relativa restritiva delimita os imóveis aos que estavam fechados. Em II, a relativa explicativa atribui essa condição a todos os imóveis referidos.
    - C) C) Em (II), as vírgulas separam o sujeito do verbo principal, constituindo erro gramatical.
    - D) D) Ambas as orações destacadas são subordinadas substantivas subjetivas.
    - **Gabarito:** A
@@ -247,7 +247,7 @@ Adjetiva Explicativa (COM vírgula)Iniciada por pronome relativo **isolada por v
 
 1. **** [Difícil]
    - A) Em I e II o sentido é exatamente idêntico, sendo o uso das vírgulas meramente estilístico.
-   - B) Em I, a oração adjetiva restritiva indica que apenas uma parte dos reservatórios (os que estavam destampados) recebeu tratamento; em II, a oração adjetiva explicativa indica que todos os reservatórios estavam destampados e todos receberam tratamento.
+   - B) Em I, a relativa restritiva delimita os reservatórios aos que estavam destampados. Em II, a relativa explicativa atribui essa condição a todos os reservatórios referidos.
    - C) Em I há erro gramatical por ausência de vírgulas obrigatórias antes do pronome relativo.
    - D) Em II a oração destacada entre vírgulas classifica-se como subordinada substantiva objetiva direta.
    - **Gabarito:** A

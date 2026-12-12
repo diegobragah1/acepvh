@@ -53,7 +53,7 @@ O art. 5º da CF/88 consagra os direitos e garantias fundamentais individuais e 
 - **Concurso Público (Art. 37, II e III):** Validade de até dois anos, prorrogável uma vez por igual período.
 - **Acumulação Remunerada de Cargos Públicos (Art. 37, XVI):** Regra: vedada. Exceções taxativas, condicionadas à **compatibilidade de horários** e respeito ao teto remuneratório:
   * a) Dois cargos de professor;
-  * b) Um cargo de professor com outro técnico ou científico;
+  * b) Um cargo de professor com outro de qualquer natureza (EC nº 138/2025);
   * c) **Dois cargos ou empregos privativos de profissionais de saúde, com profissões regulamentadas**.
 - **O Impacto Decisivo da Lei Federal nº 14.536/2023 para o ACE:** Historicamente, debatia-se se o Agente de Combate às Endemias poderia acumular seu cargo com outro na saúde pública. A **Lei Federal nº 14.536/2023** encerrou definitivamente essa celeuma ao alterar a Lei nº 11.350/2006 para reconhecer expressamente: *"Os Agentes Comunitários de Saúde e os Agentes de Combate às Endemias são considerados profissionais de saúde, com profissões regulamentadas"*. Portanto, **o ACE pode acumular licitamente 2 cargos privativos de profissionais de saúde** (como ACE + Técnico de Enfermagem ou outro cargo de saúde regulamentado), desde que comprovada a compatibilidade de horários!
 

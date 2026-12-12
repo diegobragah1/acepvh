@@ -329,7 +329,7 @@ Resumo Tático do Bloco 32.1:
 | **5. Desratização Química** | Luvas nitrílicas impermeáveis, máscara PFF2, calçado fechado | Protege o aplicador e impede odor humano nas iscas raticidas |
 
 ##### Toxicologia e Antídotos de Prova
-- **Organofosforados / Carbamatos:** Síndrome colinérgica (miose, sialorreia, broncorreia, bradicardia). Antídotos: **Sulfato de Atropina** e **Pralidoxima**.
+- **Organofosforados / Carbamatos:** Síndrome colinérgica (miose, sialorreia, broncorreia, bradicardia). Atropina para a síndrome colinérgica sob assistência clínica; o eventual uso de pralidoxima depende do agente e do protocolo, sem indicação rotineira no carbamato isolado.
 - **Raticidas Cumarínicos (Brodifacoum/Bromadiolone):** Hemorragias por bloqueio da vitamina K. Antídoto: **Vitamina K1 (Fitomenadiona)**.
 - **Piretroides:** Parestesia facial transitória e irritação. Tratamento sintomático de suporte.
 
@@ -358,7 +358,7 @@ Resumo Tático do Bloco 32.1:
 ### Resumo Estratégico
 
 Resumo Tático do Bloco 32.2:
-- **Mnemônico dos Antídotos:** Raticida cumarínico -> Vitamina K1 (Fitomenadiona) | Organofosforado/Carbamato -> Sulfato de Atropina (e Pralidoxima).
+- **Mnemônico dos Antídotos:** Raticida cumarínico -> Vitamina K1 (Fitomenadiona) | Síndrome colinérgica por organofosforado/carbamato -> atropina sob assistência clínica; oximas dependem do agente e protocolo, sem indicação rotineira no carbamato isolado.
 - **Ordem de Retirada de EPIs:** Retirar macacão, botas, máscara/óculos e por ÚLTIMO as luvas nitrílicas (lavadas previamente).
 - **Tríplice Lavagem:** 3 enxágues com 1/4 de água limpa vertidos no pulverizador + perfuração do fundo da embalagem.
 

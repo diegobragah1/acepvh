@@ -66,23 +66,23 @@ Condicional p→q só é falsa em V→F. Negação da condicional é MANÉ (p �
 
 [Autoral] Qual é a negação lógica da proposição condicional: “Se o imóvel está fechado, então o agente não realiza a inspeção”?
 
-- A) O imóvel está fechado e o agente realiza a inspeção.
-- B) Se o imóvel não está fechado, então o agente realiza a inspeção.
-- C) O imóvel não está fechado ou o agente não realiza a inspeção.
-- D) Se o agente realiza a inspeção, então o imóvel não está fechado.
+- A) Se o imóvel não está fechado, então o agente realiza a inspeção.
+- B) O imóvel não está fechado ou o agente não realiza a inspeção.
+- C) Se o agente realiza a inspeção, então o imóvel não está fechado.
+- D) O imóvel está fechado e o agente realiza a inspeção.
 
-**Gabarito: A.** Gabarito: A. Pela regra lógica de negação da condicional (regra do MANÉ): ~(p -> q) ≡ p ∧ ~q (Mantém a primeira proposição E Nega a segunda). Sendo p = "o imóvel está fechado" e q = "o agente não realiza a inspeção", sua negação lógica é: "O imóvel está fechado E o agente realiza a inspeção" (p ∧ ~q). Erro da B: nega o antecedente e o consequente mantendo a condicional (~p -> ~q, que é a inversa); erro da C: disjunção que não corresponde à negação; erro da D: contrapositiva ou recíproca na forma condicional.
+**Gabarito: D.** Gabarito: D. Pela regra lógica de negação da condicional (regra do MANÉ): ~(p -> q) ≡ p ∧ ~q (Mantém a primeira proposição E Nega a segunda). Sendo p = "o imóvel está fechado" e q = "o agente não realiza a inspeção", sua negação lógica é: "O imóvel está fechado E o agente realiza a inspeção" (p ∧ ~q). Erro da A: nega o antecedente e o consequente mantendo a condicional (~p -> ~q, que é a inversa); erro da B: disjunção que não corresponde à negação; erro da C: contrapositiva ou recíproca na forma condicional.
 
 ### Questão 2
 
 [Autoral] Uma proposição logicamente equivalente à condicional “Se o reservatório foi tratado com larvicida, então não há proliferação de mosquitos” é:
 
-- A) Se há proliferação de mosquitos, então o reservatório não foi tratado com larvicida.
-- B) Se o reservatório não foi tratado com larvicida, então há proliferação de mosquitos.
-- C) O reservatório foi tratado com larvicida e há proliferação de mosquitos.
+- A) Se o reservatório não foi tratado com larvicida, então há proliferação de mosquitos.
+- B) O reservatório foi tratado com larvicida e há proliferação de mosquitos.
+- C) Se há proliferação de mosquitos, então o reservatório não foi tratado com larvicida.
 - D) Se não há proliferação de mosquitos, então o reservatório foi tratado com larvicida.
 
-**Gabarito: A.** Gabarito: A. Pela regra da contrapositiva, a condicional p -> q é logicamente equivalente a ~q -> ~p (inverte-se a ordem das proposições e negam-se ambas). Negando o consequente ("há proliferação de mosquitos") e o antecedente ("o reservatório não foi tratado"), obtemos: "Se há proliferação de mosquitos, então o reservatório não foi tratado com larvicida". Erro da B: nega as proposições sem inverter a ordem (inversa); erro da C: conjunção correspondente à negação (p ∧ ~q); erro da D: inverte a ordem sem negar (recíproca).
+**Gabarito: C.** Gabarito: C. Pela regra da contrapositiva, a condicional p -> q é logicamente equivalente a ~q -> ~p (inverte-se a ordem das proposições e negam-se ambas). Negando o consequente ("há proliferação de mosquitos") e o antecedente ("o reservatório não foi tratado"), obtemos: "Se há proliferação de mosquitos, então o reservatório não foi tratado com larvicida". Erro da A: nega as proposições sem inverter a ordem (inversa); erro da B: conjunção correspondente à negação (p ∧ ~q); erro da D: inverte a ordem sem negar (recíproca).
 
 ### Questão 3
 
@@ -99,23 +99,23 @@ Condicional p→q só é falsa em V→F. Negação da condicional é MANÉ (p �
 
 [Autoral] Pelas Leis de De Morgan, a negação lógica da proposição composta “O agente realizou a coleta de larvas OU o supervisor lavrou a notificação” é:
 
-- A) O agente não realizou a coleta de larvas E o supervisor não lavrou a notificação.
-- B) O agente não realizou a coleta de larvas OU o supervisor não lavrou a notificação.
+- A) O agente não realizou a coleta de larvas OU o supervisor não lavrou a notificação.
+- B) O agente não realizou a coleta de larvas E o supervisor não lavrou a notificação.
 - C) Se o agente realizou a coleta de larvas, então o supervisor lavrou a notificação.
 - D) O agente realizou a coleta de larvas E o supervisor lavrou a notificação.
 
-**Gabarito: A.** Gabarito: A. Pela 2ª Lei de De Morgan: ~(p ∨ q) ≡ ~p ∧ ~q. Para negar uma disjunção ("ou"), negam-se ambas as proposições simples componentes e troca-se o conectivo "ou" pelo conectivo "e". Erro da B: nega as proposições simples mas mantém incorretamente o conectivo "ou"; erro da C: converte em condicional; erro da D: troca o conectivo sem negar os termos.
+**Gabarito: B.** Gabarito: B. Pela 2ª Lei de De Morgan: ~(p ∨ q) ≡ ~p ∧ ~q. Para negar uma disjunção ("ou"), negam-se ambas as proposições simples componentes e troca-se o conectivo "ou" pelo conectivo "e". Erro da A: nega as proposições simples mas mantém incorretamente o conectivo "ou"; erro da C: converte em condicional; erro da D: troca o conectivo sem negar os termos.
 
 ### Questão 5
 
 [Autoral] Uma proposição composta é classificada como TAUTOLOGIA quando seu valor lógico for:
 
-- A) Verdadeiro em todas as linhas possíveis de sua tabela-verdade, independentemente dos valores lógicos das proposições simples que a compõem.
-- B) Falso em todas as linhas possíveis de sua tabela-verdade.
-- C) Verdadeiro em pelo menos uma linha e falso em pelo menos outra linha de sua tabela-verdade.
-- D) Dependente exclusivamente de confirmação pericial empírica em laboratório.
+- A) Falso em todas as linhas possíveis de sua tabela-verdade.
+- B) Verdadeiro em pelo menos uma linha e falso em pelo menos outra linha de sua tabela-verdade.
+- C) Dependente exclusivamente de confirmação pericial empírica em laboratório.
+- D) Verdadeiro em todas as linhas possíveis de sua tabela-verdade, independentemente dos valores lógicos das proposições simples que a compõem.
 
-**Gabarito: A.** Gabarito: A. Tautologia é uma proposição logicamente necessária, cuja coluna final da tabela-verdade contém exclusivamente valores Verdadeiro (V). Se todas as linhas forem Falsas (F), temos uma Contradição. Se houver mistura de V e F, temos uma Contingência. Erro da B: define Contradição; erro da C: define Contingência; erro da D: a lógica proposicional formal independe de validação empírica.
+**Gabarito: D.** Gabarito: D. Tautologia é uma proposição logicamente necessária, cuja coluna final da tabela-verdade contém exclusivamente valores Verdadeiro (V). Se todas as linhas forem Falsas (F), temos uma Contradição. Se houver mistura de V e F, temos uma Contingência. Erro da A: define Contradição; erro da B: define Contingência; erro da C: a lógica proposicional formal independe de validação empírica.
 
 ## Flashcards
 

@@ -25,8 +25,8 @@ Analise funções, não apenas pausas. Vocativo é isolado; sujeito não se sepa
 | **Ordem Direta (SVC)** | **Proibido** usar vírgula única entre Sujeito e Verbo ou entre Verbo e Complemento. | "Os agentes de combate às endemias do turno matutino **visitaram** o bairro." | Colocar vírgula após sujeito longo antes do verbo. |
 | **Termo ou Oração Intercalada** | **Obrigatório** usar **par** de vírgulas (ou par de travessões/parênteses). | "A equipe**, durante a manhã de terça-feira,** vistoriou trinta lotes." | Abrir a intercalação com vírgula e esquecer a segunda vírgula que a fecha. |
 | **Aposto Explicativo e Vocativo** | **Obrigatório** isolar por vírgula(s). | "**Morador,** mantenha o quintal limpo em Porto Velho**, capital de Rondônia**." | Confundir vocativo (isolado por vírgula) com o sujeito da oração. |
-| **Adjunto Adverbial Deslocado** | De longa extensão (3 ou mais palavras): vírgula recomendada/obrigatória; curto: facultativa. | "**Logo após o término do período chuvoso na região,** o mutirão avançou." | Afirmar que a retirada da vírgula de um adjunto curto (*Ontem,*) gera erro gramatical. |
-| **Vírgula antes da conjunção "E"** | Usa-se quando as orações coordenadas têm **sujeitos diferentes** ou em polissíndeto enfático. | "A equipe inspecionou o pátio**, e** o morador cobriu a caixa-d'água." | Achar que nunca pode existir vírgula antes da conjunção *e*. |
+| **Adjunto Adverbial Deslocado** | Em adjunto longo, use vírgula para marcar o deslocamento. Com adjunto curto, a vírgula pode ser dispensada quando a leitura é clara. | "**Logo após o término do período chuvoso na região,** o mutirão avançou." | Afirmar que a retirada da vírgula de um adjunto curto (*Ontem,*) gera erro gramatical. |
+| **Vírgula antes da conjunção "E"** | Pode marcar a mudança de sujeito e evitar ambiguidade, ou destacar a repetição enfática da conjunção. | "A equipe inspecionou o pátio**, e** o morador cobriu a caixa-d'água." | Achar que nunca pode existir vírgula antes da conjunção *e*. |
 
 ## Exercícios autorais comentados
 

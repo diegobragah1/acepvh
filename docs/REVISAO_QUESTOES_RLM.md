@@ -1,8 +1,8 @@
 # Conferência matemática das questões principais de RLM
 
-Data: 31/10/2026. Conferência dos enunciados, alternativas e resposta assinalada das questões principais, com memória de cálculo/inferência abaixo. Não autentica a atribuição a bancas, não certifica os comentários completos, os cartões nem toda a teoria. Contextos clínicos, técnicos e operacionais são hipóteses matemáticas, não instruções de campo.
+Revisão em 11/12/2026. Conferência dos enunciados, alternativas e resposta assinalada das questões principais, com memória de cálculo ou inferência. A revisão trata os contextos de campo como hipóteses matemáticas.
 
-Total examinado: 116 questões principais. A conferência encontrou um gabarito errado (rlm_8/1/1), símbolos corrompidos e enunciados a esclarecer. Os complementos anteriores não entram nessa contagem.
+Total examinado: 116 questões principais. A revisão atual corrigiu a formulação da opção B em rlm_5/6/4 e atualizou as quatro memórias de rlm_5/6. O gabarito de rlm_8/1/1 já estava corrigido na versão reconciliada.
 
 | Aula | Bloco | Questão | Alternativa após correção | Memória de conferência / ressalva |
 | --- | ---: | ---: | --- | --- |
@@ -70,10 +70,10 @@ Total examinado: 116 questões principais. A conferência encontrou um gabarito 
 | rlm_5 | 4 | 1 | A | Em p→q, p é suficiente e q é necessária. A conclusão é formal e não valida o protocolo epidemiológico. |
 | rlm_5 | 4 | 2 | D | 2⁵=32 linhas. |
 | rlm_5 | 5 | 1 | A | Negação p∧¬q; contrapositiva ¬q→¬p. |
-| rlm_5 | 6 | 1 | B | P1 ativa P2; P3 e P4 excluem esquecimento. Resta não fez ou, se fez, perdeu: ¬fez∨perdeu. Origem CEBRASPE não foi autenticada. |
-| rlm_5 | 6 | 2 | B | 100−(52+35−17)=30. |
-| rlm_5 | 6 | 3 | D | ¬ponte e (¬igarapé∨ponte) dão ¬igarapé; modus tollens dá ¬chuva. |
-| rlm_5 | 6 | 4 | B | 500=62·8+4; 4ª letra U; 2⁴=16 subconjuntos. |
+| rlm_5 | 6 | 1 | B | ¬∀x(A(x)→V(x))≡∃x(A(x)∧¬V(x)): existe um agente vacinado que não faz visitas. |
+| rlm_5 | 6 | 2 | B | Em P→Q, P basta para Q e Q é necessária para P. |
+| rlm_5 | 6 | 3 | D | P⊕Q é falsa quando ambas têm o mesmo valor de verdade. |
+| rlm_5 | 6 | 4 | B | ¬[P→(Q∧R)]≡P∧(¬Q∨¬R). A redação explicita que a chuva é necessária na alternativa correta. |
 | rlm_6 | 1 | 1 | B | ACE⊆conhecedores e existe servidor ACE: existe servidor conhecedor. |
 | rlm_6 | 1 | 2 | B | Contrapositiva de v→¬l é l→¬v. |
 | rlm_6 | 1 | 3 | B | ¬∀x P(x)=∃x ¬P(x); ¬(p→q)=p∧¬q. |

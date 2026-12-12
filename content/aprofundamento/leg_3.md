@@ -32,7 +32,7 @@ A remuneração básica do Agente de Combate às Endemias vincula-se de forma im
 
 ## Desenvolvimento Funcional e Estrutura Remuneratória (LC 390/2010)
 A remuneração do servidor resulta da soma do vencimento básico com as vantagens pecuniárias previstas em lei:
-- **Vencimento Básico:** Valor fixado em lei para a Referência salarial do cargo (iniciando em R$ 3.036,00 na Ref. I da LC 1.018/2025).
+- **Vencimento básico:** A LC nº 1.018/2025 registrou R$ 3.036,00 na Referência I em 2025. Em 2026, o piso constitucional de dois salários mínimos corresponde a R$ 3.242,00 (Decreto nº 12.797/2025 e art. 198, § 9º, da CF).
 - **Progressão Horizontal (por Tempo e Desempenho):** Avanço de uma Referência para a imediatamente subsequente (ex.: da Ref. I para a Ref. II) **dentro da mesma Classe (Classe A)**. Exige o cumprimento cumulativo do **interstício bienal de 24 (vinte e quatro) meses de efetivo exercício** na referência anterior e conceito satisfatório na Avaliação Periódica de Desempenho. Afastamentos não remunerados, suspensão disciplinar ou excesso de faltas não justificadas suspendem o cômputo do interstício.
 - **Progressão Vertical / Titulação:** Salto decorrente de cursos de qualificação, aperfeiçoamento técnico e formação acadêmica na área da saúde pública, nos termos do plano de carreira da SEMUSA.
 
@@ -40,7 +40,7 @@ A remuneração do servidor resulta da soma do vencimento básico com as vantage
 - **Adicional de Insalubridade Constitucional:** Garantido de forma cogente pelo art. 198, § 10 da CF/88 (EC 120/2022) e art. 9º-A, § 3º da Lei Federal nº 11.350/2006. Devido em razão da exposição contínua do ACE a agentes biológicos infecciosos (vírus da dengue, protozoários da malária e leishmaniose) e manipulação de agentes químicos (inseticidas adulticidas organofosforados/piretroides e larvicidas químicos e biológicos), calculado nos percentuais legalmente definidos sobre a base de cálculo aplicável.
 - **Adicional de Localidade / Difícil Acesso nos Distritos Rurais (Art. 8º da LC nº 447/2012):** Gratificação instituída para servidores da SEMUSA lotados e em exercício fora da sede urbana, compensando as dificuldades de transporte e isolamento geográfico nos distritos do Baixo Madeira e da Ponta do Abunã.
 - **Gratificação de Produtividade Especial (GPE):** Regulamentada na LC nº 391/2010 (alterada pela LC nº 594/2015), vinculada ao cumprimento das metas mensais de vistorias domiciliares e inspeções de quarteirões.
-- **Incentivo Financeiro Adicional (IFA):** Parcela extraordinária anual transferida pela União no último trimestre de cada ano (Portaria GM/MS nº 674/2003 e normativas subsequentes), repassada aos agentes como reconhecimento financeiro pelo cumprimento das metas da vigilância epidemiológica (14º vencimento anual).
+- **Repasse federal:** A Lei nº 11.350/2006 prevê 12 parcelas e uma parcela adicional da assistência financeira complementar no último trimestre (art. 9º-C, § 4º). O pagamento individual de vantagem municipal depende de fundamento próprio.
 - **Indenização de Transporte (Art. 9º-H da Lei 11.350/2006):** Dever do Município de fornecer meios de locomoção adequados ou indenizar despesas de deslocamento de campo do ACE.
 
 ## Resumo de revisão
@@ -57,7 +57,7 @@ Síntese estruturada dos Planos de Carreira e Salários de Porto Velho (LC 390/2
 | **Impacto na LRF (Tema 1.132/STF)** | Os repasses federais do piso do ACE **não entram no cômputo da LRF** (CF art. 198, § 11). |
 | **Requisitos de Ingresso** | **Ensino Médio Completo** + **Curso Inicial de 40 horas**. Não exige residência na área. |
 | **Jornada de Trabalho** | **40 horas semanais integrais** (revogada a divisão 30h campo / 10h curso). |
-| **Vantagens Acumuláveis** | Piso Nacional + Insalubridade (art. 198, § 10) + Difícil Acesso nos Distritos (LC 447/12) + IFA Anual. |
+| **Vantagens** | Insalubridade conforme as normas aplicáveis e adicional de localidade conforme os requisitos da legislação municipal. |
 
 ## Exercícios autorais comentados
 
@@ -107,14 +107,14 @@ Síntese estruturada dos Planos de Carreira e Salários de Porto Velho (LC 390/2
 
 ### Questão 5
 
-[Autoral] Um Agente de Combate às Endemias da SEMUSA Porto Velho é lotado no Distrito de Extrema de Rondônia (Código 345 do Edital nº 25/2026), na região da Ponta do Abunã. Além do vencimento básico inicial fixado pela LC nº 1.018/2025 (Ref. I: R$ 3.036,00), o servidor fará jus a vantagens pecuniárias específicas da função e da localidade, entre as quais se incluem:
+[Autoral] Um agente de combate às endemias da SEMUSA atua em distrito de Porto Velho. Quais vantagens pecuniárias podem estar associadas à exposição ocupacional e à lotação distrital, cumpridos os requisitos legais?
 
 - A) Apenas vale-refeição simbólico, sendo vedada qualquer gratificação compensatória pelo isolamento geográfico do distrito.
 - B) Honorários advocatícios de sucumbência distribuídos mensalmente pelo gabinete da SEMUSA.
 - C) Pagamento exclusivo por comissão de vendas de inseticidas no comércio local.
-- D) Adicional de Insalubridade constitucional por exposição a agentes biológicos e químicos, e Adicional de Localidade / Difícil Acesso nos termos da LC nº 447/2012, além do repasse anual do Incentivo Financeiro Adicional (IFA).
+- D) Adicional de insalubridade e adicional de localidade, observadas as condições legais de cada vantagem.
 
-**Gabarito: D.** Gabarito: D. A remuneração do ACE em exercício distrital compõe-se do vencimento básico da tabela municipal (LC 1.018/2025, Ref. I: R$ 3.036,00), do adicional de insalubridade constitucional (CF art. 198, § 10), do adicional de localidade/difícil acesso para distritos rurais da SEMUSA (art. 8º da LC 447/2012), e do IFA anual (Portaria MS 674). Erro da A: o adicional de difícil acesso é expressamente assegurado pela LC 447/2012; erro da B: honorários advocatícios pertencem a advogados e procuradores públicos (Lei 8.906/94); erro da C: o ACE é servidor público estatutário proibido de comercializar insumos públicos.
+**Gabarito: D.** Gabarito: D. A Constituição assegura adicional de insalubridade aos agentes (art. 198, § 10), observado o art. 9º-A, § 3º, da Lei nº 11.350/2006. A legislação municipal disciplina os requisitos do adicional de localidade.
 
 ## Flashcards
 

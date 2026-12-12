@@ -23,27 +23,27 @@ O Art. 13, § 1º da Constituição Federal estabelece taxativamente como os 4 s
 4. O **Selo Nacional**.
 - *Pegadinha crucial da banca IBGP*: a **Língua Portuguesa** é o idioma oficial da República (*caput* do Art. 13), mas **NÃO** integra a lista dos quatro símbolos cívicos nacionais do § 1º.
 
-### 4. Símbolos Oficiais do Estado de Rondônia (Lei Estadual nº 07/1981 e Art. 6º da CE/RO)
-- **Bandeira Estadual**: projetada pelo desenhista e arquiteto **Sílvio Carvalho Feitosa** em 1981, na transição para Estado. Possui faixas inferiores verde e amarela convergindo em V, campo superior em azul celeste e, despontando no centro, uma imponente estrela branca de cinco pontas denominada **Muliphein** (representando o novo Estado no céu brasileiro);
+### 4. Símbolos Oficiais do Estado de Rondônia (Lei Estadual nº 07/1981 e Art. 2º da CE/RO)
+- **Bandeira Estadual**: projetada pelo desenhista e arquiteto **Sílvio Carvajal Feitosa** em 1981, na transição para Estado. Possui faixas inferiores verde e amarela convergindo em V, campo superior em azul celeste e, despontando no centro, uma imponente estrela branca de cinco pontas (representando o novo Estado no céu brasileiro);
 - **Hino de Rondônia**: intitulado *"Céus de Rondônia"*, com letra do poeta **Joaquim Araújo Lima** e música do maestro **José de Mello e Silva**;
-- **Armas e Selo do Estado**: símbolos heráldicos e autenticadores dos atos estaduais.
+- **Brasão do Estado**: integra a lista do art. 2º da Constituição Estadual, junto à bandeira e ao hino. O dispositivo também prevê outros símbolos que a lei estabelecer.
 
 ### 5. Símbolos Oficiais do Município de Porto Velho (Art. 3º da LOM)
 Nos termos do Art. 3º da Lei Orgânica Municipal de Porto Velho, são símbolos do Município:
 1. A **Bandeira Municipal**;
 2. O **Brasão de Armas**;
-3. O **Hino do Município** (*"Canto do Madeira"*), além de outros instituídos por lei municipal.
-- *Iconografia Heráldica*: o Brasão e a Bandeira municipal trazem a representação estilizada das **Três Caixas d'Água** cilíndricas ("As Três Marias") e da locomotiva a vapor da Estrada de Ferro Madeira-Mamoré.
+3. O **Hino do Município** (música e poema de Cláudio Batista Feitosa, conforme a Lei Municipal nº 249/1983), além de outros instituídos por lei municipal.
+- *Iconografia Heráldica*: o Brasão e a Bandeira municipal trazem a representação estilizada das **Três Caixas d'Água** cilíndricas ("As Três Marias").
 
 ## Resumo de revisão
 
-Inviolabilidade do domicílio (Art. 5º, XI CF): entrada diurna com consentimento. Plebiscito é prévio; referendo é posterior. Os 4 símbolos nacionais são Bandeira, Hino, Armas e Selo (língua é idioma, não símbolo). Bandeira de RO: Sílvio Feitosa (estrela Muliphein). Bandeira de PVH: Três Marias e EFMM.
+Inviolabilidade do domicílio (Art. 5º, XI CF): entrada diurna com consentimento. Plebiscito é prévio; referendo é posterior. Os 4 símbolos nacionais são Bandeira, Hino, Armas e Selo (língua é idioma, não símbolo). Bandeira de RO: Sílvio Carvajal Feitosa (estrela de cinco pontas). Bandeira de PVH: Três Caixas d’Água.
 
 | Esfera Federativa | Base Constitucional / Legal | Símbolos Oficiais Previstos | Elementos e Autoria |
 | --- | --- | --- | --- |
 | **Nacional (Brasil)** | Art. 13, § 1º da CF/88 e Lei 5.700/1971. | **Bandeira, Hino, Armas e Selo** nacionais (4 símbolos). | O idioma português é a língua oficial (*caput*), não símbolo do § 1º. |
-| **Estadual (Rondônia)** | Art. 6º da Constituição Estadual e Lei 07/81. | **Bandeira, Hino, Armas e Selo** de Rondônia. | Bandeira de **Sílvio Carvalho Feitosa** (estrela *Muliphein*); Hino *"Céus de Rondônia"*. |
-| **Municipal (Porto Velho)** | Art. 3º da Lei Orgânica Municipal de PVH. | **Bandeira, Brasão e Hino** do Município. | Brasão destaca as **Três Caixas d'Água (Três Marias)** e a EFMM; Hino *"Canto do Madeira"*. |
+| **Estadual (Rondônia)** | Art. 2º da Constituição Estadual e Lei 07/81. | **Bandeira, Hino, Brasão** e outros que a lei estabelecer. | Bandeira de **Sílvio Carvajal Feitosa** (estrela de cinco pontas); Hino *"Céus de Rondônia"*. |
+| **Municipal (Porto Velho)** | Art. 3º da Lei Orgânica Municipal de PVH. | **Bandeira, Brasão e Hino** do Município. | Brasão destaca as **Três Caixas d'Água (Três Marias)**; hino com música e poema de Cláudio Batista Feitosa. |
 | **Soberania Popular (Art. 14)** | Plebiscito, Referendo e Iniciativa Popular. | Voto obrigatório (18 a 70 anos); facultativo (16-17 anos, >70 e analfabetos). | Plebiscito consulta **antes**; referendo consulta **depois** do ato. |
 
 ## Exercícios autorais comentados
@@ -52,45 +52,45 @@ Inviolabilidade do domicílio (Art. 5º, XI CF): entrada diurna com consentiment
 
 [Autoral] Nos termos do Art. 13, § 1º da Constituição Federal de 1988 e da Lei nº 5.700/1971, são expressamente enumerados como os quatro SÍMBOLOS NACIONAIS do Brasil:
 
-- A) A Bandeira Nacional, o Hino Nacional, as Armas Nacionais e o Selo Nacional.
-- B) A Bandeira Nacional, a Língua Portuguesa, o Palácio do Planalto e a Moeda Real.
-- C) O Hino Nacional, as Armas Nacionais, a Faixa Presidencial e o Voto Obrigatório.
-- D) O Selo Nacional, o Brasão de Porto Velho, o Código Civil e a Estátua do Cristo Redentor.
+- A) A Bandeira Nacional, a Língua Portuguesa, o Palácio do Planalto e a Moeda Real.
+- B) O Hino Nacional, as Armas Nacionais, a Faixa Presidencial e o Voto Obrigatório.
+- C) O Selo Nacional, o Brasão de Porto Velho, o Código Civil e a Estátua do Cristo Redentor.
+- D) A Bandeira Nacional, o Hino Nacional, as Armas Nacionais e o Selo Nacional.
 
-**Gabarito: A.** Gabarito: A. O Art. 13, § 1º da CF/88 estabelece textualmente: "São símbolos da República Federativa do Brasil a bandeira, o hino, as armas e o selo nacionais." A língua portuguesa é o idioma oficial (caput do art. 13), não compondo o rol de símbolos do § 1º. Erro da B: língua portuguesa é idioma oficial e moeda não é símbolo cívico; erro da C e D: incluem elementos estranhos ao texto constitucional.
+**Gabarito: D.** Gabarito: D. O Art. 13, § 1º da CF/88 estabelece textualmente: "São símbolos da República Federativa do Brasil a bandeira, o hino, as armas e o selo nacionais." A língua portuguesa é o idioma oficial (caput do art. 13), não compondo o rol de símbolos do § 1º. Erro da A: língua portuguesa é idioma oficial e moeda não é símbolo cívico; erro da B e C: incluem elementos estranhos ao texto constitucional.
 
 ### Questão 2
 
 [Autoral] A Bandeira do Estado de Rondônia e o Hino Oficial do Estado (“Céus de Rondônia”) possuem como elementos históricos e autores oficiais, respectivamente:
 
-- A) Projeto de Sílvio Carvalho Feitosa (1981), com faixas verde e amarela, campo superior azul e a estrela branca Muliphein ao centro; e letra de Joaquim Araújo Lima com música de José de Mello e Silva.
-- B) Desenho de Oscar Niemeyer sem estrelas; e composição lírica de Villa-Lobos cantada em latim.
-- C) Bandeira monocromática preta; e hino sem letra composto por banda militar em 1500.
-- D) Bandeira idêntica à do Estado de São Paulo; e letra de Castro Alves em homenagem à Bahia.
+- A) Bandeira idêntica à do Estado de São Paulo; e letra de Castro Alves em homenagem à Bahia.
+- B) Projeto de Sílvio Carvajal Feitosa (1981), com faixas verde e amarela, campo superior azul e a estrela branca de cinco pontas ao centro; e letra de Joaquim Araújo Lima com música de José de Mello e Silva.
+- C) Desenho de Oscar Niemeyer sem estrelas; e composição lírica de Villa-Lobos cantada em latim.
+- D) Bandeira monocromática preta; e hino sem letra composto por banda militar em 1500.
 
-**Gabarito: A.** Gabarito: A. A bandeira de Rondônia foi idealizada por Sílvio Carvalho Feitosa na transição para Estado em 1981, apresentando a estrela Muliphein. O hino "Céus de Rondônia" tem letra de Joaquim Araújo Lima e melodia de José de Mello e Silva. Erro da B, C e D: trazem dados fictícios ou autores estranhos à heráldica rondoniense.
+**Gabarito: B.** Gabarito: B. A bandeira de Rondônia foi idealizada por Sílvio Carvajal Feitosa na transição para Estado em 1981, apresentando a estrela de cinco pontas. O hino "Céus de Rondônia" tem letra de Joaquim Araújo Lima e melodia de José de Mello e Silva. Erro da C, D e A: trazem dados fictícios ou autores estranhos à heráldica rondoniense.
 
 ### Questão 3
 
 [Autoral] Segundo o Art. 3º da Lei Orgânica do Município de Porto Velho, são símbolos oficiais do Município:
 
-- A) A Bandeira, o Brasão e o Hino do Município, figurando no escudo a representação estilizada das Três Caixas d'Água e da ferrovia.
-- B) Apenas a Moeda Municipal e o Livro de Ouro do Garimpo.
-- C) Exclusivamente o Hino Nacional Brasileiro, sendo vedado ao Município possuir brasão ou hino próprio.
-- D) O Brasão do Estado do Amazonas e a Bandeira da República da Bolívia.
+- A) Exclusivamente o Hino Nacional Brasileiro, sendo vedado ao Município possuir brasão ou hino próprio.
+- B) O Brasão do Estado do Amazonas e a Bandeira da República da Bolívia.
+- C) A Bandeira, o Brasão e o Hino do Município, figurando no escudo a representação estilizada das Três Caixas d'Água e da ferrovia.
+- D) Apenas a Moeda Municipal e o Livro de Ouro do Garimpo.
 
-**Gabarito: A.** Gabarito: A. O Art. 3º da LOM de Porto Velho estabelece expressamente a Bandeira, o Brasão e o Hino como símbolos municipais, destacando as Três Marias e a EFMM. Erro da B: municípios não cunham moeda; erro da C: a CF autoriza símbolos próprios aos municípios (art. 13, § 2º); erro da D: símbolos de outros entes.
+**Gabarito: C.** Gabarito: C. O Art. 3º da LOM de Porto Velho estabelece expressamente a Bandeira, o Brasão e o Hino como símbolos municipais, com as Três Caixas d’Água no brasão e na bandeira, conforme a Lei Municipal nº 249/1983. Erro da D: municípios não cunham moeda; erro da A: a CF autoriza símbolos próprios aos municípios (art. 13, § 2º); erro da B: símbolos de outros entes.
 
 ### Questão 4
 
 [Autoral] Nos termos do Art. 14 da Constituição Federal de 1988, a soberania popular é exercida pelo sufrágio universal e pelo voto direto e secreto, com valor igual para todos, e mediante três mecanismos clássicos de democracia semidireta: plebiscito, referendo e iniciativa popular. Sobre a distinção temporal entre plebiscito e referendo, assinale a afirmativa CORRETA:
 
-- A) O plebiscito é uma consulta popular prévia (convocada com anterioridade ao ato legislativo ou administrativo), enquanto o referendo é uma consulta posterior (para ratificar ou rejeitar ato já produzido).
-- B) O plebiscito só pode ser realizado após a lei ter entrado em vigor há mais de 10 anos.
-- C) O referendo é convocado antes do projeto ser redigido, e o plebiscito é um tribunal de exceção.
-- D) Plebiscito e referendo são sinônimos perfeitos que designam exclusivamente a eleição de prefeitos.
+- A) O plebiscito só pode ser realizado após a lei ter entrado em vigor há mais de 10 anos.
+- B) O referendo é convocado antes do projeto ser redigido, e o plebiscito é um tribunal de exceção.
+- C) Plebiscito e referendo são sinônimos perfeitos que designam exclusivamente a eleição de prefeitos.
+- D) O plebiscito é uma consulta popular prévia (convocada com anterioridade ao ato legislativo ou administrativo), enquanto o referendo é uma consulta posterior (para ratificar ou rejeitar ato já produzido).
 
-**Gabarito: A.** Gabarito: A. Pelo Art. 14 da CF/88 e Lei 9.709/1998, o plebiscito é convocado previamente à criação do ato legislativo/administrativo; o referendo é convocado posteriormente para ratificar ou rejeitar lei ou ato já editado. Erro da B, C e D: distorcem o momento procedimental ou confundem com eleição ordinária.
+**Gabarito: D.** Gabarito: D. Pelo Art. 14 da CF/88 e Lei 9.709/1998, o plebiscito é convocado previamente à criação do ato legislativo/administrativo; o referendo é convocado posteriormente para ratificar ou rejeitar lei ou ato já editado. Erro da A, B e C: distorcem o momento procedimental ou confundem com eleição ordinária.
 
 ### Questão 5
 
@@ -115,10 +115,13 @@ O plebiscito é uma consulta popular convocada previamente à decisão legislati
 
 **Quais são os símbolos oficiais de Porto Velho e qual monumento consta em seu brasão?**
 
-A Bandeira, o Brasão de Armas e o Hino municipal (Art. 3º LOM); seu brasão traz a imagem histórica das Três Caixas d'Água (Três Marias) e da locomotiva da EFMM.
+A Bandeira, o Brasão de Armas e o Hino municipal (Art. 3º LOM); seu brasão traz a imagem histórica das Três Caixas d'Água (Três Marias).
 
 ## Referências de consulta
 
+- [Casa Militar — Bandeira do Estado de Rondônia](https://rondonia.ro.gov.br/casa-militar/institucional/simbolos-oficiais/bandeira-do-estado-de-rondonia/) — Autoria de Sílvio Carvajal Feitosa e descrição oficial da bandeira.
+- [Assembleia Legislativa — Constituição de Rondônia](https://al.ro.leg.br/downloads/constituicao-do-estado-de-rondonia#page=3) — Art. 2º — símbolos estaduais.
+- [Câmara Municipal — Lei nº 249/1983](https://sapl.portovelho.ro.leg.br/ta/1649/text) — Arts. 2º, 5º e 6º — símbolos de Porto Velho.
 - [Presidência da República — Constituição Federal de 1988 (Art. 5º, 13 e 14)](https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm) — Direitos fundamentais, símbolos nacionais e soberania popular.
 - [Câmara Municipal de Porto Velho — Lei Orgânica Municipal](https://www.portovelho.ro.gov.br/uploads/docman/leiorganicadeportovelho.pdf) — Art. 3º: Símbolos oficiais do Município de Porto Velho.
 

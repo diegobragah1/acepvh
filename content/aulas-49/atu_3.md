@@ -43,7 +43,7 @@ O **Município de Porto Velho**, capital do Estado de Rondônia, possui singular
 
 - **1. Recordes Territoriais e Geopolíticos de Porto Velho:**
 
-  - **Área Territorial (IBGE):** **34.090,952 km^(2)** — Porto Velho é a **CAPITAL DE ESTADO DE MAIOR EXTENSÃO TERRITORIAL DO BRASIL** (maior do que estados inteiros como Alagoas e Sergipe, e maior que países como a Bélgica)!
+  - **Área Territorial (IBGE):** **34.090,463 km^(2) (2025)** — Porto Velho é a **CAPITAL DE ESTADO DE MAIOR EXTENSÃO TERRITORIAL DO BRASIL** (maior do que estados inteiros como Alagoas e Sergipe, e maior que países como a Bélgica)!
   - **Única Capital Brasileira de Fronteira Internacional:** Porto Velho é a **única capital estadual brasileira que faz fronteira direta com outro país** — faz fronteira internacional a sudoeste com a **Bolívia (Departamento de Pando / Beni, ao longo dos rios Abunã e Madeira)**!
   - **Limites Interestaduais e Municipais de Porto Velho:** Ao norte/noroeste limita-se com o Estado do **Amazonas** (municípios de Humaitá, Canutama e Lábrea) e a oeste com o Estado do **Acre** (Acrelândia e Plácido de Castro, na Ponta do Abunã). Dentro de Rondônia, limita-se com **Candeias do Jamari, Alto Paraíso, Buritis, Campo Novo de Rondônia e Nova Mamoré**.
 - **2. Hidrografia e Complexo Hidrelétrico do Rio Madeira:**
@@ -72,7 +72,7 @@ O **Município de Porto Velho**, capital do Estado de Rondônia, possui singular
 
 **OS 3 SUPERLATIVOS GEOGRÁFICOS DE PORTO VELHO:**
 
-1. **Maior capital do Brasil em área territorial** (34.090,95 km^(2)).
+1. **Maior capital do Brasil em área territorial** (34.090,463 km^(2) (2025)).
 
 2. **Única capital brasileira que faz fronteira internacional** (com a **Bolívia**).
 
@@ -89,7 +89,7 @@ O **Município de Porto Velho**, capital do Estado de Rondônia, possui singular
 
 ### Flashcards (2)
 
-- **Card 1:** Por que Porto Velho se destaca entre todas as 27 capitais brasileiras quanto à sua área e posição fronteiriça? -> É a capital de MAIOR extensão territorial do Brasil (34.090,95 km²) e a ÚNICA capital brasileira que faz fronteira internacional direta (com a Bolívia), além de fazer divisa com o Amazonas e o Acre.
+- **Card 1:** Por que Porto Velho se destaca entre todas as 27 capitais brasileiras quanto à sua área e posição fronteiriça? -> É a capital de MAIOR extensão territorial do Brasil (34.090,463 km² (2025)) e a ÚNICA capital brasileira que faz fronteira internacional direta (com a Bolívia), além de fazer divisa com o Amazonas e o Acre.
 - **Card 2:** Onde ficam as UHEs Santo Antônio, Jirau e Samuel? -> UHE Santo Antônio e UHE Jirau ficam no Rio Madeira, no município de Porto Velho. Já a UHE Samuel fica no Rio Jamari, no município de Candeias do Jamari (desmembrado de Porto Velho em 1992).
 
 ## Bloco 2: Bloco 3.2 — Demografia (IBGE Censo 2022 e Estimativas 2024/2025), As 15 Localidades Rurais do Edital ACE (Códs. 341–356) e Símbolos Municipais
@@ -104,7 +104,7 @@ O **Município de Porto Velho**, capital do Estado de Rondônia, possui singular
 
 #### 2. Explicação Detalhada (Conteúdo Integral — Nível Livro Didático)
 
-**BLOCO NOVO PÓS-AUDITORIA (LACUNA #2 DO EDITAL SANADA):** A banca IBGP cobra números demográficos e econômicos oficiais do **Censo IBGE 2022 / Estimativas 2024-2025** e a geografia dos **Distritos de Porto Velho** (que correspondem diretamente aos Códigos 341 a 356 do cargo de ACE!).
+**BLOCO NOVO PÓS-AUDITORIA (LACUNA #2 DO EDITAL SANADA):** A banca IBGP cobra números demográficos e econômicos oficiais do **Censo IBGE 2022 / Estimativas 2024-2025** e a geografia dos **Distritos de Porto Velho** (cuja divisão administrativa segue a Prefeitura. Os códigos de lotação seguem o Anexo I do edital.).
 
 Confira o quadro completo dos indicadores oficiais do IBGE para **Porto Velho** e **Rondônia** e a divisão distrital do município:
 
@@ -112,32 +112,34 @@ Confira o quadro completo dos indicadores oficiais do IBGE para **Porto Velho** 
 | :--- | :--- | :--- |
 | População Residente (Censo IBGE 2022) | **460.434 habitantes** (1º de RO e 4º maior da Região Norte, atrás de Manaus, Belém e Ananindeua) | **1.581.196 habitantes** (Censo 2022) |
 | População Estimada (IBGE 2024/2025) | **~514.873 habitantes** (concentra quase 1/3 da população estadual) | **~1.746.227 habitantes** |
-| Área Territorial e Densidade Demográfica | **34.090,952 km^(2)** \| Densidade (Censo 2022): **13,51 hab/km^(2)** | **237.754,172 km^(2)** \| Densidade: **6,65 hab/km^(2)** |
+| Área Territorial e Densidade Demográfica | **34.090,463 km^(2) (2025)** \| Densidade (Censo 2022): **13,51 hab/km^(2)** | **237.754,172 km^(2)** \| Densidade: **6,65 hab/km^(2)** |
 | IDHM (Índice de Desenvolvimento Humano) | **0,736 (Alto)** — 1º lugar no Estado de Rondônia | **0,700 (Alto)** (PNUD/IBGE) |
 | Economia e PIB Municipal | Maior PIB de Rondônia (~R$ 20+ bilhões, cerca de 35% do PIB estadual). Baseado em **Serviços/Comércio, Administração Pública, Geração de Energia Hidrelétrica (Santo Antônio e Jirau), Logística Portuária (Hidrovia do Madeira — escoamento de grãos) e Agropecuária (grandes rebanhos bovinos e soja/milho/mandioca/açaí/piscicultura)**. | Destaque nacional na pecuária bovina e leiteira, soja, café (Cacoal/Zona da Mata), piscicultura (tambaqui) e mineração (cassiterita em Ariquemes). Os 5 municípios mais populosos de RO (Censo 2022): **1º Porto Velho (460.434), 2º Ji-Paraná (124.333), 3º Ariquemes (96.833), 4º Vilhena (95.832), 5º Cacoal (86.887)**. |
 
 - **Geografia dos Distritos de Porto Velho (Eixo BR-364 / Ponta do Abunã vs. Eixo Fluvial do Baixo e Médio Madeira — Códigos 341 a 356 do Edital ACE):**
 
-  - **Eixo Rodoviário (BR-364 sentido Acre — Alto Madeira e Ponta do Abunã):** **Jaci-Paraná** (Cód. 346), **Nova Mutum Paraná** (Cód. 341 — cidade planejada construída para a UHE Jirau), **Fortaleza do Abunã** (Cód. 342 — margem do Rio Abunã/Bolívia), **Abunã**, **Vista Alegre do Abunã** (Cód. 344), **Extrema** (Cód. 345 — principal polo urbano da Ponta do Abunã) e **Nova Califórnia** (Cód. 347 — divisa com o Acre, polo de agrofloresta/RECA).
-  - **Eixo Rural Adjacente e Fluvial (Médio e Baixo Madeira sentido Amazonas):** **União Bandeirantes** (Cód. 348 — grande distrito produtivo rural acessado pela RO-490/BR-364), **Rio Pardo** (Cód. 349 — entorno da FLONA Bom Futuro), **São Carlos** (Cód. 350 — polo histórico do Baixo Madeira), **Nazaré** (Cód. 351 — Baixo Madeira), **Calama** (Cód. 352 — extremo norte no Baixo Madeira, na foz do Rio Machado/Ji-Paraná, divisa com Humaitá/AM), **Demarcação** (Cód. 356 — Baixo Madeira), além das localidades do Médio/Baixo Madeira contempladas no edital: **Cujubim Grande** (Cód. 353), **Terra Caída** (Cód. 354) e **Papagaios** (Cód. 355).
+  - **Eixo Rodoviário (BR-364 sentido Acre — Alto Madeira e Ponta do Abunã):** Jaci-Paraná (347), Abunã (341), Fortaleza do Abunã (346), Vista Alegre do Abunã (356), Extrema (345) e Nova Califórnia (351). Nova Mutum Paraná é referência geográfica de reassentamento..
+  - **Eixo Rural Adjacente e Fluvial (Médio e Baixo Madeira sentido Amazonas):** União Bandeirantes (355), Rio Pardo (352), São Carlos (354), Nazaré (350), Calama (342) e Cujubim Grande (344). Terra Caída é uma localidade do distrito de São Carlos..
 - **Símbolos Oficiais de Porto Velho e Datas Históricas:**
 
-  - **Brasão e Bandeira de Porto Velho:** Destacam a **Estrada de Ferro Madeira-Mamoré (EFMM)**, as famosas **Três Caixas d'Água ("As Três Marias")** no centro do escudo/bandeira, o Rio Madeira e as riquezas extrativistas (borracha/ouro).
-  - **Hino de Porto Velho ("Céu de Safira"):** Letra de **Joaquim de Araújo Lima** e música de **Bento Tahyr**.
+  - **Brasão e Bandeira de Porto Velho:** Trazem as **Três Caixas d'Água ("As Três Marias")** no centro do escudo e da bandeira.
+  - **Hino de Porto Velho:** música e poema de Cláudio Batista Feitosa (Lei Municipal nº 249/1983).
   - **Duas Datas Fundamentais de Porto Velho (Pegadinha clássica!):** • **02 de outubro de 1914 (Criação do Município):** Criado pela Lei nº 757 do Estado do Amazonas (quando a margem direita do Rio Madeira ainda pertencia ao Amazonas). Comemora-se em **2 de outubro** o aniversário de criação do Município! • **24 de janeiro de 1915 (Instalação Oficial do Município):** Data da posse do primeiro superintendente (prefeito) municipal, **Major Fernando Guapindaia de Souza Brejense**.
 
 #### 3. Contextualização e Exemplos Práticos (Aplicações Reais na Prova IBGP e na Rotina da SEMUSA Porto Velho)
 
 **Aplicação Direta dos Dados do Censo IBGE (2022/2025) e das 15 Localidades Rurais na Prova do Edital nº 25/2026:**
 • O Edital nº 25/2026 da SEMUSA distribui as 140 vagas de ACE exatamente entre a **Sede Urbana (Cód. 340 — 96 vagas)** e os **15 Localidades Rurais (Códigos 341 a 356 — 44 vagas)**. Saber distinguir quais distritos ficam no Baixo Madeira (fluviais), no Médio Madeira/Entorno e no Eixo da BR-364/Ponta do Abunã é questão clássica de Geografia Municipal!
-• Com **34.090,95 km²**, Porto Velho é a **maior capital brasileira em extensão territorial** (maior que estados inteiros como Alagoas e Sergipe) e a **única capital do Brasil que faz fronteira internacional direta com outro país** (Bolívia).
+• Com **34.090,463 km² (2025)**, Porto Velho é a **maior capital brasileira em extensão territorial** (maior que estados inteiros como Alagoas e Sergipe) e a **única capital do Brasil que faz fronteira internacional direta com outro país** (Bolívia).
 
 #### 4. Material Complementar e Aprofundamento (Pesquisa Acadêmica, Jurisprudência e Atualizações Normativas)
 
 **Destaques Demográficos, Econômicos (IBGE) e Símbolos Oficiais de Porto Velho e Rondônia:**
 • **População Oficial (Censo IBGE 2022 e Estimativas 2024/2025):** Rondônia contabilizou **1.581.196 habitantes** no Censo 2022 (estimativa IBGE 2024/2025 de ~1,74 milhão). Porto Velho registrou **460.434 habitantes** no Censo 2022 (estimativa 2024/2025 de ~514 mil habitantes), concentrando quase 30% da população estadual. Os 5 maiores municípios de RO em população são: **1º Porto Velho, 2º Ji-Paraná, 3º Ariquemes, 4º Vilhena e 5º Cacoal**.
-• **Símbolos Estaduais de Rondônia:** Bandeira (criada por Sílvio Carvajal Feitosa em 1981: azul no topo com a grande estrela branca mulata ao centro, faixa amarela e faixa verde), Brasão de Armas e Hino de Rondônia (*'Céus de Rondônia'*, letra de Joaquim Araújo Lima e música de José de Mello e Silva).
+• **Símbolos Estaduais de Rondônia:** Bandeira (criada por Sílvio Carvajal Feitosa em 1981: azul no topo com a estrela branca de cinco pontas ao centro, faixa amarela e faixa verde), Brasão de Armas e Hino de Rondônia (*'Céus de Rondônia'*, letra de Joaquim Araújo Lima e música de José de Mello e Silva).
 • **Símbolos Municipais de Porto Velho:** Bandeira Municipal (fundo amarelo-ouro representando as riquezas minerais, faixa azul representando o Rio Madeira e a silhueta preta das **Três Caixas d'Água — As Três Marias** ao centro), Brasão Municipal e Hino de Porto Velho.
+
+A Prefeitura informa 14 distritos administrativos. O Anexo I retificado do concurso usa 15 códigos de lotação fora da sede, com a seguinte relação: Abunã (341), Calama (342), Cujubim Grande (344), Extrema (345), Fortaleza do Abunã (346), Jaci-Paraná (347), Joana D’Arc (348), Lago Cuniã (349), Nazaré (350), Nova Califórnia (351), Rio Pardo (352), Santa Rita (353), São Carlos (354), União Bandeirantes (355) e Vista Alegre (356). [Prefeitura](https://www.portovelho.ro.gov.br/artigo/51804), [Anexo I retificado](https://novo.ibgpconcursos.com.br/rest/concurso/download/edital/24358?file=site%2Fanexos%2F790%2F01+-+ANEXO+I+-+REQUISITOS_Retif+1.pdf#page=14), [IBGE](https://www.ibge.gov.br/cidades-e-estados/ro/porto-velho) e [Lei dos símbolos municipais](https://sapl.portovelho.ro.leg.br/ta/1649/text).
 
 ### Resumo Estratégico
 
@@ -250,7 +252,7 @@ Para evitar qualquer divergência entre fontes geográficas e o quadro do concur
 
 ### Nota Técnica de Precisão Territorial: Distritos Administrativos vs. Localidades do Quadro de Vagas do Edital ACE nº 25/2026
 Para evitar qualquer divergência entre fontes geográficas e o quadro do concurso, distinga sempre dois recortes:
-1. **No Edital nº 25/2026 — SEMUSA Porto Velho (Retificação nº 01)**: As **140 vagas totais de ACE** estão distribuídas em **16 códigos de lotação (`340 a 356`, sendo o código 340 para Porto Velho — Zona Urbana com 96 vagas e 15 códigos distritais/rurais com 44 vagas)**: Jaci-Paraná (341), União Bandeirantes (342), Extrema (343), Nova Califórnia (344), Vista Alegre do Abunã (345), Fortaleza do Abunã (346), Abunã (347), Mutum-Paraná (348), Rio Pardo (349), Bom Futuro (350), Nova Mutum (351), São Carlos (352), Nazaré (353), Calama (354) e Demarcação (356).
+1. **No Edital nº 25/2026 — SEMUSA Porto Velho (Retificação nº 01)**: As **140 vagas totais de ACE** estão distribuídas em **16 códigos de lotação (`340 a 356`, sendo o código 340 para Porto Velho — Zona Urbana com 96 vagas e 15 códigos distritais/rurais com 44 vagas)**: Abunã (341), Calama (342), Cujubim Grande (344), Extrema (345), Fortaleza do Abunã (346), Jaci-Paraná (347), Joana D’Arc (348), Lago Cuniã (349), Nazaré (350), Nova Califórnia (351), Rio Pardo (352), Santa Rita (353), São Carlos (354), União Bandeirantes (355) e Vista Alegre (356).
 2. **Classificação Logística e Geográfica**:
    - **Eixo da BR-364 / Ponta do Abunã e Entorno Terrestre**: Jaci-Paraná, Mutum-Paraná, Nova Mutum, Abunã, Fortaleza do Abunã, Vista Alegre do Abunã, Extrema, Nova Califórnia, União Bandeirantes, Rio Pardo e Bom Futuro.
    - **Baixo Madeira (Acesso Predominantemente Fluvial)**: São Carlos, Nazaré, Calama e Demarcação.

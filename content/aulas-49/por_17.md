@@ -87,8 +87,8 @@ Conforme a apostila `Sintaxe da Oração.pdf` da sua subpasta `2 - PORTUGUES`, q
 
 Esta é uma das questões mais recorrentes em provas da banca IBGP ("A retirada ou inserção das vírgulas altera o sentido do período?"):
 
-- **Oração Subordinada Adjetiva RESTRITIVA (SEM Vírgulas!):** Restringe, limita, particulariza o sentido do substantivo antecedente a apenas uma parte do grupo. • *Exemplo:* *"Os imóveis **que estavam fechados** serão revisitados amanhã."* (**Sentido:** Apenas uma parte dos imóveis estava fechada, e SOMENTE esses serão revisitados!).
-- **Oração Subordinada Adjetiva EXPLICATIVA (COM Vírgulas — ou Travessões/Parênteses!):** Generaliza uma informação ou qualidade que vale para a **TOTALIDADE (100%)** do termo antecedente! • *Exemplo:* *"Os imóveis, **que estavam fechados**, serão revisitados amanhã."* (**Sentido:** TODOS os imóveis estavam fechados!). • **Regra de Ouro para a Prova IBGP:** Retirar as vírgulas de uma oração adjetiva explicativa (transformando-a em restritiva) **MANTÉM a correção gramatical, MAS ALTERA PROFUNDAMENTE O SENTIDO (de todo para parte)!**
+- **Oração Subordinada Adjetiva RESTRITIVA (SEM Vírgulas!):** Restringe, limita, particulariza o sentido do substantivo antecedente ao grupo que satisfaz a condição. • *Exemplo:* *"Os imóveis **que estavam fechados** serão revisitados amanhã."* (**Sentido:** A frase seleciona para a revisita os imóveis que estavam fechados. Pode ocorrer que todos estivessem fechados.).
+- **Oração Subordinada Adjetiva EXPLICATIVA (COM Vírgulas — ou Travessões/Parênteses!):** Generaliza uma informação ou qualidade que vale para a **TOTALIDADE (100%)** do termo antecedente! • *Exemplo:* *"Os imóveis, **que estavam fechados**, serão revisitados amanhã."* (**Sentido:** TODOS os imóveis estavam fechados!). • **Regra de Ouro para a Prova IBGP:** Retirar as vírgulas de uma oração adjetiva explicativa (transformando-a em restritiva) **MANTÉM a correção gramatical, MAS ALTERA PROFUNDAMENTE O SENTIDO (de informação sobre todo o grupo para critério de seleção)!**
 
 #### 7. O Uso dos 4 "Porquês" e Acentuação Diferencial (TER / VIR e PÔR / PÔDE)
 
@@ -254,7 +254,7 @@ Pergunta de Fixação #1: Em 'A inspeção dos imóveis pelos agentes foi rápid
 
 Pergunta de Fixação #2: O que acontece com a correção gramatical e com o sentido se retirarmos as vírgulas da frase 'Os agentes, que usaram EPI, concluíram a ação'?
 
-**Gabarito / Conferência Imediata:** A correção gramatical é mantida, mas o sentido é alterado (passa de oração adjetiva explicativa — onde todos usaram EPI — para restritiva — onde apenas uma parte usou EPI).
+**Gabarito / Conferência Imediata:** A correção gramatical é mantida, mas o sentido é alterado (passa de oração adjetiva explicativa — onde todos usaram EPI — para restritiva — selecionando os que usaram EPI, sem afirmar que outros deixaram de usá-lo).
 
 Pergunta de Fixação #3: Por que as palavras 'ideia', 'assembleia' e 'heroico' não levam acento gráfico?
 
@@ -416,9 +416,9 @@ Fontes: Manual do Senado, Vírgula, Vírgula antes da conjunção e, Ponto e ví
    - **Gabarito:** A
 
 3. **** [Intermediário]
-   - A) Em: O coordenador perguntou se o termo "foco" havia sido empregado em sentido técnico —, a frase encerra-se com ponto final por ser interrogativa indireta, e as aspas destacam uma palavra tomada metalinguisticamente.
-   - B) Em: O coordenador perguntou, se o termo "foco" havia sido empregado? —, a vírgula é obrigatória entre o verbo e a oração substantiva objetiva direta.
-   - C) Em: Os agentes — durante a manhã, conferiram os registros —, o travessão único substitui o ponto final.
+   - A) Em «O coordenador perguntou se o termo "foco" havia sido empregado em sentido técnico.», o ponto final encerra uma interrogativa indireta, e as aspas destacam a palavra mencionada.
+   - B) Em «O coordenador perguntou, se o termo "foco" havia sido empregado?», a vírgula é obrigatória entre o verbo e a oração substantiva objetiva direta.
+   - C) Em «Os agentes — durante a manhã, conferiram os registros.», o travessão único substitui o ponto final.
    - D) As aspas têm como única função na língua portuguesa indicar ironia do autor.
    - **Gabarito:** A
 
