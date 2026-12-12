@@ -72,3 +72,4 @@ fs.writeFileSync('public/logica.html',html)
 
 
 
+fs.writeFileSync('logica.html',html)
