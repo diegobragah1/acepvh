@@ -8,6 +8,7 @@ import { Tab4Endemias } from './components/Tab4Endemias';
 import { Tab5Cronograma } from './components/Tab5Cronograma';
 import { Tab6Biblioteca } from './components/Tab6Biblioteca';
 import { Tab7Programatico } from './components/Tab7Programatico';
+import { TabAceCards } from './components/TabAceCards';
 import { BackupModal } from './components/BackupModal';
 import { Toast } from './components/Toast';
 
@@ -66,6 +67,7 @@ export const App: React.FC = () => {
             {currentTab === 'tab-cronograma' && <Tab5Cronograma />}
             {currentTab === 'tab-biblioteca' && <Tab6Biblioteca />}
             {currentTab === 'tab-programatico' && <Tab7Programatico />}
+            {currentTab === 'tab-ace-cards' && <TabAceCards />}
           </>
         )}
       </main>

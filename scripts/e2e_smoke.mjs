@@ -382,18 +382,18 @@ try {
         returnByValue: true,
       });
       const val = readyCheck.result?.value;
-      if (val && val.hasNav && val.buttonCount === 7 && val.mainLength > 500) {
+      if (val && val.hasNav && val.buttonCount === 8 && val.mainLength > 500) {
         ready = true;
         break;
       }
     }
 
     if (!ready) {
-      throw new Error(`Initial page load timed out or failed to render 7 tabs in ${vp.name}.`);
+      throw new Error(`Initial page load timed out or failed to render 8 tabs in ${vp.name}.`);
     }
 
-    // 8. Sequentially click each of the 7 tab buttons
-    for (let tabIndex = 0; tabIndex < 7; tabIndex++) {
+    // 8. Sequentially click each of the 8 tab buttons
+    for (let tabIndex = 0; tabIndex < 8; tabIndex++) {
       const clickRes = await sendCommand('Runtime.evaluate', {
         expression: `(() => {
           const buttons = Array.from(document.querySelectorAll('nav[aria-label="Menu principal da plataforma"] button'));
@@ -437,7 +437,7 @@ try {
       if (!mainVal?.hasMain) {
         throw new Error(`Tab ${tabIndex} (${clickVal?.label}): <main> element missing from DOM.`);
       }
-      if (mainVal.textLength < 500) {
+      if (mainVal.textLength < (tabIndex === 7 ? 50 : 500)) {
         throw new Error(
           `Tab ${tabIndex} (${clickVal?.label}): <main> text length is ${mainVal.textLength} (< 500 characters).`
         );
@@ -447,6 +447,30 @@ try {
         `  [OK] Tab [${tabIndex}] "${clickVal?.label}" -> <main> rendered ${mainVal.textLength} chars (${mainVal.childrenCount} children)`
       );
     }
+    const cardsCheck = await sendCommand('Runtime.evaluate', {
+      expression: `(async () => {
+        const main = document.querySelector('main');
+        const image = main.querySelector('img');
+        await image.decode();
+        const nav = main.querySelector('nav[aria-label="Navegação dos cards"]');
+        const [previous, next] = nav.querySelectorAll('button');
+        if (!previous.disabled || next.disabled) throw Error('Invalid initial navigation');
+        next.click();
+        await new Promise(r => setTimeout(r, 100));
+        if (!main.innerText.includes('2/264')) throw Error('Next card failed');
+        const select = main.querySelector('select');
+        select.value = '10';
+        select.dispatchEvent(new Event('change', {bubbles:true}));
+        await new Promise(r => setTimeout(r, 100));
+        for (let i=0;i<17;i++) { next.click(); await new Promise(r=>setTimeout(r,10)); }
+        await main.querySelector('img').decode();
+        if (!next.disabled || previous.disabled || !main.innerText.includes('264/264')) throw Error('Final card boundary failed');
+        if (document.documentElement.scrollWidth > innerWidth) throw Error('Horizontal overflow');
+        return {width:innerWidth, finalCard:main.querySelector('img').getAttribute('src'), loaded:main.querySelector('img').naturalWidth};
+      })()`, awaitPromise:true, returnByValue:true,
+    });
+    if (cardsCheck.exceptionDetails) throw Error(JSON.stringify(cardsCheck.exceptionDetails));
+    console.log('[CARDS OK]', cardsCheck.result.value);
   }
 
   // 9. Check errors and exceptions
@@ -461,7 +485,7 @@ try {
     exitCode = 1;
     process.exitCode = 1;
   } else {
-    console.log('[E2E PASS] All 7 tabs successfully rendered on Desktop and Mobile with 0 errors!');
+    console.log('[E2E PASS] All 8 tabs successfully rendered on Desktop and Mobile with 0 errors!');
     exitCode = 0;
     process.exitCode = 0;
   }

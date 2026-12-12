@@ -12,9 +12,10 @@ export const HEADER_TABS = [
   { id: 'tab-programatico', icon: '🗂️', shortLabel: 'Conteúdo', desktopLabel: 'Conteúdo', colSpan: 'col-span-3' },
   { id: 'tab-apostila', icon: '📚', shortLabel: 'Aulas', desktopLabel: 'Aulas (49)', colSpan: 'col-span-3' },
   { id: 'tab-simulado', icon: '✍️', shortLabel: 'Revisão', desktopLabel: 'Revisão', colSpan: 'col-span-3' },
-  { id: 'tab-endemias', icon: '🦟', shortLabel: 'Endemias', desktopLabel: 'Endemias (14)', colSpan: 'col-span-4' },
-  { id: 'tab-cronograma', icon: '📅', shortLabel: 'Cronograma', desktopLabel: 'Cronograma', colSpan: 'col-span-4' },
-  { id: 'tab-biblioteca', icon: '🔎', shortLabel: 'Fontes', desktopLabel: 'Fontes (126)', colSpan: 'col-span-4' },
+  { id: 'tab-endemias', icon: '🦟', shortLabel: 'Endemias', desktopLabel: 'Endemias (14)', colSpan: 'col-span-3' },
+  { id: 'tab-cronograma', icon: '📅', shortLabel: 'Cronograma', desktopLabel: 'Cronograma', colSpan: 'col-span-3' },
+  { id: 'tab-biblioteca', icon: '🔎', shortLabel: 'Fontes', desktopLabel: 'Fontes (126)', colSpan: 'col-span-3' },
+  { id: 'tab-ace-cards', icon: '🗃️', shortLabel: 'Cards', desktopLabel: 'ACE em Cards', colSpan: 'col-span-3' },
 ] as const;
 
 export const Header: React.FC = () => {
